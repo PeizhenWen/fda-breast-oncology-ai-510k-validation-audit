@@ -1,0 +1,138 @@
+{
+  ".gitignore": {
+    "bytes": 59,
+    "sha256": "4553b7c45a8645d33667d9db5d4c980c208dce51e370f862e9a3b2bea9fb714c"
+  },
+  "LICENSE": {
+    "bytes": 1074,
+    "sha256": "17aaa8cdbacd6fa824b47eaec5bf10b305eee48d8e9b158444809891d0075e02"
+  },
+  "README.md": {
+    "bytes": 3668,
+    "sha256": "56130f504a19370c611039ad5ee82277bdea7c25108d43edfb028c760f2cb084"
+  },
+  "code/01_download_full_data.py": {
+    "bytes": 26073,
+    "sha256": "a823f6c25e0edcd0582ff01dff0dfa030f79b470f85dd654d7d3181f114493af"
+  },
+  "code/02_analyze_breast_ai.py": {
+    "bytes": 141832,
+    "sha256": "ea18c61b909105aa2acf649ec3b9d1bd6c141f04749b833a4bcef6116f8c5fe7"
+  },
+  "code/02b_km_survival.R": {
+    "bytes": 4377,
+    "sha256": "6a1db563a5b2332952f50c902101dfc1f76381713afd0313554bb1b1106b8c7e"
+  },
+  "code/04_make_figures.py": {
+    "bytes": 41407,
+    "sha256": "e876df8114b9eb4c597b8122835f2d884dd6d9f77931c8adf89d6ebac5c099a7"
+  },
+  "code/05_ascertainment_and_graph_sensitivity.py": {
+    "bytes": 19265,
+    "sha256": "bdd1bdc42b113cbacd2fbc8fb7734b1b26e6ae077b0c0bfb3aa82053c0713da7"
+  },
+  "environment/python_environment.txt": {
+    "bytes": 87,
+    "sha256": "4f714e677366e9530eeafe4e34651e24a2c572e38e5f16032f8334577ef8580b"
+  },
+  "environment/r_session_info.txt": {
+    "bytes": 670,
+    "sha256": "955f14beb5922111feb1dc5e5e4d524e7429fe4e3d53b002db650d0b8824e024"
+  },
+  "results/applicant_postauth_trial_km.csv": {
+    "bytes": 2229,
+    "sha256": "b5f440cd39ccda549ec43333d051bf4f949acc70f90bf4db5489413ccf0d70e5"
+  },
+  "results/brand_postauth_trial_km.csv": {
+    "bytes": 2570,
+    "sha256": "dfc4dcacc0cc8dbd27f38705043c6094830fabba17e1e128bbe956c06ed9ba90"
+  },
+  "results/brand_qualifying_trials_ledger.csv": {
+    "bytes": 1204,
+    "sha256": "f52b64a17c67e0308bcf67eb724c8b84753fa448032d65a9c84eabb82312a65d"
+  },
+  "results/ctgov_259_trials.csv": {
+    "bytes": 50910,
+    "sha256": "39121f824b980f7fb4b7911dd3d1ce8cebf6df20c9798cb6a1061b1ab328de09"
+  },
+  "results/master_device_registry.csv": {
+    "bytes": 20301,
+    "sha256": "48a01f039429fdda5eadd012f689c52f2f9062cddea8c24f51cce8cea74b1e17"
+  },
+  "results/master_results.json": {
+    "bytes": 151582,
+    "sha256": "7847d20d475120d59b50f71c73c2a7293941a48384553c635f21636587aab52a"
+  },
+  "results/maude_13_audit.csv": {
+    "bytes": 3088,
+    "sha256": "b56164208f37fd4eba3f1e0fc3c43a9ef8af0268cc111160e2caf33172adc73c"
+  },
+  "results/oa68_vs_nonoa95_bias.csv": {
+    "bytes": 919,
+    "sha256": "66ed1cc173779284f80808784a8055f4643282674d32458a4d6655284fd7af86"
+  },
+  "results/pmc_oa_68_fulltext_audit.csv": {
+    "bytes": 9923,
+    "sha256": "5ef8b4f724431d17fcdbf885437c00ed52176d94000f03ad302e9e9848eb2035"
+  },
+  "results/predicate_edges_augmented60.csv": {
+    "bytes": 1710,
+    "sha256": "06e76e11de77c3485bc842c676dc6e085a1521060f10ec4ed4e20d07f83d55cd"
+  },
+  "results/predicate_edges_baseline.csv": {
+    "bytes": 1370,
+    "sha256": "264efc1e818aefaf6adf5ee6d7e71571860f19082dd24a738cf17e171aab2511"
+  },
+  "results/primary_and_sensitivity_16_specs.csv": {
+    "bytes": 2160,
+    "sha256": "af91f16c099d2affb11f200cd39bb2aa5d1557d06d95627b3d4397909c1e5821"
+  },
+  "results/pubmed_115_nometric_manifest.json": {
+    "bytes": 46111,
+    "sha256": "e04abcc9721445e4165b5f3813725954c7b9e153eb93210e1f16fbb49447c1c5"
+  },
+  "results/pubmed_14_truncated_fullabstract_audit.json": {
+    "bytes": 9763,
+    "sha256": "5e9768b2b8db442a34e15836359ab1be4b60bc82b299f6335c20204c26ae1893"
+  },
+  "results/pubmed_163_adjudication.csv": {
+    "bytes": 48403,
+    "sha256": "7d4a0ed9a7532797c9d1e1b9587c7d52897f75a48ca25cb7c1e45c0139c4af28"
+  },
+  "results/pubmed_163_adjudication.json": {
+    "bytes": 130609,
+    "sha256": "57f99eafb41e5e0820174dabf1edd1a2bf85731fe6564604457d0d09b21c9c1d"
+  },
+  "results/pubmed_163_validation.csv": {
+    "bytes": 17529,
+    "sha256": "7f66d810660f80b131754de7f7eb85d9174f72ddd6798a9b7e6e59655fbd61bf"
+  },
+  "results/pubmed_auc_corpus.csv": {
+    "bytes": 7940,
+    "sha256": "d2937231eadec98434568b6c43e20721af1987b8c7161df8c2946c60973baf83"
+  },
+  "results/r_km_stats.json": {
+    "bytes": 6218,
+    "sha256": "2bb787802c410e0febb524ffa3cdd245c2a794d2662c6d26bf02eed1009545ad"
+  },
+  "results/recalls_7_audit.csv": {
+    "bytes": 1590,
+    "sha256": "5e1384d870304eeeb716cf110a7774cf362197483a4a36501467735a801ede88"
+  },
+  "results/tables/table1_8codes_ai_profile.csv": {
+    "bytes": 2496,
+    "sha256": "b17f6c6316ebd9ee027410e725c14753714112bd63f090bf647b6704e1fca31c"
+  },
+  "results/tables/table_s1_8codes.csv": {
+    "bytes": 1034,
+    "sha256": "28f54c1e67af017b59dc23c8090583859c83ffe7d94680ab656fa80945c459a4"
+  },
+  "results/verified_14_fda_pdf_clinical_validation.csv": {
+    "bytes": 7223,
+    "sha256": "ccdee251733b414ebcf8f7d9b6445be18feab75859ab2efe487a8c641a863124"
+  },
+  "results/verified_14_fda_pdf_edges.csv": {
+    "bytes": 7223,
+    "sha256": "ccdee251733b414ebcf8f7d9b6445be18feab75859ab2efe487a8c641a863124"
+  }
+}

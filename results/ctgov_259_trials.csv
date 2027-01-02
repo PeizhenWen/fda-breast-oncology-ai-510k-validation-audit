@@ -1,0 +1,260 @@
+nct_id,status,start_date,start_year,study_type,is_interventional,is_rct,is_prospective,is_retrospective,is_multisite,has_results,is_completed,is_industry,enrollment,modality,n_sites,n_countries,continents,matched_brand,brief_title
+NCT07702708,RECRUITING,2026-06-01,2026,OBSERVATIONAL,0,0,1,0,1,0,0,0,100,Radiology AI,5,1,Asia,,Pre-Treatment DCE-MRI AI Models Predict Neoadjuvant Chemotherapy Response in HR+/HER2- Breast Cancer
+NCT05933876,RECRUITING,2022-12-01,2022,OBSERVATIONAL,0,0,0,0,1,0,0,0,2000,Multimodal / Other AI,21,1,Europe,,The Impact of Radiotherapy on Oligometastatic Cancer
+NCT07945548,NOT_YET_RECRUITING,2026-11-13,2026,OBSERVATIONAL,0,0,0,1,0,0,0,1,8001,Digital Pathology AI,0,0,,,A Study Characterizing the Elevated Liver Enzymes in Ribociclib Treated HR+ HER2- Advanced Breast Cancer Patients Using 
+NCT07598084,NOT_YET_RECRUITING,2026-06-01,2026,OBSERVATIONAL,0,0,0,0,0,0,0,0,12000,Radiology AI,0,0,,,Non-Contrast Breast MRI Diagnosis and Risk Stratification Using DWI-Generated Synthetic Contrast Enhancement
+NCT07186296,RECRUITING,2025-05-09,2025,OBSERVATIONAL,0,0,0,0,1,0,0,1,1400,Multimodal / Other AI,9,1,North America,,EXoPERT EMERALD Clinical Study
+NCT07190066,RECRUITING,2025-04-22,2025,INTERVENTIONAL,1,0,1,0,1,0,0,0,300,Multimodal / Other AI,7,4,Europe;Other,,MELIORA Data Collection Campaigns
+NCT05892380,UNKNOWN,2023-07-01,2023,OBSERVATIONAL,0,0,1,0,0,0,0,0,800,Radiology AI,1,1,Asia,,The Clinical Value of an Artificial Intelligence System Using Abbreviated Protocol of Breast MRI Facilitates Classificat
+NCT05789901,RECRUITING,2024-03-01,2024,INTERVENTIONAL,1,0,1,0,1,0,0,0,400,Multimodal / Other AI,2,1,North America,,The MARVIN Chatbots to Provide Information for Different Health Conditions
+NCT06977698,RECRUITING,2023-10-01,2023,OBSERVATIONAL,0,0,0,0,0,0,0,0,120,Multimodal / Other AI,1,1,Europe,,Intra-operative Detection of Positive Margins and Lymph Nodes in Breast Surgery
+NCT07512271,ACTIVE_NOT_RECRUITING,2026-07-14,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,35,Multimodal / Other AI,1,1,North America,,Generative AI Patient Education Module for Breast Oncology
+NCT05628077,UNKNOWN,2022-12-30,2022,OBSERVATIONAL,0,0,0,0,0,0,0,0,1200,Multimodal / Other AI,1,1,Asia,,Prevalence and Risk Factors for Pain and Related Adverse Reactions Among Breast Cancer Survivors on Aromatase Inhibitors
+NCT06827132,COMPLETED,2025-10-25,2025,OBSERVATIONAL,0,0,0,1,1,0,1,1,603,Digital Pathology AI,2,2,Latin America;Sub-Saharan / Africa,,Observational Study Evaluate Pathology Practice Use Artificial Intelligence in Patient Suspected Lung and Breast Cancer
+NCT03829423,UNKNOWN,2019-04-01,2019,INTERVENTIONAL,1,0,1,0,0,0,0,0,1526,Radiology AI,0,0,,,An Enhanced Artificial Intelligence Breast MRI Interpretation System
+NCT06001528,UNKNOWN,2021-01-01,2021,OBSERVATIONAL,0,0,0,0,0,0,0,0,2400,Digital Pathology AI,1,1,Asia,,Serum and Tissue Metabolite-based Prediction of Sentinel Lymph Node Metastasis in Breast Cancer
+NCT07491055,NOT_YET_RECRUITING,2026-04-01,2026,OBSERVATIONAL,0,0,1,0,0,0,0,0,1400,Radiology AI,0,0,,,Wide-Angle Tomosynthesis and AI in Diagnostic Mammography
+NCT06270355,NOT_YET_RECRUITING,2024-04-08,2024,INTERVENTIONAL,1,1,1,0,0,0,0,0,70000,Radiology AI,0,0,,,Stockholm Mammography Risk Stratified Trial
+NCT07826338,RECRUITING,2026-06-22,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,70,Multimodal / Other AI,1,1,Middle East / MENA,,Artificial Intelligence-supported Mobile Application for Patients With Breast Cancer
+NCT06717984,RECRUITING,2024-01-11,2024,OBSERVATIONAL,0,0,1,0,0,0,0,0,500,Digital Pathology AI,1,1,Other,,AI Model for Classifying Breast Cancer From Histopathology Images
+NCT07974954,NOT_YET_RECRUITING,2026-12-21,2026,INTERVENTIONAL,1,0,1,0,0,0,0,0,111,Radiology AI,1,1,Asia,,Culmerciclib Combined With Aromatase Inhibitor for Neoadjuvant Therapy in HR+/HER2- Early-Stage Breast Cancer
+NCT05009277,UNKNOWN,2021-08-30,2021,OBSERVATIONAL,0,0,1,0,0,0,0,1,500,Radiology AI,1,1,Latin America,,Study To Evaluate The Sensitivity Of The Linda Thermal Device
+NCT06499077,ACTIVE_NOT_RECRUITING,2021-06-03,2021,OBSERVATIONAL,0,0,1,0,0,0,0,0,1000,Multimodal / Other AI,1,1,Europe,,Non-invasive Detection of Breast Cancer by Breath Analysis
+NCT04025541,RECRUITING,2018-05-29,2018,INTERVENTIONAL,1,0,1,0,1,0,0,0,992,Multimodal / Other AI,2,1,Europe,,Analysis of Circulating Tumor Markers in Blood
+NCT07814872,NOT_YET_RECRUITING,2026-09-01,2026,OBSERVATIONAL,0,0,0,1,0,0,0,0,30000,Radiology AI,1,1,North America,,A Preregistered Multi-Cohort Evaluation of the FATHOM AI System for Molecular Testing Prioritization to Support Clinical
+NCT06512350,RECRUITING,2025-02-25,2025,OBSERVATIONAL,0,0,1,0,1,0,0,1,5175,Radiology AI,5,2,North America,,Identifying Patterns in the Breath of Individuals With Breast Cancer
+NCT06102018,UNKNOWN,2022-06-22,2022,OBSERVATIONAL,0,0,1,0,0,0,0,0,150,Digital Pathology AI,1,1,Asia,,Diagnostic Biomarkers Exploration of Breast Cancer From Serum and Urine
+NCT07671690,NOT_YET_RECRUITING,2026-06-01,2026,INTERVENTIONAL,1,0,0,1,0,0,0,0,1800,Radiology AI,0,0,,,Prediction of Neoadjuvant Therapy Efficacy and Prognosis for Breast Cancer Based on Multimodal Data
+NCT07063667,NOT_YET_RECRUITING,2025-08-01,2025,OBSERVATIONAL,0,0,0,1,0,0,0,0,900,Radiology AI,1,1,Asia,,Artificial Intelligence Model-Assisted Accurate Diagnosis of Early-Stage Breast Cancer
+NCT05582499,RECRUITING,2022-11-01,2022,INTERVENTIONAL,1,1,1,0,0,0,0,0,716,Multimodal / Other AI,1,1,Asia,,Fudan University Shanghai Cancer Center Breast Cancer Precision Platform Series Study- Neoadjuvant Therapy
+NCT00173303,UNKNOWN,2006-01-01,2006,OBSERVATIONAL,0,0,0,0,0,0,0,0,3000,Radiology AI,1,1,Asia,,The Diagnostic Efficacy of Computer-Aided Detection (CAD) in Full-Field Digital Mammography (FFDM)- A Prospective Study
+NCT06541587,UNKNOWN,2024-03-01,2024,INTERVENTIONAL,1,1,1,0,0,0,0,0,60,Multimodal / Other AI,1,1,Asia,,Smart VR Mindfulness for Breast Cancer: Integrating Biofeedback and Evaluating Chemotherapy Effectiveness
+NCT05021055,UNKNOWN,2021-09-01,2021,OBSERVATIONAL,0,0,1,0,0,0,0,0,277,Radiology AI,0,0,,,Multicentric Study for External Validation of a Deep Learning Model for Mammographic Breast Density Categorization
+NCT05300464,RECRUITING,2023-01-07,2023,INTERVENTIONAL,1,0,1,0,1,0,0,1,600,Radiology AI,4,2,Europe,,A Clinical Investigation to Confirm the Ability of MammoWave in Breast Lesions Detection
+NCT07743190,RECRUITING,2027-01-01,2027,INTERVENTIONAL,1,0,1,0,1,0,0,0,55,Digital Pathology AI,2,1,North America,,A Phase II Study of Biomarker-Guided De-escalation Using Anthracycline-Free Neoadjuvant Chemoimmunotherapy in Early-Stag
+NCT06642948,UNKNOWN,2024-10-20,2024,INTERVENTIONAL,1,1,1,0,0,0,0,0,80,Multimodal / Other AI,1,1,Asia,,AI-based Skeleton Recognition System for Rehabilitation Exercise in Breast Cancer Survivors: A Randomized Controlled Tri
+NCT04999826,COMPLETED,2021-04-01,2021,OBSERVATIONAL,0,0,1,0,0,0,1,0,105,Multimodal / Other AI,1,1,North America,,Multiscale Omics for the Development of a Cohort Database and Study Platform in Breast Cancer Survivors
+NCT04967352,UNKNOWN,2021-07-19,2021,OBSERVATIONAL,0,0,1,0,0,0,0,0,500,Multimodal / Other AI,1,1,North America,,Predicting Chronic Pain Following Breast Surgery
+NCT06546072,COMPLETED,2011-03-23,2011,OBSERVATIONAL,0,0,0,1,0,0,1,0,1199,Radiology AI,0,0,,,Deep Learning With MRI-based Multimodal-data Fusion Enhanced Postoperative Risk Stratification of Breast Cancer
+NCT05675085,UNKNOWN,2020-01-20,2020,INTERVENTIONAL,1,0,1,0,0,0,0,0,10269,Radiology AI,1,1,Europe,,Risk-Based Breast Screening in Young Women
+NCT06232070,UNKNOWN,2024-02-01,2024,OBSERVATIONAL,0,0,1,0,0,0,0,1,5500,Radiology AI,1,1,Europe,Lunit INSIGHT MMG/DBT,Real World Evaluation of Lunit INSIGHT MMG Technology
+NCT07943494,NOT_YET_RECRUITING,2026-11-09,2026,OBSERVATIONAL,0,0,0,0,0,0,0,0,51000,Multimodal / Other AI,1,1,Asia,,Multimodal LLM for Breast Cancer Radiotherapy Target Auto-Contouring and Planning
+NCT06738459,RECRUITING,2025-01-01,2025,OBSERVATIONAL,0,0,0,1,1,0,0,0,1500,Radiology AI,4,2,Europe,,Precision Retrospective Integrative Study for Metastatic Lymph Nodes in Breast Cancer
+NCT06686459,RECRUITING,2025-04-06,2025,INTERVENTIONAL,1,0,1,0,0,0,0,0,860,Multimodal / Other AI,1,1,Asia,,A Phase II Clinical Trial of Artificial Intelligence-assisted One-stop Radiotherapy for Breast Cancer After Breast-conse
+NCT05912062,UNKNOWN,2021-03-22,2021,OBSERVATIONAL,0,0,1,0,0,0,0,0,80,Digital Pathology AI,1,1,Europe,,Early On-treatment Transcriptional Profiling as Predictor of Response in Early-stage HER2-positive Breast Cancer
+NCT06604078,COMPLETED,2024-09-05,2024,OBSERVATIONAL,0,0,0,0,0,0,1,0,199,Radiology AI,1,1,North America,,Breast Cancer AI Imaging Study
+NCT03887598,UNKNOWN,2019-01-18,2019,OBSERVATIONAL,0,0,1,0,0,0,0,0,2000,Radiology AI,1,1,Asia,,Application of Ultrasound Artificial Intelligence and Elastography in Differential Diagnosis of Breast Nodules
+NCT03708978,COMPLETED,2018-04-05,2018,OBSERVATIONAL,0,0,0,0,1,0,1,0,5809,Radiology AI,8,1,Asia,,Development of Artificial Intelligence System for Detection and Diagnosis of Breast Lesion Using Mammography
+NCT05833802,UNKNOWN,2023-02-15,2023,OBSERVATIONAL,0,0,1,0,0,0,0,0,25,Multimodal / Other AI,1,1,Asia,,Computation Prediction of Drug Response Based on Omics Data
+NCT06934239,RECRUITING,2025-10-15,2025,INTERVENTIONAL,1,1,1,0,1,0,0,0,500000,Radiology AI,6,1,North America,,A Trial Comparing Screening Mammography With and Without Assistance From Artificial Intelligence for Breast Cancer Detec
+NCT05401877,COMPLETED,2021-05-01,2021,OBSERVATIONAL,0,0,0,1,0,0,1,0,300,Multimodal / Other AI,1,1,Asia,,Factors Affecting Rehabilitation Time for Postoperative Complications Among Breast Cancer Patients
+NCT04824378,UNKNOWN,2016-10-01,2016,OBSERVATIONAL,0,0,0,1,0,0,0,0,200,Radiology AI,1,1,Asia,,Study on Classification Method of Indocyanine Green Lymphography Based on Deep Learning
+NCT05222464,COMPLETED,2022-02-25,2022,INTERVENTIONAL,1,0,1,0,0,0,1,0,56,Multimodal / Other AI,1,1,North America,,Utilizing MyChart to Assess the Effectiveness of Interventions for Vasomotor Symptoms: A Feasibility Study
+NCT07842055,COMPLETED,1996-12-10,1996,OBSERVATIONAL,0,0,0,1,0,0,1,0,3648,Digital Pathology AI,1,1,Europe,,AI-based Prognostic Factors Identification in Early-stage Invasive Lobular Breast Carcinoma
+NCT00756834,TERMINATED,2006-11-01,2006,OBSERVATIONAL,0,0,0,1,0,0,0,1,135,Radiology AI,1,1,North America,,Case Collection Study for Collecting Images for the Development and Validation of Computer Aided Detection Software
+NCT04996615,UNKNOWN,2021-09-01,2021,OBSERVATIONAL,0,0,1,0,1,0,0,0,5000,Radiology AI,2,1,Asia,,Artificial Intelligence Analysis for Magnetic Resonance Imaging in Screening Breast Cancer in High-risk Women
+NCT07327970,RECRUITING,2026-01-20,2026,OBSERVATIONAL,0,0,1,0,0,0,0,0,150,Digital Pathology AI,1,1,Asia,,Prospective Validation of Ataraxis AI Test for Predicting Treatment Response in Neoadjuvant Breast Cancer
+NCT00610831,WITHDRAWN,2007-05-01,2007,INTERVENTIONAL,1,0,1,0,0,0,0,0,0,Radiology AI,1,1,North America,,Computed Radiography (CR) Data Collection for Mammography Computer Aided Detection (CAD)
+NCT05070884,UNKNOWN,2023-06-01,2023,OBSERVATIONAL,0,0,0,1,1,0,0,0,5000,Multimodal / Other AI,8,8,Europe;Latin America;Middle East / MENA;Other,,Clinical Validation of Radiomics Artificial Intelligence: Application to Breast Cancer Treatment Planning
+NCT07200427,RECRUITING,2026-03-01,2026,INTERVENTIONAL,1,1,1,0,1,0,0,0,2080,Multimodal / Other AI,7,4,Europe;Other,,MELIORA Virtual Coach Intervention for Breast Cancer Prevention
+NCT05435352,TERMINATED,2022-06-06,2022,OBSERVATIONAL,0,0,1,0,1,0,0,1,34,Digital Pathology AI,3,1,Europe,,Image-based AI Predictive Biomarkers for Precision Neoadjuvant Triple-negative Breast Cancer Treatment
+NCT07140107,ENROLLING_BY_INVITATION,2025-08-14,2025,INTERVENTIONAL,1,1,1,0,0,0,0,0,130,Multimodal / Other AI,1,1,Other,,Effectiveness of Original vs. AI-Generated Plain Language Summaries of Systematic Reviews
+NCT07244094,RECRUITING,2025-11-15,2025,OBSERVATIONAL,0,0,0,1,1,0,0,0,400,Digital Pathology AI,4,1,Asia,,A Study on Predicting the Risk of Distant Metastasis in Breast Cancer Using AI-Generated Spatial Pathological Maps
+NCT00450359,COMPLETED,2006-09-01,2006,INTERVENTIONAL,1,1,1,0,1,0,1,0,30000,Radiology AI,4,1,Europe,,Computer-Aided Breast Cancer Detection in Women Undergoing Screening Mammography
+NCT06955702,RECRUITING,2023-11-15,2023,INTERVENTIONAL,1,0,1,0,1,0,0,0,120,Multimodal / Other AI,2,1,Europe,,Effect of Cryotherapy in the Prevention of Madarosis Produced by Chemotherapy in Breast Cancer Patients
+NCT07075679,RECRUITING,2025-10-06,2025,INTERVENTIONAL,1,1,1,0,0,0,0,0,8000,Radiology AI,1,1,Europe,ProFound AI / PowerLook (iCAD),Screening Mammography: Single Reading by One Radiologist With AI vs. Double Reading by Two Radiologists (AI-BCSQ)
+NCT00749255,TERMINATED,2008-05-01,2008,OBSERVATIONAL,0,0,1,0,0,0,0,0,200,Radiology AI,1,1,North America,,Collect Breast Cancer Patients' Digital Mammography Images With Corresponding Reports for the Development of Software
+NCT06310330,RECRUITING,2024-03-08,2024,INTERVENTIONAL,1,1,1,0,0,0,0,0,250,Radiology AI,1,1,Europe,,TRUST-ACE - Anticancer-treatment Cardiotoxicity Identification by Echocardiography
+NCT05836246,UNKNOWN,2020-09-01,2020,OBSERVATIONAL,0,0,1,0,0,0,0,0,196,Radiology AI,1,1,Asia,,The Development of Quantitative Ultrasound Imaging Software Platform
+NCT07595718,RECRUITING,2026-04-02,2026,OBSERVATIONAL,0,0,1,0,0,0,0,0,1000,Radiology AI,1,1,Asia,,AI-Based Phenome Data Analysis for Predicting the Onset of Major Diseases
+NCT04535466,UNKNOWN,2020-09-01,2020,OBSERVATIONAL,0,0,1,0,0,0,0,0,1000,Digital Pathology AI,1,1,Asia,,Diagnosis Predictive Modle for Dense Density Breast Tissue Based on Radiomics
+NCT07411443,RECRUITING,2025-01-01,2025,INTERVENTIONAL,1,0,1,0,0,0,0,0,16000,Radiology AI,1,1,Asia,,AI-Enhanced Imaging in Population Breast Cancer Screening
+NCT07409298,ENROLLING_BY_INVITATION,2025-07-05,2025,INTERVENTIONAL,1,1,1,0,0,0,0,0,300,Multimodal / Other AI,1,1,Asia,,Impact of an Artificial Intelligence-Based Management Model on Psychological and Behavioral Outcomes in Breast Cancer Pa
+NCT04671498,UNKNOWN,2020-11-03,2020,OBSERVATIONAL,0,0,0,0,1,0,0,1,1200,Radiology AI,3,1,North America,,"Droplet-BC Screening Test for the Detection of Breast Cancer, the DROPLET-BC Study"
+NCT06440018,UNKNOWN,2024-07-20,2024,OBSERVATIONAL,0,0,1,0,0,0,0,1,5350,Multimodal / Other AI,1,1,Asia,,INSPIRE: a Multi-Cancer Early Detection Study
+NCT05768451,UNKNOWN,2023-04-01,2023,OBSERVATIONAL,0,0,0,1,0,0,0,0,200,Radiology AI,0,0,,,Ultrasound Radiomics for Predicting Breast Cancer and Axillary Lymph Node Metastasis
+NCT07462351,ACTIVE_NOT_RECRUITING,2026-03-11,2026,INTERVENTIONAL,1,0,1,0,0,0,0,0,4800,Radiology AI,1,1,Sub-Saharan / Africa,,System-integrated Point-of-Care Ultrasound in Breast Cancer Screening
+NCT07937150,NOT_YET_RECRUITING,2026-12-01,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,76,Multimodal / Other AI,0,0,,,"The Impact of Artificial Intelligence-Based Health Intervention (AI-HEALS), Based on Symptom Management Theory, on Quali"
+NCT05550090,UNKNOWN,2022-09-16,2022,OBSERVATIONAL,0,0,1,0,0,0,0,0,40,Radiology AI,1,1,Asia,,Dynamic Contrast-enhanced MRI Combined With IVIM-DWI for Early Prediction of Chemosensitivity in Liver MBC
+NCT04688086,COMPLETED,2018-12-15,2018,OBSERVATIONAL,0,0,1,0,0,1,1,1,687,Radiology AI,1,1,Asia,,A Prospective Study to Evaluate Clinical Performance of Thermalytix in Detecting Breast Cancers
+NCT05184790,RECRUITING,2023-02-28,2023,OBSERVATIONAL,0,0,1,0,1,0,0,0,300,Multimodal / Other AI,4,1,Oceania,,LEARN: Learning Environment for Artificial Intelligence in Radiotherapy New Technology
+NCT07205276,NOT_YET_RECRUITING,2025-10-01,2025,INTERVENTIONAL,1,0,1,0,0,0,0,0,30000,Radiology AI,0,0,,,AI-Based Self-Supervised Learning Model Using Non-Contrast Breast MRI for Early Screening and Clinical Utility Evaluatio
+NCT07718841,RECRUITING,2026-09-30,2026,OBSERVATIONAL,0,0,1,0,1,0,0,0,300,Multimodal / Other AI,10,1,Europe,,neoAGORA: Exploring Clinical Utility of Serial Liquid Biopsy (ctDNA) in Patients With Early-Stage Breast Cancer
+NCT06708910,RECRUITING,2025-07-18,2025,OBSERVATIONAL,0,0,1,0,0,0,0,0,460,Radiology AI,1,1,Europe,,AI-based pCR Assessment/Prediction in HER2-Positive BC Using PET/MRI
+NCT05968157,COMPLETED,2024-02-04,2024,INTERVENTIONAL,1,0,1,0,0,0,1,0,145,Radiology AI,1,1,North America,,MIRAI-MRI: Comparing Screening MRI for Patients at High Risk for Breast Cancer Identified by Mirai and Tyrer-Cuzick
+NCT06447532,ENROLLING_BY_INVITATION,2024-08-01,2024,OBSERVATIONAL,0,0,0,1,1,0,0,0,4500,Digital Pathology AI,13,8,Asia;Europe;Latin America;Middle East / MENA;North America,,Use of Machine Learning Techniques for Serial Assessment of Systemic Inflammatory Markers in Breast Cancer Patients
+NCT07500428,RECRUITING,2026-03-12,2026,OBSERVATIONAL,0,0,0,1,0,0,0,0,1380,Radiology AI,1,1,Asia,,Construction of a Benchmark for Breast Ultrasound AI Interpretation and Performance Evaluation of Multimodal AI Models
+NCT07187726,RECRUITING,2025-10-07,2025,INTERVENTIONAL,1,1,1,0,1,0,0,0,724,Digital Pathology AI,27,2,Europe,,Arm Swelling Occurence in Breast Cancer Patients With Nodal Radiotherapy: Impact of Informing Them of AI-predicted Risk
+NCT07389200,NOT_YET_RECRUITING,2028-01-01,2028,OBSERVATIONAL,0,0,0,0,0,0,0,0,400,Radiology AI,0,0,,,Application of Multimodal MRI-based Radiomics in Histological Grading and Prognostic Assessment of Breast Cancer
+NCT04489992,UNKNOWN,2020-02-21,2020,OBSERVATIONAL,0,0,1,0,0,0,0,0,133000,Multimodal / Other AI,1,1,Other,,Experiment on the Use of Innovative Computer Vision Technologies for Analysis of Medical Images in the Moscow Healthcare
+NCT05800132,COMPLETED,2023-06-01,2023,INTERVENTIONAL,1,0,1,0,1,0,1,1,3500,Radiology AI,7,1,Europe,MammoScreen (Therapixel),Diagnostic Performance of Breast Cancer Screening Second Reading Process Assisted by AI
+NCT07587086,RECRUITING,2022-06-14,2022,OBSERVATIONAL,0,0,1,0,0,0,0,0,195,Radiology AI,1,1,Asia,,Fluorocholine PET/MR in Breast Cancer
+NCT06187350,COMPLETED,2023-08-01,2023,OBSERVATIONAL,0,0,1,0,0,0,1,0,60000,Radiology AI,1,1,Europe,,The Use of AI to Safely Reduce the Workload in Breast Cancer Screening With Mammography in Region Östergötland
+NCT07236658,COMPLETED,2025-07-01,2025,OBSERVATIONAL,0,0,1,0,0,0,1,0,80,Multimodal / Other AI,1,1,Middle East / MENA,,Deep Learning for Musculoskeletal Complications in Breast Cancer
+NCT05253170,NOT_YET_RECRUITING,2022-04-01,2022,INTERVENTIONAL,1,1,1,0,0,0,0,0,622,Multimodal / Other AI,0,0,,,Hypo Versus Conventional Fractionation in Reconstructed-Breast Cancer Mastectomy Patients
+NCT06632886,RECRUITING,2024-10-07,2024,INTERVENTIONAL,1,0,1,0,0,0,0,0,1000000,Radiology AI,1,1,Asia,,AI-Assisted Non-Contrast CT for Multi-Cancer Screening
+NCT03164863,UNKNOWN,2017-03-06,2017,OBSERVATIONAL,0,0,1,0,0,0,0,1,150,Digital Pathology AI,1,1,North America,,Onco4D(TM) Biodynamic Chemotherapy Selection for Breast Cancer Patients
+NCT06061835,UNKNOWN,2023-05-06,2023,INTERVENTIONAL,1,0,1,0,1,0,0,0,135,Multimodal / Other AI,2,1,Other,,Non-contrast Magnetic Resonance Angiography in Deep Inferior Epigastric Perforator Flap Breast Reconstruction Planning
+NCT05767424,ACTIVE_NOT_RECRUITING,2022-07-22,2022,OBSERVATIONAL,0,0,1,0,0,0,0,0,1426,Radiology AI,1,1,Europe,,Prospective Observational Study for Breast Microcalcifications' Classification With Artificial Intelligence Techniques
+NCT06486155,UNKNOWN,2024-08-01,2024,OBSERVATIONAL,0,0,1,0,0,0,0,0,2200,Digital Pathology AI,0,0,,,Evaluation of Axillary Lymph Node Metastasis Status of Breast Cancer Based on Pathological Images and Virtual Staining
+NCT06622967,UNKNOWN,2024-09-15,2024,INTERVENTIONAL,1,0,1,0,0,0,0,0,100,Radiology AI,1,1,Asia,CadAI-B Dx (BeamWorks),KNUCH CadAI-B-1(KCB-1)
+NCT06075953,RECRUITING,2024-02-17,2024,INTERVENTIONAL,1,1,1,0,1,0,0,0,400,Radiology AI,31,1,North America,,DCIS: RECAST Trial Ductal Carcinoma In Situ: Re-Evaluating Conditions for Active Surveillance Suitability as Treatment
+NCT07541703,ACTIVE_NOT_RECRUITING,2026-04-01,2026,OBSERVATIONAL,0,0,0,1,0,0,0,1,2200,Digital Pathology AI,1,1,Europe,,"Independent, External, Blinded Retrospective Validation of an AI-based Prognostic Assay in ER-Positive/HER2-Negative Ear"
+NCT06663228,UNKNOWN,2024-07-17,2024,OBSERVATIONAL,0,0,1,0,0,0,0,0,100,Radiology AI,1,1,Asia,,Rapid Histologic Assessment for Stereotactic Breast Biopsy: Enhancing Early Detection With Miniature Mass Spectrometry a
+NCT03538223,COMPLETED,2018-03-05,2018,INTERVENTIONAL,1,1,1,0,0,0,1,0,60,Multimodal / Other AI,1,1,Europe,,Music Listening in Radiotherapy Treatment
+NCT05196087,RECRUITING,2022-07-20,2022,OBSERVATIONAL,0,0,1,0,0,0,0,0,800,Multimodal / Other AI,1,1,North America,,Non-Invasive Artificial Intelligence-Based Platform MonIToring Program (NIP IT!)
+NCT04197999,TERMINATED,2019-11-21,2019,INTERVENTIONAL,1,0,1,0,0,0,0,1,4,Multimodal / Other AI,1,1,North America,,A Study to Determine Safety and Tolerability of GMI-1359 in Subjects With HR+ Metastatic Breast Cancer
+NCT05441098,UNKNOWN,2022-04-01,2022,OBSERVATIONAL,0,0,0,1,0,0,0,0,1821,Digital Pathology AI,1,1,Asia,,Construction and Validation of an Assessment Model of PCR After NAT on Breast Cancer Patients With AI Technology
+NCT03992521,UNKNOWN,2018-10-01,2018,OBSERVATIONAL,0,0,0,0,0,0,0,0,59,Digital Pathology AI,1,1,Europe,,Breast Cancer Liquid Biopsy Stratification
+NCT05450016,RECRUITING,2021-10-04,2021,OBSERVATIONAL,0,0,0,1,0,0,0,0,720,Multimodal / Other AI,1,1,Asia,,Assessment of the Breast Cosmesis Using Deep Neural Networks: an Exploratory Study (ABCD)
+NCT04996316,ENROLLING_BY_INVITATION,2022-09-07,2022,OBSERVATIONAL,0,0,1,0,0,0,0,0,1141,Radiology AI,1,1,North America,,MammoScreen Breast Cancer Risk Assessment and Decision Aid for Breast Cancer Screening and Referrals
+NCT04461990,UNKNOWN,2020-12-01,2020,OBSERVATIONAL,0,0,1,0,0,0,0,0,1500,Digital Pathology AI,1,1,Asia,,Clinical Study of Imaging Genomics Based on Machine Learning for BCIG
+NCT07739121,RECRUITING,2026-05-01,2026,OBSERVATIONAL,0,0,1,0,1,0,0,0,100,Multimodal / Other AI,5,1,Europe,,Benchmarking Large Language Models Against Tumour Boards for Oncology Treatment Recommendations
+NCT04354675,COMPLETED,2021-06-29,2021,INTERVENTIONAL,1,1,1,0,0,0,1,0,35,Multimodal / Other AI,1,1,North America,,Effectiveness of AI Genetic Counseling Program vs In-person Genetic Counseling in Breast Cancer
+NCT05796219,COMPLETED,2019-02-22,2019,INTERVENTIONAL,1,0,1,0,0,0,1,0,154,Radiology AI,1,1,Europe,,Automated Low Dose Risk Assessment Mammography (ALDRAM)
+NCT07214883,RECRUITING,2025-09-03,2025,OBSERVATIONAL,0,0,0,0,0,0,0,0,20000,Radiology AI,1,1,North America,,UCF MammoChat: Image Repository
+NCT04874064,RECRUITING,2019-12-05,2019,OBSERVATIONAL,0,0,1,0,1,0,0,0,130,Multimodal / Other AI,3,1,North America,,TRIple Negative Breast Cancer Markers In Liquid Biopsies Using Artificial Intelligence
+NCT02505698,WITHDRAWN,2015-10-01,2015,OBSERVATIONAL,0,0,1,0,0,0,0,1,0,Radiology AI,1,1,Middle East / MENA,,A Data Collection Study for the Evaluation of a Novel Infra-red Breast Imaging System for Risk Assessment
+NCT07505797,RECRUITING,2025-12-16,2025,OBSERVATIONAL,0,0,1,0,1,0,0,1,800,Radiology AI,2,1,North America,,ATUSA Ultrasound Diagnostic Imaging for Breast Lesions Evaluation (AUDIBLE) - iSono Health
+NCT06032390,RECRUITING,2024-11-25,2024,INTERVENTIONAL,1,1,1,0,0,0,0,0,150000,Radiology AI,1,1,Europe,,Artificial Intelligence in Mammography Screening in Norway
+NCT05727813,COMPLETED,2022-09-01,2022,INTERVENTIONAL,1,0,1,0,0,0,1,0,20,Radiology AI,1,1,Europe,,To Detect Cryoimmunologic Response Induced by Early Breast Cancer Ultrasound-guided Cryoablation (ICE-study)
+NCT00241046,TERMINATED,2002-04-01,2002,INTERVENTIONAL,1,0,1,0,0,0,0,1,13,Multimodal / Other AI,0,0,,,Letrozole in the Treatment of 1st and 2nd Line Hormone Receptor Positive Breast Cancer: Pre-therapeutic Risk Assessment
+NCT07492121,NOT_YET_RECRUITING,2026-09-01,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,180,Radiology AI,1,1,Europe,,Screening for Brain Metastases
+NCT06856616,ACTIVE_NOT_RECRUITING,2025-05-13,2025,OBSERVATIONAL,0,0,0,1,0,0,0,0,6000,Digital Pathology AI,1,1,Asia,,Predicting Long-Term Clinical Outcomes in Chinese Breast Cancer Patients Receiving Neoadjuvant Chemotherapy
+NCT07131735,RECRUITING,2023-12-18,2023,OBSERVATIONAL,0,0,1,0,1,0,0,0,30,Multimodal / Other AI,2,1,Latin America,,Intraoperative Detection of Breast Cancer by Electrosurgical Gas Analysis and Artificial Intelligence
+NCT07038785,RECRUITING,2025-07-22,2025,OBSERVATIONAL,0,0,1,0,1,0,0,1,1204,Radiology AI,6,2,Middle East / MENA;North America,,Identification of Breast Cancer in Breath Samples Using Trained Detection Dogs
+NCT03858738,COMPLETED,2015-04-20,2015,OBSERVATIONAL,0,0,0,0,0,0,1,1,274,Multimodal / Other AI,0,0,,,A Pilot Study on Use of Liquid Crystal Contact Thermography to Detect Early Breast Cancer
+NCT06110845,NOT_YET_RECRUITING,2023-12-01,2023,OBSERVATIONAL,0,0,1,0,0,0,0,0,800,Multimodal / Other AI,1,1,Europe,,CLinical Evaluation Of a comPuter Algorithm To Report BreAst cAncers (CLEOPATRAA)
+NCT06904365,COMPLETED,2025-04-08,2025,OBSERVATIONAL,0,0,1,0,0,0,1,0,11,Multimodal / Other AI,1,1,North America,,Ovarian-Sparing Adaptive Radiotherapy in Young Adult Women
+NCT07556900,ACTIVE_NOT_RECRUITING,2025-10-01,2025,OBSERVATIONAL,0,0,0,1,0,0,0,0,785,Radiology AI,1,1,Other,,Exploring the Potential of Artificial Intelligence for Earlier Breast Cancer Detection: A Retrospective Multi-Reader Stu
+NCT07692230,ACTIVE_NOT_RECRUITING,2026-01-06,2026,OBSERVATIONAL,0,0,0,0,0,0,0,0,2000,Radiology AI,1,1,Asia,,MRI-Driven Precision Typing and Response Prediction in Luminal Breast Cancer
+NCT07426653,COMPLETED,2010-01-01,2010,OBSERVATIONAL,0,0,0,1,0,0,1,0,298,Digital Pathology AI,0,0,,,Predicting Pathologic Complete Response to Neoadjuvant Chemotherapy in Breast Cancer Using Machine Learning Models.
+NCT06943911,NOT_YET_RECRUITING,2025-04-20,2025,INTERVENTIONAL,1,1,1,0,0,0,0,0,122,Multimodal / Other AI,1,1,Middle East / MENA,,Reflects the Intervention (AI Chatbot)
+NCT06521788,COMPLETED,2020-09-01,2020,INTERVENTIONAL,1,1,1,0,1,0,1,0,21790,Radiology AI,3,1,Asia,,Artificial Intelligence Assisted Breast Ultrasound in Breast Cancer Screening
+NCT07121972,RECRUITING,2025-11-03,2025,INTERVENTIONAL,1,0,1,0,1,0,0,0,400,Radiology AI,4,1,North America,,Mirai-MRI: Validation of AI Models for Breast Cancer Risk
+NCT04879563,UNKNOWN,2021-02-01,2021,INTERVENTIONAL,1,0,1,0,1,0,0,0,500,Multimodal / Other AI,5,4,Europe,,Artificial Intelligence Supporting CAncer Patients Across Europe - the ASCAPE Project
+NCT07732686,NOT_YET_RECRUITING,2026-11-01,2026,OBSERVATIONAL,0,0,1,0,0,0,0,0,2000,Radiology AI,1,1,North America,,Analysis of Breath Volatile Organic Compounds Using Mass Spectrometry
+NCT07070128,RECRUITING,2025-08-20,2025,OBSERVATIONAL,0,0,1,0,1,0,0,1,800,Radiology AI,3,1,Latin America,,Screening Tool Artificial Intelligence-based for Predicting the Genetic Risk of BREAST Cancer
+NCT03063619,COMPLETED,2018-01-30,2018,INTERVENTIONAL,1,1,1,0,1,1,1,0,194,Radiology AI,5,1,North America,,Afimoxifene in Reducing the Risk of Breast Cancer in Women With Mammographically Dense Breast
+NCT04838756,COMPLETED,2021-04-12,2021,INTERVENTIONAL,1,1,1,0,0,0,1,0,100000,Radiology AI,1,1,Europe,,Mammography Screening With Artificial Intelligence (MASAI)
+NCT07844941,RECRUITING,2026-07-22,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,60,Multimodal / Other AI,1,1,Asia,,Artificial Intelligence (AI)-Based Personalized Exercise Coaching for Patients With Breast Cancer
+NCT06439940,UNKNOWN,2021-07-14,2021,OBSERVATIONAL,0,0,1,0,0,0,0,1,364,Multimodal / Other AI,1,1,Latin America,,Oncoliq: Early Breast Cancer Detection Based on Liquid Biopsies and microRNAs
+NCT07298252,COMPLETED,2025-01-01,2025,OBSERVATIONAL,0,0,0,1,1,0,1,1,222,Radiology AI,4,2,Europe;Other,,Diagnostic Accuracy of Carebot AI MMG in Mammography Screening: Multicenter MRMC Study
+NCT05371847,UNKNOWN,2022-04-26,2022,INTERVENTIONAL,1,0,1,0,0,0,0,0,150,Multimodal / Other AI,1,1,Europe,,Identifying Prognostic Variables for Persistent UL Dysfunctions After Breast Cancer Treatment -Reliability and Validity
+NCT04414033,COMPLETED,2018-02-01,2018,INTERVENTIONAL,1,0,1,0,0,0,1,0,37,Multimodal / Other AI,1,1,Middle East / MENA,,Bubble: A New VR-AI Way of Treatment for Hot Flashes in Women With Breast Cancer
+NCT07605195,NOT_YET_RECRUITING,2026-05-20,2026,INTERVENTIONAL,1,0,1,0,0,0,0,0,5000,Radiology AI,0,0,,,Research on the Whole-Process Intelligent Diagnosis and Treatment of Digital Breast Tomosynthesis Based on Deep Learning
+NCT07557654,RECRUITING,2026-05-06,2026,OBSERVATIONAL,0,0,1,0,0,0,0,0,5000,Radiology AI,1,1,Asia,,Opportunistic Breast Cancer Screening Using Non-Contrast Chest CT
+NCT06193707,NOT_YET_RECRUITING,2024-01-01,2024,INTERVENTIONAL,1,1,1,0,0,0,0,0,1250,Radiology AI,0,0,,,Intelligent Remote Intervention for High-risk Breast Cancer Populations
+NCT06518200,RECRUITING,2026-11-01,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,102,Multimodal / Other AI,1,1,Europe,,Preventing Breast Cancer Therapy-related Cardiovascular Toxicity With a Daily-adapted Program With Mhealth Support
+NCT04778670,UNKNOWN,2021-04-01,2021,INTERVENTIONAL,1,0,1,0,0,0,0,0,55579,Radiology AI,1,1,Europe,,Artificial Intelligence in Large-scale Breast Cancer Screening
+NCT06694181,RECRUITING,2025-11-29,2025,OBSERVATIONAL,0,0,0,1,0,0,0,0,300000,Multimodal / Other AI,1,1,North America,,Safe and Explainable AI
+NCT04674501,UNKNOWN,2020-12-22,2020,OBSERVATIONAL,0,0,1,0,0,0,0,0,200,Multimodal / Other AI,1,1,Asia,,Radiotherapy for Thoracic and Breast Cancer and the Related Cardiotoxicity Following Treatment (RACCOON)
+NCT05913440,COMPLETED,2023-05-30,2023,OBSERVATIONAL,0,0,0,1,1,0,1,1,1669,Digital Pathology AI,40,1,Other,,HER2-low Unresectable and/or Metastatic Breast Cancer in Russia
+NCT07331506,RECRUITING,2025-10-17,2025,OBSERVATIONAL,0,0,1,0,0,0,0,1,300,Multimodal / Other AI,1,1,Latin America,,Validation of the Oncoliq Test for the Early Detection of Breast Cancer.
+NCT07983027,NOT_YET_RECRUITING,2026-11-01,2026,OBSERVATIONAL,0,0,1,0,1,0,0,0,2500,Radiology AI,5,1,Asia,,Prospective Silent Validation of SUNRISE AI for Breast Cancer Detection Using Non-Contrast Breast MRI
+NCT05858762,UNKNOWN,2020-10-20,2020,OBSERVATIONAL,0,0,1,0,1,0,0,0,200,Radiology AI,2,1,Europe,,Artificial Intelligence for Automated Diagnosis of Breast Cancer
+NCT07273812,COMPLETED,2026-06-01,2026,INTERVENTIONAL,1,1,1,0,0,0,1,0,151,Multimodal / Other AI,1,1,Other,,Evaluating an AI-Based Mobile Application for Chemotherapy Support in Breast Cancer Patients
+NCT07887620,RECRUITING,2026-11-01,2026,INTERVENTIONAL,1,0,1,0,0,0,0,0,129,Multimodal / Other AI,1,1,North America,,Chatbot Utilization for Pedigree Creation and Cancer Risk Assessment in Cancer Genetic Counseling
+NCT05024591,UNKNOWN,2021-02-01,2021,OBSERVATIONAL,0,0,1,0,1,0,0,0,25008,Radiology AI,5,1,Asia,Lunit INSIGHT MMG/DBT,Artificial Intelligence for breaST canceR scrEening in mAMmography (AI-STREAM)
+NCT05716958,COMPLETED,2022-03-22,2022,OBSERVATIONAL,0,0,0,1,0,0,1,1,262,Radiology AI,1,1,North America,Lunit INSIGHT MMG/DBT,"Multi-Reader, Multi-Case, Cross-Over, Retrospective Study to Evaluate Effectiveness of Lunit INSIGHT DBT"
+NCT03851497,COMPLETED,2019-01-01,2019,OBSERVATIONAL,0,0,1,0,0,0,1,0,1200,Radiology AI,1,1,Asia,,Application of Deep-learning and Ultrasound Elastography in Opportunistic Screening of Breast Cancer
+NCT06510127,UNKNOWN,2024-08-01,2024,OBSERVATIONAL,0,0,0,0,0,0,0,0,840,Multimodal / Other AI,1,1,Asia,,"An AI Model Predicts the Efficacy of Neoadjuvant Chemotherapy for Breast Cancer: a Multicenter, Bidirectional Cohort Stu"
+NCT07962162,ACTIVE_NOT_RECRUITING,2026-09-23,2026,OBSERVATIONAL,0,0,0,1,0,0,0,0,1500,Multimodal / Other AI,1,1,Europe,,"Artificial Intelligence-based CTV Segmentation in Breast Radiotherapy: Exploration of Large-scale Deployable Models, Inc"
+NCT07191730,RECRUITING,2025-10-29,2025,OBSERVATIONAL,0,0,1,0,0,0,0,0,600,Digital Pathology AI,1,1,Europe,,ML Score Prediction of Cardiotoxicity in Cancer Patients Receiving Anthracycline Chemotherapy or HER2-Targeted Therapies
+NCT07427407,NOT_YET_RECRUITING,2026-05-01,2026,OBSERVATIONAL,0,0,1,0,0,0,0,1,100,Radiology AI,1,1,North America,,Prospective Ultrasound Data Collection Study for AI-Based Detection of Breast Biopsy Markers
+NCT04003558,UNKNOWN,2019-05-28,2019,OBSERVATIONAL,0,0,0,1,1,0,0,0,1500,Radiology AI,5,1,Asia,,Deep Learning Algorithms for Prediction of Lymph Node Metastasis and Prognosis in Breast Cancer MRI Radiomics (RBC-01)
+NCT03556813,COMPLETED,2018-11-01,2018,OBSERVATIONAL,0,0,1,0,0,0,1,1,150,Multimodal / Other AI,1,1,Europe,,Artificial Intelligence vs Physicians for Breast Cancer Patients' Information
+NCT07866430,RECRUITING,2026-10-08,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,144,Digital Pathology AI,1,1,North America,,De-EscaLaTion of Aromatase Inhibitor Therapy: A Randomized Phase II Study of De-escalated Letrozole in Hormone Receptor-
+NCT03694756,RECRUITING,2018-12-12,2018,INTERVENTIONAL,1,0,1,0,0,0,0,0,95,Radiology AI,1,1,North America,,TMEM-MRI: A Pilot Feasibility Study of MRI for Imaging of TMEM in Patients With Operable Breast Cancer
+NCT05615298,COMPLETED,2020-06-15,2020,OBSERVATIONAL,0,0,0,1,0,0,1,1,240,Radiology AI,1,1,North America,Lunit INSIGHT MMG/DBT,Study to Evaluate Effectiveness of Investigational Device in the Assistance of Detection and Diagnosis of Breast Cancer
+NCT05383144,COMPLETED,2022-06-27,2022,OBSERVATIONAL,0,0,1,0,0,0,1,0,40,Multimodal / Other AI,1,1,Europe,,Deformable Image Registration for Breast Adaptive Tomotherapy
+NCT07880600,RECRUITING,2026-10-08,2026,OBSERVATIONAL,0,0,1,0,1,0,0,0,120,Radiology AI,5,1,Asia,,Pre-Treatment Breast DCE-MRI AI Model to Predict Neoadjuvant Chemotherapy Benefit in Locally Advanced Triple-Negative Br
+NCT05623397,COMPLETED,2023-07-28,2023,OBSERVATIONAL,0,0,1,0,1,0,1,0,70,Multimodal / Other AI,4,1,Europe,,A Deep Learning Method to Evaluate QT on Ribociclib
+NCT05423860,RECRUITING,2022-03-16,2022,OBSERVATIONAL,0,0,0,0,0,0,0,1,2000,Multimodal / Other AI,1,1,North America,,Phase I Human Analytics (HALO) Study
+NCT03927768,ACTIVE_NOT_RECRUITING,2018-07-31,2018,OBSERVATIONAL,0,0,1,0,0,0,0,0,264,Radiology AI,1,1,North America,,Abbreviated Breast MRI (AB-MRI) With Golden-angle Radial Compressed-sensing and Parallel Imaging (GRASP)
+NCT07287111,COMPLETED,2025-08-30,2025,INTERVENTIONAL,1,1,0,1,0,0,1,1,797,Radiology AI,1,1,Asia,CadAI-B Dx (BeamWorks),Effectiveness of CadAI-B Dx for Decision Support in Breast Ultrasound
+NCT07528716,RECRUITING,2026-05-06,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,280,Digital Pathology AI,1,1,Asia,,Artificial Intelligence Model-Guided Neoadjuvant Anti-HER2 Targeted Therapy
+NCT03206333,COMPLETED,2017-01-01,2017,OBSERVATIONAL,0,0,0,1,1,0,1,0,16000,Multimodal / Other AI,3,1,Europe,,Automated Quantification of Coronary Artery Calcifications on Radiotherapy Planning CTs for Cardiovascular Risk Predicti
+NCT05217381,COMPLETED,2022-02-22,2022,OBSERVATIONAL,0,0,0,1,1,0,1,0,18533,Digital Pathology AI,7,1,Europe,,Real-World Data of Clinicopathological Characteristics and Management of Breast Cancer Patients According to HER2 Status
+NCT07770243,NOT_YET_RECRUITING,2026-09-16,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,36,Multimodal / Other AI,0,0,,,AI-Based Symptom Management for Post-Treatment Breast Cancer Survivors
+NCT07706842,NOT_YET_RECRUITING,2026-10-31,2026,OBSERVATIONAL,0,0,1,0,0,0,0,1,1000,Digital Pathology AI,0,0,,,Ataraxis Real-World Clinical Outcomes Registry Linking AI-Based Pathology Scores to Patient Outcomes
+NCT04340180,COMPLETED,2021-07-14,2021,INTERVENTIONAL,1,0,1,0,0,0,1,0,20,Radiology AI,1,1,North America,,Evaluating the Performance of AI in Evaluating Breast MRI Performed With Dose Reduction
+NCT07882420,NOT_YET_RECRUITING,2027-01-31,2027,INTERVENTIONAL,1,0,1,0,1,0,0,0,1222,Radiology AI,2,1,Europe,Transpara (ScreenPoint),Role of Artificial Intelligence in Breast Cancer Screening Via Mammography
+NCT06932133,ACTIVE_NOT_RECRUITING,2025-04-07,2025,INTERVENTIONAL,1,0,0,1,0,0,0,0,600,Radiology AI,1,1,Europe,,A Trial on the Use of Point-of-care Ultrasound in the Assessment of Breast Symptoms
+NCT03452774,RECRUITING,2018-01-01,2018,OBSERVATIONAL,0,0,1,0,1,0,0,1,50000,Multimodal / Other AI,68,2,North America;Other,,SYNERGY-AI: Artificial Intelligence Based Precision Oncology Clinical Trial Matching and Registry
+NCT07060599,NOT_YET_RECRUITING,2025-08-01,2025,INTERVENTIONAL,1,1,1,0,0,0,0,0,480,Radiology AI,1,1,Asia,,Human-AI Collaborative INSIGHT Diagnostic Workflow for in Breast Cancer With Extensive Intraductal Component
+NCT05443672,UNKNOWN,2021-08-12,2021,OBSERVATIONAL,0,0,1,0,0,0,0,0,1122,Radiology AI,1,1,Asia,,Multi-center Study of Deep Learning AI in Breast Mass
+NCT06036563,UNKNOWN,2023-09-01,2023,OBSERVATIONAL,0,0,1,0,1,0,0,0,3200,Radiology AI,8,1,Asia,,Prospective Screening and Differentiating Common Cancers Using Peripheral Blood Cell-Free DNA Sequencing
+NCT05243121,UNKNOWN,2022-02-28,2022,OBSERVATIONAL,0,0,1,0,0,0,0,0,5000,Radiology AI,1,1,Asia,,Artificial Intelligence Analysis for Magnetic Resonance Imaging in Screening and Diagnosis of Breast Cancer
+NCT06161181,COMPLETED,2023-05-03,2023,INTERVENTIONAL,1,1,1,0,0,0,1,0,94,Multimodal / Other AI,1,1,Europe,,Enhancing Therapy Adherence Among Metastatic Breast Cancer Patients
+NCT06370234,COMPLETED,2015-04-21,2015,INTERVENTIONAL,1,0,1,0,0,0,1,0,60,Radiology AI,0,0,,,The Prediction Model of NAC Response for Breast Cancer Based on The Parametric Dynamics Features.
+NCT05258461,UNKNOWN,2022-03-07,2022,INTERVENTIONAL,1,1,1,0,0,0,0,0,108,Multimodal / Other AI,0,0,,,An Innovative Smartphone Application for Adverse Event Management During Breast Cancer Adjuvant Chemotherapy
+NCT07111728,RECRUITING,2025-10-06,2025,OBSERVATIONAL,0,0,1,0,0,0,0,0,104,Multimodal / Other AI,1,1,Europe,,Intraoperative Margin Assessment in Breast Cancer With HSI-Raman
+NCT05650086,TERMINATED,2022-11-15,2022,OBSERVATIONAL,0,0,1,0,0,0,0,0,115,Radiology AI,1,1,North America,,Novel Thermal Imaging Technique for Breast Screening
+NCT05960188,ACTIVE_NOT_RECRUITING,2023-03-01,2023,INTERVENTIONAL,1,0,1,0,0,0,0,0,16,Radiology AI,1,1,North America,,Project 1: Self-Triage by 2D Full-field Digital Mammography or Synthetic Images
+NCT05787522,COMPLETED,2022-09-30,2022,OBSERVATIONAL,0,0,1,0,0,0,1,0,500,Radiology AI,1,1,Asia,,Clinical Validation of AI-Assisted Radiotherapy Contouring Software for Thoracic Organs at Risk
+NCT01248546,UNKNOWN,2010-11-01,2010,OBSERVATIONAL,0,0,1,0,0,0,0,0,25000,Radiology AI,1,1,Europe,,Tomosynthesis in the Oslo Breast Cancer Screening Program
+NCT06468566,UNKNOWN,2024-02-01,2024,OBSERVATIONAL,0,0,1,0,0,0,0,0,2000,Radiology AI,1,1,Asia,,Identification of Benign and Malignant Breast Nodules Using Ultrasound-modulated Optical Tomography: A Multicenter Study
+NCT05640011,COMPLETED,2021-04-20,2021,OBSERVATIONAL,0,0,0,1,0,0,1,0,1000,Radiology AI,1,1,Europe,,Clinical Validation of an Artificial Intelligence Algorithm to Help Interpret Mammograms
+NCT06649565,RECRUITING,2024-01-01,2024,OBSERVATIONAL,0,0,1,0,1,0,0,0,300,Multimodal / Other AI,2,1,Asia,,Prospective Validation and Application of an Artificial Intelligence-based Model for Evaluating the Efficacy of Breast C
+NCT06184750,RECRUITING,2024-09-27,2024,INTERVENTIONAL,1,0,1,0,1,0,0,0,234,Radiology AI,11,1,North America,,"Finding the Best Tamoxifen Dose for Breast Cancer Risk Reduction in Premenopausal Women, RENAISSANCE Trial"
+NCT07304934,RECRUITING,2025-08-01,2025,OBSERVATIONAL,0,0,1,0,0,0,0,0,400,Radiology AI,1,1,Asia,,A Prospective Multicenter Study of the TuFEst-LN Model for Axillary Lymph Node Status Assessment in Breast Cancer
+NCT06266026,RECRUITING,2023-12-11,2023,INTERVENTIONAL,1,0,1,0,0,0,0,1,28000,Radiology AI,1,1,Europe,,ThermoBreast - Non-contact Breast Cancer Imaging Using AI-enhanced Thermography.
+NCT04527510,UNKNOWN,2021-01-01,2021,OBSERVATIONAL,0,0,1,0,1,0,0,0,6333,Radiology AI,2,1,Asia,,Remote Breast Cancer Screening Study
+NCT06016790,COMPLETED,2023-04-11,2023,OBSERVATIONAL,0,0,1,0,1,0,1,0,839,Radiology AI,8,1,Asia,,Exploring a Breast Cancer Early Screening Model Based on cfDNA
+NCT04021069,UNKNOWN,2018-08-30,2018,OBSERVATIONAL,0,0,0,1,0,0,0,0,800,Digital Pathology AI,1,1,North America,,Using Clinicopathomic Markers to Predict Neoadjuvant Chemotherapy Response in Breast Cancer
+NCT06380803,UNKNOWN,2021-04-29,2021,OBSERVATIONAL,0,0,1,0,0,0,0,0,64,Multimodal / Other AI,1,1,Asia,,Surgical Skill Labs for Robotic Mastectomy and Educational Program Using a Surgical Guide by Artificial Intelligence
+NCT07984977,NOT_YET_RECRUITING,2027-01-01,2027,OBSERVATIONAL,0,0,1,0,0,0,0,0,350,Radiology AI,0,0,,,Super-Resolution Contrast-Enhanced Ultrasound Combined With a Multi-Omics Model for Precision Stratification and Diagnos
+NCT06480045,COMPLETED,2021-11-05,2021,INTERVENTIONAL,1,1,1,0,0,0,1,0,70,Multimodal / Other AI,1,1,Middle East / MENA,,Usage Of Artificial Intelligence-Integrated Usg In Application of Pectoral Block In Mastectomies
+NCT00637598,COMPLETED,2004-11-01,2004,INTERVENTIONAL,1,0,1,0,0,0,1,0,385,Radiology AI,1,1,North America,,Early Detection of Breast Cancer Using Tomosynthesis Imaging
+NCT06510738,UNKNOWN,2024-08-01,2024,OBSERVATIONAL,0,0,1,0,0,0,0,0,700,Radiology AI,0,0,,,Prediction of Non-sentinel Lymph Node Metastatic Status of Breast Cancer Based on Pathology-MRI Images
+NCT04270032,UNKNOWN,2020-02-01,2020,OBSERVATIONAL,0,0,0,0,0,0,0,0,10000,Radiology AI,1,1,Asia,,"Using Deep Learning Methods to Analyze Automated Breast Ultrasound and Hand-held Ultrasound Images, to Establish a Diagn"
+NCT07809698,NOT_YET_RECRUITING,2026-09-01,2026,INTERVENTIONAL,1,0,0,1,0,0,0,0,30000,Radiology AI,0,0,,,CT-AI Breast Cancer Opportunistic Screening Health Examination Study
+NCT05048095,COMPLETED,2021-10-15,2021,OBSERVATIONAL,0,0,1,0,0,0,1,0,15500,Radiology AI,1,1,Europe,Transpara (ScreenPoint),Artificial Intelligence in Breast Cancer Screening in Region Östergötland Linkoping
+NCT05322460,RECRUITING,2023-12-15,2023,INTERVENTIONAL,1,1,1,0,0,0,0,0,182,Multimodal / Other AI,1,1,Europe,,Web-based Intervention for Long-term Breast Cancer Survivors
+NCT01061138,COMPLETED,2010-02-01,2010,OBSERVATIONAL,0,0,1,0,1,0,1,1,597,Radiology AI,5,1,North America,,Xpress Digital Mammography System Images for Computer Aided Detection Development
+NCT04156880,WITHDRAWN,2020-07-01,2020,OBSERVATIONAL,0,0,0,1,0,0,0,0,0,Radiology AI,1,1,Asia,,Artificial Intelligence in Mammography-Based Breast Cancer Screening
+NCT06073509,UNKNOWN,2023-10-25,2023,OBSERVATIONAL,0,0,0,0,0,0,0,0,200,Radiology AI,1,1,Europe,,Atrial Fibrillation and Other Cardiac Arrhythmias and Diseases After Radiotherapy for Breast Cancer : Watch Your HeaRT
+NCT07227233,RECRUITING,2026-03-31,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,105,Digital Pathology AI,1,1,North America,,Artificial Intelligence and Machine Learning to Guide CDK4/6 Inhibitor Rechallenge in Breast Cancer.
+NCT03706534,UNKNOWN,2018-09-20,2018,INTERVENTIONAL,1,1,1,0,0,0,0,1,300,Radiology AI,1,1,North America,,Breast Ultrasound Image Reviewed With Assistance of Deep Learning Algorithms
+NCT06059300,ACTIVE_NOT_RECRUITING,2023-07-17,2023,INTERVENTIONAL,1,0,1,0,0,0,0,0,18200,Radiology AI,1,1,Europe,,Digital Breast Tomosynthesis for the Dutch National Breast Cancer Screening Program
+NCT05698056,ACTIVE_NOT_RECRUITING,2023-01-01,2023,OBSERVATIONAL,0,0,0,1,1,0,0,0,25000,Radiology AI,2,1,Europe,,A Retrospective Analysis of Magnetic Resonance Imaging Data for Breast Cancer Screening in the Open Consortium for Decen
+NCT07286539,NOT_YET_RECRUITING,2026-04-01,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,150,Multimodal / Other AI,0,0,,,Precision Physical Exercise for Personalized Onco-Hematology.
+NCT02155075,UNKNOWN,2015-01-01,2015,INTERVENTIONAL,1,0,1,0,0,0,0,1,730,Radiology AI,1,1,Middle East / MENA,,Evaluation of Real Imaging's 3D Functional Metabolic Imaging and Risk Assessment (MIRA) System
+NCT04665882,RECRUITING,2020-12-11,2020,INTERVENTIONAL,1,1,1,0,0,0,0,0,600,Multimodal / Other AI,1,1,Asia,,Nomogram to Predict Breast Cancer Related Lymphedema
+NCT07066917,RECRUITING,2024-10-15,2024,OBSERVATIONAL,0,0,1,0,1,0,0,0,150,Multimodal / Other AI,5,1,Europe,,Mechanisms of Response and Resistance to Innovative Treatments in Patients With Locally Advanced or Metastatic Breast Ca
+NCT07021235,COMPLETED,2025-03-03,2025,OBSERVATIONAL,0,0,1,0,0,0,1,0,30,Multimodal / Other AI,1,1,Europe,,Proof of Concept of the Aiinane Preoperative Risk Assessment Tool.
+NCT05734950,UNKNOWN,2022-07-21,2022,OBSERVATIONAL,0,0,0,1,0,0,0,0,100,Digital Pathology AI,1,1,Europe,,"Biological Characteristics of Older Women (> 70 Years) With ER Positive, HER2 Negative Early Breast Cancer"
+NCT04004559,UNKNOWN,2019-05-28,2019,OBSERVATIONAL,0,0,0,1,1,0,0,0,600,Radiology AI,3,1,Asia,,MRI Radiomics Assessing Neoadjuvant Chemotherapy in Breast Cancer to Predict Lymph Node Metastasis and Prognosis(RBC-02)
+NCT02009150,UNKNOWN,2014-04-01,2014,OBSERVATIONAL,0,0,1,0,0,0,0,1,236,Radiology AI,1,1,Middle East / MENA,,Evaluation of a Novel Infra-red Breast Imaging System for Risk Assessment in Women at High Risk for Breast Cancer.
+NCT04894955,UNKNOWN,2022-01-27,2022,INTERVENTIONAL,1,0,1,0,0,0,0,1,400,Multimodal / Other AI,1,1,Europe,,Micrima MARIA Data Collection for Machine Learning Study
+NCT07649902,NOT_YET_RECRUITING,2026-11-01,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,38,Multimodal / Other AI,0,0,,,Artificial Intelligence Powered Digital Education Based on the Neuman Systems Model for Breast Cancer Patients Receiving
+NCT07749677,COMPLETED,2026-03-11,2026,INTERVENTIONAL,1,1,1,0,0,0,1,0,150,Multimodal / Other AI,1,1,Middle East / MENA,,The Effect of Artificial Intelligence Chatbot and Expert Education on Breast Cancer Awareness Among Female Municipal Emp
+NCT07879937,NOT_YET_RECRUITING,2026-11-01,2026,OBSERVATIONAL,0,0,0,0,0,0,0,0,200075,Radiology AI,1,1,Europe,,Artificial Intelligence Integration in Breast Cancer Screening: The ANIHTA Study
+NCT06578988,UNKNOWN,2024-03-01,2024,OBSERVATIONAL,0,0,0,1,0,0,0,0,25000,Radiology AI,1,1,Europe,,Use of Artificial Intelligence in the Symptomatic BReAst Clinic SEtting
+NCT07924527,ACTIVE_NOT_RECRUITING,2026-05-01,2026,OBSERVATIONAL,0,0,0,0,0,0,0,0,100,Digital Pathology AI,1,1,Asia,,Predicting Benefit From Anthracycline-Free Adjuvant Chemotherapy in High-Risk HER2-Negative Breast Cancer
+NCT06286267,RECRUITING,2023-03-01,2023,OBSERVATIONAL,0,0,0,0,1,0,0,0,4000,Digital Pathology AI,4,1,Asia,,AI-Assisted System for Accurate Diagnosis and Prognosis of Breast Phyllodes Tumors
+NCT06364267,RECRUITING,2025-10-01,2025,INTERVENTIONAL,1,1,1,0,0,0,0,0,140,Multimodal / Other AI,1,1,Europe,,Low Dose Exemestane vs Low Dose Tamoxifen in Post-menopausal Women at High Risk for Breast Cancer.
+NCT06171607,RECRUITING,2020-11-05,2020,INTERVENTIONAL,1,0,1,0,1,0,0,0,100,Radiology AI,2,1,North America,,Contrast Enhanced Ultrasound Medical Imaging for Identifying Breast Masses
+NCT05623280,UNKNOWN,2021-11-01,2021,OBSERVATIONAL,0,0,0,0,0,0,0,0,40,Digital Pathology AI,1,1,Asia,,Artificial Intelligence Analysis of Fluorescence Image to Intraoperatively Detect Metastatic Sentinel Lymph Node.
+NCT05381038,RECRUITING,2023-02-13,2023,INTERVENTIONAL,1,0,1,0,0,0,0,0,10,Multimodal / Other AI,1,1,Asia,,Optimizing and Personalising Azacitidine Combination Therapy for Treating Solid Tumours QPOP and CURATE.AI
+NCT04949776,COMPLETED,2022-03-15,2022,INTERVENTIONAL,1,0,1,0,0,0,1,0,31301,Radiology AI,1,1,Europe,Transpara (ScreenPoint),Artificial Intelligence in Breast Cancer Screening Programs
+NCT06428799,COMPLETED,2022-01-14,2022,OBSERVATIONAL,0,0,0,1,1,0,1,1,122,Multimodal / Other AI,3,1,Europe,,Evaluation of Carebot AI MMG Medical Device for Breast Lesion Detection and Density Assessment
+NCT06454214,NOT_YET_RECRUITING,2024-07-01,2024,OBSERVATIONAL,0,0,1,0,0,0,0,0,100,Multimodal / Other AI,0,0,,,3D Structural Imaging of Human Breast Tissues
+NCT07847398,NOT_YET_RECRUITING,2026-10-01,2026,INTERVENTIONAL,1,0,1,0,0,0,0,0,50,Multimodal / Other AI,1,1,Europe,,Emergence of Predictive Metabolomic Biomarkers of Response to Neoadjuvant Chemoimmunotherapy in Triple-Negative Breast C
+NCT02810093,UNKNOWN,2016-05-01,2016,OBSERVATIONAL,0,0,0,1,0,0,0,0,10000,Multimodal / Other AI,1,1,Europe,,Big Data and Text-mining Technologies Applied for Breast Cancer Medical Data Analysis
+NCT07252986,RECRUITING,2025-12-01,2025,OBSERVATIONAL,0,0,0,1,0,0,0,0,2000,Digital Pathology AI,1,1,Asia,,Clinical Translation Research on a Multi-omics Breast Cancer Distant Metastasis Prediction Model Empowered by Artificial
+NCT04832594,UNKNOWN,2021-04-01,2021,INTERVENTIONAL,1,1,1,0,0,0,0,0,2500,Radiology AI,1,1,Europe,,Using AI to Select Women for Supplemental MRI in Breast Cancer Screening
+NCT06469606,RECRUITING,2024-06-17,2024,INTERVENTIONAL,1,0,1,0,0,0,0,0,200,Radiology AI,1,1,Europe,,Study on Female Patients' Mammographic Texture Features
+NCT06765395,ACTIVE_NOT_RECRUITING,2023-03-20,2023,OBSERVATIONAL,0,0,0,1,0,0,0,0,687,Multimodal / Other AI,1,1,Asia,,Explore Association Models Between Environmental Hormones andBreast Cancer
+NCT04551105,COMPLETED,2020-08-15,2020,INTERVENTIONAL,1,1,0,1,0,1,1,1,16,Radiology AI,1,1,North America,,Evaluation of TaiHao Breast Ultrasound Diagnosis Software
+NCT05196269,ACTIVE_NOT_RECRUITING,2023-08-08,2023,INTERVENTIONAL,1,1,1,0,1,0,0,0,1030,Multimodal / Other AI,6,5,Europe;Middle East / MENA,,Comparing Decision on Aesthetics After Breast Cancer Locoregional Treatment.
+NCT06479772,COMPLETED,2023-10-10,2023,OBSERVATIONAL,0,0,0,1,0,0,1,0,55589,Radiology AI,1,1,Europe,MammoScreen (Therapixel),Evaluation of the Potential Impact of an Artificial Intelligence Solution in Second Reading of Organized Screening.
+NCT06255808,COMPLETED,2022-10-05,2022,OBSERVATIONAL,0,0,1,0,0,0,1,0,200,Radiology AI,1,1,Asia,,Development of Assist Tool for Breast Examination Using the Principle of Ultrasonic Sensor
+NCT07407517,NOT_YET_RECRUITING,2026-02-01,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,904,Digital Pathology AI,0,0,,,Adjuvant Intensification for LAR
+NCT07553572,RECRUITING,2026-04-14,2026,INTERVENTIONAL,1,1,1,0,0,0,0,0,60,Multimodal / Other AI,1,1,North America,,Remote Monitoring and Symptom Management Digital Application
+NCT07782086,NOT_YET_RECRUITING,2026-09-07,2026,INTERVENTIONAL,1,0,1,0,1,0,0,0,30,Digital Pathology AI,14,1,Asia,,A Study of T-DXd in AI-Assessed HER2-Ultralow Metastatic Breast Cancer
+NCT06672302,RECRUITING,2024-10-16,2024,OBSERVATIONAL,0,0,1,0,1,0,0,1,330,Multimodal / Other AI,3,2,Asia;North America,,A Prospective Study to Develop and Clinically Validate an in Vitro Diagnostic Medical Device That Uses Blood to Classify
+NCT07842068,COMPLETED,1996-12-10,1996,OBSERVATIONAL,0,0,0,1,0,0,1,0,3648,Digital Pathology AI,0,0,,,Artificial Intelligence (AI) - Based Models for Biomarkers Prediction
+NCT06796166,RECRUITING,2024-08-01,2024,INTERVENTIONAL,1,1,1,0,0,0,0,0,40,Multimodal / Other AI,1,1,Middle East / MENA,,The Impact of AI- Supported Education in Mastectomy Patient
+NCT06950996,COMPLETED,2024-09-01,2024,OBSERVATIONAL,0,0,0,1,0,0,1,0,300,Multimodal / Other AI,1,1,Europe,,"A Clinical Evaluation of AI Solutions Developed in the CHAIMELEON Project for Cancer: Prostate, Lung, Breast, Colon and "

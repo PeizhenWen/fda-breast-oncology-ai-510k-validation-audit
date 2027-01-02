@@ -1,0 +1,1040 @@
+{
+  "n_records": 115,
+  "records": {
+    "39904652": {
+      "pmid": "39904652",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2500,
+      "truncated_at_2500": true,
+      "full_pubmed_chars": 3069,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index [Full untruncated PubMed abstract verified: 3069 chars; 0 discrimination metrics in tail]"
+    },
+    "37541274": {
+      "pmid": "37541274",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2500,
+      "truncated_at_2500": true,
+      "full_pubmed_chars": 4444,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index [Full untruncated PubMed abstract verified: 4444 chars; 0 discrimination metrics in tail]"
+    },
+    "30898381": {
+      "pmid": "30898381",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1999,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1999,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "38853221": {
+      "pmid": "38853221",
+      "category": "non_validation_protocol_review_health_econ",
+      "frozen_abstract_chars": 1777,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1777,
+      "full_abstract_verified": true,
+      "rationale": "Non-discrimination study design (Frequency and characteristics of errors by artificial intelligence (AI) in readi); zero ROC AUC or C-index reported"
+    },
+    "40956926": {
+      "pmid": "40956926",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1858,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1858,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "41642301": {
+      "pmid": "41642301",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2500,
+      "truncated_at_2500": true,
+      "full_pubmed_chars": 2562,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index [Full untruncated PubMed abstract verified: 2562 chars; 0 discrimination metrics in tail]"
+    },
+    "40816977": {
+      "pmid": "40816977",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2500,
+      "truncated_at_2500": true,
+      "full_pubmed_chars": 2652,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index [Full untruncated PubMed abstract verified: 2652 chars; 0 discrimination metrics in tail]"
+    },
+    "40313361": {
+      "pmid": "40313361",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1578,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1578,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "42624507": {
+      "pmid": "42624507",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1874,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1874,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "43042179": {
+      "pmid": "43042179",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2377,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2377,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "38416890": {
+      "pmid": "38416890",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1591,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1591,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "39017722": {
+      "pmid": "39017722",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1383,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1383,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "37690911": {
+      "pmid": "37690911",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2350,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2350,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "35015180": {
+      "pmid": "35015180",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1216,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1216,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "41533654": {
+      "pmid": "41533654",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 2207,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2207,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "38525169": {
+      "pmid": "38525169",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1666,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1666,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "34462515": {
+      "pmid": "34462515",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 1296,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1296,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract"
+    },
+    "40997746": {
+      "pmid": "40997746",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 2082,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2082,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "38216413": {
+      "pmid": "38216413",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 2231,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2231,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "42438278": {
+      "pmid": "42438278",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1489,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1489,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "40262459": {
+      "pmid": "40262459",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1920,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1920,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "38806433": {
+      "pmid": "38806433",
+      "category": "non_validation_protocol_review_health_econ",
+      "frozen_abstract_chars": 2243,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2243,
+      "full_abstract_verified": true,
+      "rationale": "Non-discrimination study design (Protocol for evaluating the fitness for purpose of an artificial intelligence pr); zero ROC AUC or C-index reported"
+    },
+    "38528692": {
+      "pmid": "38528692",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2144,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2144,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "38825883": {
+      "pmid": "38825883",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1591,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1591,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "42690734": {
+      "pmid": "42690734",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1799,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1799,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "40333871": {
+      "pmid": "40333871",
+      "category": "reader_study_no_numeric_auc",
+      "frozen_abstract_chars": 1680,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1680,
+      "full_abstract_verified": true,
+      "rationale": "Reader-assisted study mentioning AUC in Methods; Results report sensitivity, specificity, PPV, and NPV only (no numeric AUC)"
+    },
+    "41927979": {
+      "pmid": "41927979",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 2170,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2170,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract"
+    },
+    "38875554": {
+      "pmid": "38875554",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 2301,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2301,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "37035276": {
+      "pmid": "37035276",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1897,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1897,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "42527364": {
+      "pmid": "42527364",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1817,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1817,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "42360378": {
+      "pmid": "42360378",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1615,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1615,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "32159424": {
+      "pmid": "32159424",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1819,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1819,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "34980622": {
+      "pmid": "34980622",
+      "category": "study_protocol_no_results",
+      "frozen_abstract_chars": 2169,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2169,
+      "full_abstract_verified": true,
+      "rationale": "Published study protocol only; describes planned AUC comparison without empirical results"
+    },
+    "40983310": {
+      "pmid": "40983310",
+      "category": "non_validation_protocol_review_health_econ",
+      "frozen_abstract_chars": 1735,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1735,
+      "full_abstract_verified": true,
+      "rationale": "Non-discrimination study design (Long-Term Outcomes and Cost-Effectiveness of Artificial Intelligence for Breast ); zero ROC AUC or C-index reported"
+    },
+    "37303390": {
+      "pmid": "37303390",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1754,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1754,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "39967448": {
+      "pmid": "39967448",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1757,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1757,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "36832299": {
+      "pmid": "36832299",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1637,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1637,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "38204896": {
+      "pmid": "38204896",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1413,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1413,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "43028364": {
+      "pmid": "43028364",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2162,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2162,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "41406851": {
+      "pmid": "41406851",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1491,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1491,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "42902009": {
+      "pmid": "42902009",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1667,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1667,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "39219700": {
+      "pmid": "39219700",
+      "category": "non_validation_protocol_review_health_econ",
+      "frozen_abstract_chars": 1985,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1985,
+      "full_abstract_verified": true,
+      "rationale": "Non-discrimination study design (Person-based design and evaluation of MIA, a digital medical interview assistant); zero ROC AUC or C-index reported"
+    },
+    "42903040": {
+      "pmid": "42903040",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1027,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1027,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "40900381": {
+      "pmid": "40900381",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 1731,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1731,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract"
+    },
+    "42369455": {
+      "pmid": "42369455",
+      "category": "qualitative_auc_discussion_only",
+      "frozen_abstract_chars": 1421,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1421,
+      "full_abstract_verified": true,
+      "rationale": "Describes cross-device fine-tuning AUC trends qualitatively without reporting numeric AUC/C-index values in abstract"
+    },
+    "42151338": {
+      "pmid": "42151338",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1548,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1548,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "41746988": {
+      "pmid": "41746988",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1990,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1990,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "39235813": {
+      "pmid": "39235813",
+      "category": "non_validation_protocol_review_health_econ",
+      "frozen_abstract_chars": 2405,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2405,
+      "full_abstract_verified": true,
+      "rationale": "Non-discrimination study design (Cost-Effectiveness of AI for Risk-Stratified Breast Cancer Screening.); zero ROC AUC or C-index reported"
+    },
+    "38280634": {
+      "pmid": "38280634",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1948,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1948,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "38635473": {
+      "pmid": "38635473",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 957,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 957,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "41030653": {
+      "pmid": "41030653",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 2339,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2339,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "40358895": {
+      "pmid": "40358895",
+      "category": "non_validation_protocol_review_health_econ",
+      "frozen_abstract_chars": 1211,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1211,
+      "full_abstract_verified": true,
+      "rationale": "Non-discrimination study design (Reevaluating HER2-null breast cancer using an enhanced HER2 immunohistochemistry); zero ROC AUC or C-index reported"
+    },
+    "41140847": {
+      "pmid": "41140847",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1385,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1385,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "41845525": {
+      "pmid": "41845525",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 2500,
+      "truncated_at_2500": true,
+      "full_pubmed_chars": 2521,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index [Full untruncated PubMed abstract verified: 2521 chars; 0 discrimination metrics in tail]"
+    },
+    "30377025": {
+      "pmid": "30377025",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1948,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1948,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "26109345": {
+      "pmid": "26109345",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1712,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1712,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "28450087": {
+      "pmid": "28450087",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1700,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1700,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "30785924": {
+      "pmid": "30785924",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1402,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1402,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "36268099": {
+      "pmid": "36268099",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1955,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1955,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "31761497": {
+      "pmid": "31761497",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1836,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1836,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "28421181": {
+      "pmid": "28421181",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 2010,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2010,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract"
+    },
+    "16785779": {
+      "pmid": "16785779",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 2500,
+      "truncated_at_2500": true,
+      "full_pubmed_chars": 2937,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index [Full untruncated PubMed abstract verified: 2937 chars; 0 discrimination metrics in tail]"
+    },
+    "42971167": {
+      "pmid": "42971167",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1841,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1841,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "15976337": {
+      "pmid": "15976337",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1639,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1639,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "25421113": {
+      "pmid": "25421113",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 2114,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2114,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "22424533": {
+      "pmid": "22424533",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 2500,
+      "truncated_at_2500": true,
+      "full_pubmed_chars": 2563,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract [Full untruncated PubMed abstract verified: 2563 chars; 0 discrimination metrics in tail]"
+    },
+    "21943197": {
+      "pmid": "21943197",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 2393,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2393,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "23399853": {
+      "pmid": "23399853",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1453,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1453,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "21221174": {
+      "pmid": "21221174",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 2155,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2155,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "29545924": {
+      "pmid": "29545924",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1348,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1348,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "21732780": {
+      "pmid": "21732780",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1694,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1694,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "26110098": {
+      "pmid": "26110098",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1939,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1939,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "21489202": {
+      "pmid": "21489202",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1413,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1413,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "21092276": {
+      "pmid": "21092276",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 2215,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2215,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract"
+    },
+    "41328915": {
+      "pmid": "41328915",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1739,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1739,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "30651729": {
+      "pmid": "30651729",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 1901,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1901,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract"
+    },
+    "21188112": {
+      "pmid": "21188112",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1865,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1865,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "21475038": {
+      "pmid": "21475038",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 2141,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2141,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "40921618": {
+      "pmid": "40921618",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1821,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1821,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "18306351": {
+      "pmid": "18306351",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1699,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1699,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "17316758": {
+      "pmid": "17316758",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 1879,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1879,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract"
+    },
+    "36980319": {
+      "pmid": "36980319",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1626,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1626,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "9411477": {
+      "pmid": "9411477",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1224,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1224,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "23322838": {
+      "pmid": "23322838",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1771,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1771,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "31093413": {
+      "pmid": "31093413",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1161,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1161,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "32096789": {
+      "pmid": "32096789",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1670,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1670,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "41148109": {
+      "pmid": "41148109",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1758,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1758,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "33421821": {
+      "pmid": "33421821",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1617,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1617,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "11091682": {
+      "pmid": "11091682",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 737,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 737,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "36905491": {
+      "pmid": "36905491",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1468,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1468,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "28687909": {
+      "pmid": "28687909",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1613,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1613,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "20119729": {
+      "pmid": "20119729",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1366,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1366,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "12760158": {
+      "pmid": "12760158",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1584,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1584,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "35602239": {
+      "pmid": "35602239",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1632,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1632,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "38512618": {
+      "pmid": "38512618",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1466,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1466,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "21765659": {
+      "pmid": "21765659",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1325,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1325,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "27212693": {
+      "pmid": "27212693",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1546,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1546,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "19770320": {
+      "pmid": "19770320",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1663,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1663,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "20494311": {
+      "pmid": "20494311",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1639,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1639,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "9816642": {
+      "pmid": "9816642",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1286,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1286,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "24292553": {
+      "pmid": "24292553",
+      "category": "threshold_operating_or_screening_metrics_only",
+      "frozen_abstract_chars": 1579,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1579,
+      "full_abstract_verified": true,
+      "rationale": "Reports threshold/screening operating metrics (CDR, recall, workload, sensitivity/specificity, PPV/NPV, F1, or accuracy) only; zero ROC AUC or C-index"
+    },
+    "20674767": {
+      "pmid": "20674767",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1314,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1314,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "21966631": {
+      "pmid": "21966631",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1346,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1346,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "18807122": {
+      "pmid": "18807122",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1541,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1541,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "20574702": {
+      "pmid": "20574702",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 1615,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1615,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "31486968": {
+      "pmid": "31486968",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 842,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 842,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "18953635": {
+      "pmid": "18953635",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1367,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1367,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "20799018": {
+      "pmid": "20799018",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1296,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1296,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "32719188": {
+      "pmid": "32719188",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 932,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 932,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "24155027": {
+      "pmid": "24155027",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1391,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1391,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "16741664": {
+      "pmid": "16741664",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1103,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1103,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "24219312": {
+      "pmid": "24219312",
+      "category": "agreement_concordance_or_correlation_only",
+      "frozen_abstract_chars": 2268,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2268,
+      "full_abstract_verified": true,
+      "rationale": "Reports inter-reader/method agreement (kappa, ICC, concordance %, or correlation) only; zero ROC AUC or C-index"
+    },
+    "37362505": {
+      "pmid": "37362505",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 1434,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1434,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    },
+    "30075951": {
+      "pmid": "30075951",
+      "category": "survival_association_without_cindex",
+      "frozen_abstract_chars": 1686,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 1686,
+      "full_abstract_verified": true,
+      "rationale": "Reports survival/association estimates (HR/P-value) without ROC AUC or C-index in abstract"
+    },
+    "22611962": {
+      "pmid": "22611962",
+      "category": "descriptive_clinical_or_technical_report",
+      "frozen_abstract_chars": 2254,
+      "truncated_at_2500": false,
+      "full_pubmed_chars": 2254,
+      "full_abstract_verified": true,
+      "rationale": "Descriptive clinical, technical, or feasibility abstract without ROC AUC or C-index"
+    }
+  }
+}

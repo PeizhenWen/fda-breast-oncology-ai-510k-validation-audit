@@ -1,0 +1,11 @@
+product_code,domain,event_date_initiated,recalling_firm,k_numbers,pma_numbers,product_description,is_breast_domain_recall,in_72_index_overlap
+NQN,Digital Pathology AI,2007-06-26,Ventana Medical Systems Inc,K061613,,"Ventana Image Analysis System (VIAS) - PATHWAY anti-HER-2/neu (4B5) primary antibody with software version 2.3.0.2, Model Number: VIAS-799-10000-00, Pathology Image Analysis System",1,1
+NQN,Digital Pathology AI,2020-11-23,"Roche Molecular Systems, Inc.",K140465,,"uPath software 1.1 and uPath software 1.1 IVD-INSW, Material numbers 08991871001 and 09077332001",1,1
+NQN,Digital Pathology AI,2008-11-06,"Leica Microsystems, Inc.",K031363,,"QCA and iQCA software, a video microscopy software system for quantitative estrogen receptor immunohistochemistry; Cell Analysis Inc., Evanston, IL 60201 or Highland Park, IL 60035",1,0
+MYN,Radiology AI,2006-05-04,Riverain Medical Group,,P000041/S1,"RapidScreen RS-2000D, Medical Image Analyzer.",0,0
+MYN,Radiology AI,2006-05-04,Riverain Medical Group,,P000041/S2,"RapidScreen RS-Digital, Medical Image Analyzer.",0,0
+MYN,Radiology AI,2015-04-06,GA Industries,,P980025,"Logicon Caries Detector
+
+Product Usage:
+Analyze inter-proximal tooth surfaces for decay using digital radiographs. -Initial radiographic assessment of inter-proximal caries (Presen",0,0
+NQN,Digital Pathology AI,2016-05-06,Leica Biosystems Richmond Inc.,K033200;K031715;K043519,,"Ariol is an automated scanning microscope and image analysis system. It is intended for in vitro diagnostic use as an aid to the pathologist in the detection, classification, and c",1,1

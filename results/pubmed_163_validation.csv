@@ -1,0 +1,164 @@
+pmid,year,journal,domain,primary_brand,corpus_tier,non_index_subcat,is_academic_mirai,dense_breast,race_ethnicity,multivendor,prospective,multicenter_strict,independent_ext,metric_type,clinical_task,metric_value
+39904652,2025,Lancet Digit Health,Radiology AI,Transpara,index_fda_device,,0,0,0,0,1,0,1,,,
+37541274,2023,Lancet Oncol,Radiology AI,Transpara,index_fda_device,,0,0,0,0,1,0,1,,,
+41375079,2025,Cancers (Basel),Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,1,0,ROC_AUC,Rad_Detect_Dx,0.73
+30898381,2019,Clin Radiol,Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,0,0,,,
+38853221,2024,Breast Cancer Res Treat,Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,0,1,,,
+41795013,2026,NPJ Digit Med,Radiology AI,Transpara,index_fda_device,,1,0,0,0,1,0,1,,,
+40956926,2025,Acta Radiol,Radiology AI,Transpara,index_fda_device,,0,1,0,0,0,0,0,,,
+41642301,2026,Eur Radiol,Radiology AI,Transpara,index_fda_device,,0,0,0,0,1,0,1,,,
+38995172,2024,Radiol Imaging Cancer,Radiology AI,Transpara,index_fda_device,,0,1,0,0,0,0,0,ROC_AUC,Rad_Detect_Dx,0.86
+32052311,2020,Breast Cancer,Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,0,0,ROC_AUC,Rad_Detect_Dx,0.706
+41528472,2026,Eur Radiol,Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,0,0,ROC_AUC,Rad_Detect_Dx,0.928
+42788883,2026,Radiol Imaging Cancer,Radiology AI,Transpara,index_fda_device,,1,0,0,0,0,0,0,ROC_AUC,Rad_Detect_Dx,0.92
+40816977,2025,Lancet Digit Health,Radiology AI,Transpara,index_fda_device,,0,1,0,0,0,0,1,,,
+40313361,2025,J Med Imaging (Bellingham),Radiology AI,Transpara,index_fda_device,,0,0,0,0,1,0,1,,,
+37722761,2023,Acta Radiol,Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,0,1,ROC_AUC,Rad_Detect_Dx,0.856
+42624507,2026,Can Assoc Radiol J,Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,0,0,,,
+42259109,2026,Cancer Epidemiol,Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,0,1,ROC_AUC,Rad_Detect_Dx,0.78
+43042179,2026,Radiol Adv,Radiology AI,Transpara,index_fda_device,,0,0,0,0,0,0,1,,,
+38416890,2023,J Breast Imaging,Radiology AI,ProFound_AI,index_fda_device,,0,0,0,0,0,0,1,,,
+41669457,2026,Quant Imaging Med Surg,Radiology AI,ProFound_AI,index_fda_device,,0,1,0,0,0,0,0,,,
+39017722,2024,Radiologie (Heidelb),Radiology AI,ProFound_AI,index_fda_device,,0,0,0,0,1,0,1,,,
+41597401,2026,Medicina (Kaunas),Radiology AI,ProFound_AI,index_fda_device,,0,0,0,0,0,0,0,ROC_AUC,Rad_Detect_Dx,0.744
+42739514,2026,J Clin Med,Radiology AI,ProFound_AI,index_fda_device,,0,0,0,0,0,0,0,ROC_AUC,Rad_Risk_AUC,0.824
+37690911,2023,Lancet Digit Health,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,1,0,1,,,
+35015180,2022,J Digit Imaging,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,0,,,
+41533654,2026,Acad Med,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,0,,,
+39361281,2024,JAMA Netw Open,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,0,,,
+38525169,2022,BJR Open,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,0,0,0,0,0,,,
+34462515,2021,Sci Rep,Digital Pathology AI,Lunit_SCOPE_Pathology,non_index_comparator,Lunit_SCOPE_Pathology_NonFDA,0,0,0,0,0,0,0,,,
+40997746,2025,ESMO Open,Digital Pathology AI,Lunit_SCOPE_Pathology,non_index_comparator,Lunit_SCOPE_Pathology_NonFDA,0,0,0,0,1,0,0,,,
+38216413,2024,Acad Radiol,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,0,0,0,0,0,,,
+42998006,2026,Breast Dis,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,1,ROC_AUC,Rad_Detect_Dx,0.874
+38649889,2024,Breast Cancer Res,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,1,0,0,0,1,ROC_AUC,Rad_Detect_Dx,0.8
+42438278,2026,J Med Imaging Radiat Oncol,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,0,0,0,0,0,,,
+40262459,2025,Eur J Radiol,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,1,,,
+38806433,2024,BMJ Open,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,1,0,1,,,
+38528692,2024,Korean J Radiol,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,0,,,
+38825883,2024,Acta Radiol,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,0,0,0,0,0,,,
+42690734,2026,Breast J,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,0,0,0,0,1,,,
+40333871,2025,PLoS One,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,0,0,0,0,0,,,
+42406760,2026,PLoS One,Digital Pathology AI,Lunit_SCOPE_Pathology,non_index_comparator,Lunit_SCOPE_Pathology_NonFDA,0,0,0,0,0,0,1,ROC_AUC,Path_ROC_AUC,0.783
+40425338,2025,Anticancer Res,Digital Pathology AI,Lunit_SCOPE_Pathology,non_index_comparator,Lunit_SCOPE_Pathology_NonFDA,0,0,0,0,0,0,0,,,
+41927979,2026,Eur Radiol,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,0,,,
+39999963,2025,Korean J Radiol,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,0,0,0,0,0,ROC_AUC,Rad_Detect_Dx,0.87
+38875554,2023,JMIR AI,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,0,,,
+37035276,2023,J Med Imaging (Bellingham),Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,0,,,
+33334578,2020,Lancet Digit Health,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,1,1,ROC_AUC,Rad_Detect_Dx,0.959
+42527364,2026,S D Med,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,1,0,0,1,0,0,,,
+42360378,2026,Langenbecks Arch Surg,Radiology AI,Lunit_INSIGHT,index_fda_device,,0,0,0,0,0,0,0,,,
+32159424,2020,J Womens Health (Larchmt),Radiology AI,MammoScreen,index_fda_device,,0,0,0,0,0,0,0,,,
+34980622,2022,BMJ Open,Radiology AI,Saige_Dx_DeepHealth,index_fda_device,,0,0,0,0,0,0,1,,,
+40983310,2026,Value Health,Radiology AI,Saige_Dx_DeepHealth,index_fda_device,,0,0,0,0,0,0,0,,,
+38416951,2022,J Breast Imaging,Radiology AI,cmTriage_CureMetrix,non_index_comparator,cmTriage_QFM_ExcludedCode,0,0,0,1,0,1,1,ROC_AUC,Rad_Detect_Dx,0.95
+37303390,2023,Cureus,Radiology AI,cmTriage_CureMetrix,non_index_comparator,cmTriage_QFM_ExcludedCode,0,1,0,0,0,0,0,,,
+42033436,2026,JACC Cardiovasc Imaging,Radiology AI,cmTriage_CureMetrix,non_index_comparator,cmTriage_QFM_ExcludedCode,0,0,0,0,0,1,1,,,
+39967448,2025,Ultrasonography,Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,0,0,0,,,
+36832299,2023,Diagnostics (Basel),Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,0,0,0,,,
+32319794,2020,AJR Am J Roentgenol,Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,0,1,0,,,
+38204896,2023,Radiol Bras,Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,0,0,0,,,
+43028364,2026,Diagnostics (Basel),Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,1,1,0,,,
+40031378,2025,Eur J Radiol,Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,1,0,1,,,
+41406851,2026,Clin Imaging,Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,0,0,0,,,
+42122057,2026,Diagnostics (Basel),Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,1,0,0,ROC_AUC,Rad_Detect_Dx,0.97
+39744891,2025,Eur J Breast Health,Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,0,0,0,ROC_AUC,Rad_Detect_Dx,0.693
+42902009,2026,Breast Cancer Res Treat,Radiology AI,Koios_DS,index_fda_device,,0,0,0,0,0,0,0,,,
+35193025,2022,Eur J Radiol,Radiology AI,QuantX,index_fda_device,,0,0,0,0,0,0,0,,,
+39219700,2024,Front Artif Intell,Radiology AI,Mia_Kheiron,non_index_comparator,Mia_NonIndex,0,0,0,0,0,0,0,,,
+33504648,2021,Sci Transl Med,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,0,,,
+39387984,2024,Insights Imaging,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,1,0,0,C-index,Rad_Risk_Cidx,0.63
+42903040,2026,J Korean Soc Radiol,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,1,0,0,0,0,0,,,
+38501952,2024,Radiology,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,0,ROC_AUC,Rad_Risk_AUC,0.84
+40900381,2025,Breast Cancer,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,0,,,
+42369455,2026,medRxiv,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,1,0,0,0,,,
+42471504,2026,Discov Oncol,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,1,0,1,1,1,1,,,
+41885411,2026,J Natl Cancer Inst,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,0,C-index,Rad_Risk_Cidx,0.71
+38928628,2024,Diagnostics (Basel),Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,1,C-index,Rad_Risk_Cidx,0.76
+42151338,2026,NPJ Digit Med,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,1,0,0,,,
+42584410,2026,AJR Am J Roentgenol,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,1,0,0,0,0,1,ROC_AUC,Rad_Risk_AUC,0.687
+41942608,2026,Br J Cancer,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,0,ROC_AUC,Rad_Risk_AUC,0.66
+38074785,2023,Radiol Artif Intell,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,1,1,0,0,0,0,ROC_AUC,Rad_Risk_AUC,0.71
+41746988,2026,PLOS Digit Health,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,0,,,
+43084069,2026,Eur Radiol,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,1,0,,,
+42368354,2026,J Med Imaging (Bellingham),Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,0,ROC_AUC,Rad_Risk_AUC,0.77
+34767469,2022,J Clin Oncol,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,1,1,,,
+39235813,2024,JAMA Netw Open,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,1,,,
+40899990,2025,Radiol Artif Intell,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,0,ROC_AUC,Rad_Risk_AUC,0.66
+41147910,2025,Radiology,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,1,ROC_AUC,Rad_Risk_AUC,0.72
+39662054,2024,Phys Med Biol,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,1,0,0,0,0,0,,,
+39914024,2025,Phys Med Biol,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,1,,,
+42331353,2026,J Natl Cancer Inst,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,1,0,1,0,0,C-index,Rad_Risk_Cidx,0.66
+40194545,2025,Phys Med Biol,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,1,ROC_AUC,Rad_Risk_AUC,0.9
+38326868,2024,Breast Cancer Res,Radiology AI,Mirai_Risk_Allix5,index_fda_device,,1,0,0,0,0,0,1,,,
+41975736,2026,Diagnostics (Basel),Digital Pathology AI,Ataraxis Breast RISK / CTX (Ataraxis AI; non-FDA CLIA LDT),non_index_comparator,Ataraxis_CLIA_LDT,0,0,0,0,0,0,0,C-index,Path_Prog_Cidx,0.63
+42996050,2026,medRxiv,Digital Pathology AI,Ataraxis Breast RISK / CTX (Ataraxis AI; non-FDA CLIA LDT),non_index_comparator,Ataraxis_CLIA_LDT,0,0,0,0,1,0,1,C-index,Path_Prog_Cidx,0.66
+42431147,2026,Clin Breast Cancer,Digital Pathology AI,Ataraxis Breast RISK / CTX (Ataraxis AI; non-FDA CLIA LDT),non_index_comparator,Ataraxis_CLIA_LDT,0,0,0,0,0,0,0,C-index,Path_Prog_Cidx,0.75
+42779818,2026,medRxiv,Digital Pathology AI,Ataraxis Breast RISK / CTX (Ataraxis AI; non-FDA CLIA LDT),non_index_comparator,Ataraxis_CLIA_LDT,0,0,0,0,1,0,0,,,
+38280634,2024,Lab Invest,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+38635473,2024,Appl Immunohistochem Mol Morphol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+41030653,2025,Data Brief,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+40358895,2025,Breast Cancer,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+41140847,2025,Data Brief,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+41845525,2026,Breast Cancer Res,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,1,,,
+30377025,2018,Pathol Res Pract,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+26109345,2015,Breast Cancer Res Treat,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+28450087,2017,Pathology,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+30785924,2019,PLoS One,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+36268099,2022,J Pathol Inform,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+31761497,2020,Pathol Res Pract,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+28421181,2017,Front Cell Dev Biol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,1,,,
+16785779,2006,Appl Immunohistochem Mol Morphol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+42971167,2026,Cancer Res Treat,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,1,,,
+15976337,2005,J Clin Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+25421113,2014,Diagn Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+22424533,2012,Diagn Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+21943197,2011,Diagn Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+23399853,2013,Lab Invest,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+21221174,2010,J Pathol Inform,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+29545924,2018,Oncotarget,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+21732780,2011,Arch Pathol Lab Med,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,1,0,,,
+26110098,2015,J Pathol Inform,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+21489202,2011,Diagn Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+21092276,2010,BMC Cancer,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,1,,,
+41328915,2026,Turk Patoloji Derg,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+30651729,2018,J Oncol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+21188112,2010,Cancer Manag Res,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+21475038,2011,Appl Immunohistochem Mol Morphol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,1,1,0,,,
+40921618,2026,J Clin Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+18306351,2008,Cancer,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+17316758,2007,Hum Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,index_fda_device,,0,0,0,0,0,0,0,,,
+36980319,2023,Diagnostics (Basel),Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+9411477,1997,Radiologe,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,1,,,
+23322838,2013,Radiographics,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+31093413,2019,Case Rep Surg,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+32096789,2020,Med Ultrason,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+41148109,2025,Technol Cancer Res Treat,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,1,0,0,1,1,1,,,
+33421821,2021,Cancer Treat Res Commun,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+11091682,1998,Breast Cancer,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+36905491,2024,J Med Ultrason (2001),Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+28687909,2017,Eur Radiol,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+20119729,2010,Eur Radiol,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+12760158,2003,Health Devices,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+35602239,2022,Breast Cancer (Auckl),Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+38512618,2024,Radiol Med,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+21765659,2000,Ochsner J,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+27212693,2016,Breast,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+19770320,2009,AJR Am J Roentgenol,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+20494311,2010,Magn Reson Imaging Clin N Am,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+9816642,1998,Wien Med Wochenschr,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,1,,,
+24292553,2014,Med Image Anal,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+20674767,2010,Curr Probl Diagn Radiol,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+21966631,2011,J Clin Imaging Sci,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+18807122,2009,Breast Cancer,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+20574702,2010,Radiol Med,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+31486968,2019,Jpn J Radiol,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+18953635,2008,Radiol Med,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+20799018,2010,Jpn J Radiol,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+32719188,2020,Ann Ital Chir,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,1,0,0,0,0,0,,,
+24155027,2013,Jpn J Radiol,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+16741664,2006,J Digit Imaging,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,1,0,0,0,0,0,,,
+24219312,2013,BMC Med Imaging,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,1,0,1,,,
+37362505,2023,Cureus,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+30075951,2018,Presse Med,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,
+22611962,2012,Eur J Gynaecol Oncol,Radiology AI,ImageChecker_iCAD_CAD,index_fda_device,,0,0,0,0,0,0,0,,,

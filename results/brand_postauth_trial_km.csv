@@ -1,0 +1,31 @@
+brand_family,domain,first_auth_date,n_clearances,n_preauth_prosp,n_postauth_prosp,has_postauth_prosp_trial,time_years,n_confirmed_postauth,has_confirmed_postauth_trial,time_years_confirmed
+AccuDetect (Parascript),Radiology AI,2013-08-22,1,0,0,0,13.3087,0,0,13.3087
+Allix5 Breast Risk (Clairity),Radiology AI,2025-05-30,1,0,0,0,1.5387,0,0,1.5387
+Ariol (Applied Imaging),Digital Pathology AI,2004-03-18,2,0,0,0,22.7379,0,0,22.7379
+ArteraAI Breast (Artera),Digital Pathology AI,2026-05-04,1,0,0,0,0.6105,0,0,0.6105
+Breast Companion (Almen),Radiology AI,2012-02-10,1,0,0,0,14.8392,0,0,14.8392
+CadAI-B Dx (BeamWorks),Radiology AI,2026-08-12,2,1,0,0,0.3368,0,0,0.3368
+Claire OCT Breast AI (Perimeter),Optical OCT AI,2026-03-03,1,0,0,0,0.7803,0,0,0.7803
+Duet System (BioView),Digital Pathology AI,2014-05-09,1,0,0,0,12.5969,0,0,12.5969
+Genius AI Detection (Hologic),Radiology AI,2020-11-18,4,0,0,0,6.0671,0,0,6.0671
+Ikoniscope OncoFISH (Ikonisys),Digital Pathology AI,2008-10-17,1,0,0,0,18.1547,0,0,18.1547
+ImageChecker (Hologic),Radiology AI,1998-06-26,1,0,0,0,28.4654,0,0,28.4654
+Kodak Mammography CAD (Carestream),Radiology AI,2004-11-23,1,0,0,0,22.0534,0,0,22.0534
+Koios DS Breast,Radiology AI,2019-07-03,4,0,0,0,7.447,0,0,7.447
+Lunit INSIGHT MMG/DBT,Radiology AI,2021-11-17,5,1,1,1,2.2067,0,0,5.0705
+M-VU Algorithm Engine (iCAD),Radiology AI,2012-01-23,1,0,0,0,14.8884,0,0,14.8884
+Mammo Risk (DeepHealth),Radiology AI,2026-11-23,1,0,0,0,0.0548,0,0,0.0548
+MammoScreen (Therapixel),Radiology AI,2020-03-25,5,0,1,1,3.1841,1,1,3.1841
+PathIAM (BioImagene),Digital Pathology AI,2010-10-27,1,0,0,0,16.1287,0,0,16.1287
+ProFound AI / PowerLook (iCAD),Radiology AI,2017-03-24,5,0,1,1,8.5366,1,1,8.5366
+QVCAD (QView Medical),Radiology AI,2016-11-09,1,0,0,0,10.0917,0,0,10.0917
+QuantX Breast MRI (Qlarity),Radiology AI,2017-07-19,1,0,0,0,9.4018,0,0,9.4018
+Saige-Dx (DeepHealth),Radiology AI,2022-05-12,5,0,0,0,4.5886,0,0,4.5886
+ScanScope XT (Aperio),Digital Pathology AI,2008-08-01,1,0,0,0,18.3655,0,0,18.3655
+ScanView / GenASIs (Applied Spectral Imaging),Digital Pathology AI,2010-11-23,3,0,0,0,16.0548,0,0,16.0548
+SecondLook (iCAD),Radiology AI,2002-01-15,2,0,0,0,24.909,0,0,24.909
+See-Mode SMART-B Breast AI,Radiology AI,2026-07-28,1,0,0,0,0.3778,0,0,0.3778
+Transpara (ScreenPoint),Radiology AI,2018-11-21,7,0,2,1,2.8994,2,1,2.8994
+TumorSight Risk (SimBioSys),Digital Pathology AI,2026-09-25,1,0,0,0,0.2163,0,0,0.2163
+Ventana VIAS / Virtuoso (Roche),Digital Pathology AI,2005-05-06,10,0,0,0,21.6044,0,0,21.6044
+Visage AI Mammography,Radiology AI,2026-11-24,1,0,0,0,0.052,0,0,0.052

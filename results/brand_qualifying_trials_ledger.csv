@@ -1,0 +1,6 @@
+brand_family,domain,t0_first_auth_date,nct_id,study_status,start_date_raw,start_date_type,design_summary,included_primary_km,included_confirmed_sens
+Transpara (ScreenPoint),Radiology AI,2018-11-21,NCT05048095,COMPLETED,2021-10-15,ACTUAL,"Prospective observational cohort (Sweden, N=15,500)",Yes (1st event: 2.90 yr),Yes (1st event: 2.90 yr)
+Transpara (ScreenPoint),Radiology AI,2018-11-21,NCT04949776,COMPLETED,2022-03-15,ACTUAL,"Prospective interventional study (Spain, N=31,301)",Yes (2nd brand trial; 3.31 yr),Yes (2nd brand trial; 3.31 yr)
+MammoScreen (Therapixel),Radiology AI,2020-03-25,NCT05800132,COMPLETED,2023-06-01,ACTUAL,"Prospective non-randomized interventional (France, N=3,500)",Yes (1st event: 3.18 yr),Yes (1st event: 3.18 yr)
+ProFound AI / PowerLook (iCAD),Radiology AI,2017-03-24,NCT07075679,RECRUITING,2025-10-06,ACTUAL,"Prospective randomized interventional (Czechia, N=8,000 est.)",Yes (1st event: 8.54 yr),Yes (1st event: 8.54 yr)
+Lunit INSIGHT MMG/DBT,Radiology AI,2021-11-17,NCT06232070,UNKNOWN,2024-02 (imputed 2024-02-01),ESTIMATED,"Prospective observational cohort (UK, N=5,500 est.)",Yes (1st event: 2.21 yr),Excluded (UNKNOWN status & ESTIMATED start; censored at 5.07 yr)

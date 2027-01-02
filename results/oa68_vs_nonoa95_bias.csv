@@ -1,0 +1,11 @@
+characteristic,oa_68,non_oa_95,test,p_value
+"Publication year, median (IQR)",2024 (2022–2026),2023 (2013–2025),Mann-Whitney U,0.04921
+Published 2020–2026,53/68 (77.9%),62/95 (65.3%),Two-sided Fisher exact,0.08501
+Radiology AI domain,47/68 (69.1%),75/95 (78.9%),Two-sided Fisher exact,0.1999
+Index FDA device corpus (vs non-index),62/68 (91.2%),89/95 (93.7%),Two-sided Fisher exact,0.5584
+Abstract dense-breast mention,9/68 (13.2%),13/95 (13.7%),Two-sided Fisher exact,1.0
+Abstract race/ethnicity mention,1/68 (1.5%),2/95 (2.1%),Two-sided Fisher exact,1.0
+Abstract multi-vendor mention,0/68 (0.0%),3/95 (3.2%),Two-sided Fisher exact,0.2661
+Abstract prospective terminology,12/68 (17.6%),10/95 (10.5%),Two-sided Fisher exact,0.2457
+Abstract explicit multicenter,3/68 (4.4%),9/95 (9.5%),Two-sided Fisher exact,0.3623
+Abstract independent external validation,19/68 (27.9%),23/95 (24.2%),Two-sided Fisher exact,0.5919

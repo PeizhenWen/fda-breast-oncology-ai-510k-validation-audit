@@ -1,0 +1,5553 @@
+{
+  "version": "1.0.0",
+  "option_a_target_journal": "npj Digital Medicine",
+  "generated_at_utc": "2026-12-28T23:45:59Z",
+  "ci_method": "Wilson score 95% CI (n > 0; None if n == 0)",
+  "executable_code_hygiene": {
+    "zero_pooled_auc_code": true,
+    "zero_hardware_poisson_irr_code": true,
+    "zero_fabricated_se_code": true,
+    "zero_population_based_leakage": true,
+    "all_epv_checked_at_runtime": true,
+    "all_dates_within_study_end": true
+  },
+  "cohort_72_summary": {
+    "cohort_definition": "Protocol-locked deterministic keyword-filtered eight-code breast AI/ML index cohort",
+    "n_disjoint_codes": 8,
+    "codes": [
+      "QDQ",
+      "POK",
+      "MYN",
+      "SEZ",
+      "SHW",
+      "SHH",
+      "NQN",
+      "NTH"
+    ],
+    "raw_openfda_510k_denovo": 135,
+    "raw_openfda_pma": 82,
+    "raw_openfda_total": 217,
+    "n_index_devices": 72,
+    "n_pma_supplements_parent_linked": 58,
+    "n_total_breast_submissions": 130,
+    "n_excluded_remaining": 87,
+    "n_excluded_remaining_after_restoring_4": 83,
+    "n_unique_brand_families": 30,
+    "n_unique_fda_applicants": 29,
+    "modality_based_reclassification": {
+      "imaging_n": 51,
+      "imaging_detail": "50 Radiology AI + 1 Optical OCT AI (SHH)",
+      "digital_pathology_histopathology_n": 20,
+      "digital_pathology_detail": "13 NQN + 6 NTH + 1 SHW H&E (K254115)",
+      "cross_modality_dce_mri_clinicopath_n": 1,
+      "cross_modality_detail": "K260023 TumorSight Risk (classified under FDA Pathology panel SHW 21 CFR 864.3755)"
+    },
+    "total_cleared_device_years_unrounded": 614.52,
+    "total_cleared_device_years": 614.5,
+    "radiology_index": {
+      "k": 50,
+      "n": 72,
+      "pct": 69.4,
+      "lcl": 58.0,
+      "ucl": 78.9
+    },
+    "qdq_modality_split": {
+      "mammography_dbt": 31,
+      "breast_ultrasound": 3,
+      "ultrasound_ids": [
+        "K260086",
+        "K260303",
+        "K263749"
+      ]
+    },
+    "pathology_index": {
+      "k": 21,
+      "n": 72,
+      "pct": 29.2,
+      "lcl": 19.9,
+      "ucl": 40.5
+    },
+    "optical_index": {
+      "k": 1,
+      "n": 72,
+      "pct": 1.4,
+      "lcl": 0.2,
+      "ucl": 7.5
+    },
+    "era_counts": {
+      "Legacy CAD (<2018)": 29,
+      "Risk/Prognosis Frontier (2024–2026)": 25,
+      "Deep Learning (2018–2023)": 18
+    },
+    "year_2026_count": 14,
+    "ascertainment_sensitivity_4devices": {
+      "excluded_breast_eligible_candidates": [
+        {
+          "id": "K210670",
+          "code": "QDQ",
+          "device_name": "BU-CAD",
+          "pathway": "510(k) Summary",
+          "reason_missed": "Generic name omitted breast keyword"
+        },
+        {
+          "id": "K031363",
+          "code": "NQN",
+          "device_name": "QCA / iQCA",
+          "pathway": "510(k) Summary",
+          "reason_missed": "Generic ER IHC acronym omitted breast keyword"
+        },
+        {
+          "id": "K140957",
+          "code": "NQN",
+          "device_name": "GenASIs HiPath IHC Family",
+          "pathway": "510(k) Summary",
+          "reason_missed": "Generic family name omitted HER2/breast keyword"
+        },
+        {
+          "id": "DEN040010",
+          "code": "NTH",
+          "device_name": "AutoVysion System",
+          "pathway": "De Novo",
+          "reason_missed": "Trade name omitted HER2/breast keyword"
+        }
+      ],
+      "illustrative_restored_totals": {
+        "index_authorizations": 76,
+        "k510_clearances": 63,
+        "k510_summaries": 55,
+        "k510_statements": 8,
+        "pma_orig": 10,
+        "denovo": 3,
+        "qdq_total": 35,
+        "ren_matched": 21
+      },
+      "note": "Primary cohort locks the protocol-specified N = 72 deterministic keyword-filtered index cohort (matching fda_verified_14_predicate_edges.tsv 60/60 510(k) scope); the 4 identified generic-name breast devices are transparently reported as an ascertainment sensitivity bound."
+    }
+  },
+  "pathway_stratified_72": [
+    {
+      "doc_short": "510(k) Summary",
+      "pathway_label": "510(k) — Public Summary",
+      "n": 52,
+      "share_of_72": {
+        "k": 52,
+        "n": 72,
+        "pct": 72.2,
+        "lcl": 61.0,
+        "ucl": 81.2
+      },
+      "radiology_n": 39,
+      "pathology_n": 13,
+      "optical_n": 0,
+      "codes_breakdown": "QDQ (34), NQN (7), NTH (5), POK (4), SEZ (1), SHW (1)",
+      "years_range": "2008–2026",
+      "cleared_dy": 305.6,
+      "ren_exact_matched": {
+        "k": 18,
+        "n": 52,
+        "pct": 34.6,
+        "lcl": 23.2,
+        "ucl": 48.2
+      },
+      "stanford_exact_matched": {
+        "k": 7,
+        "n": 52,
+        "pct": 13.5,
+        "lcl": 6.7,
+        "ucl": 25.3
+      }
+    },
+    {
+      "doc_short": "510(k) Statement",
+      "pathway_label": "510(k) — 510(k) Statement (Legal)",
+      "n": 8,
+      "share_of_72": {
+        "k": 8,
+        "n": 72,
+        "pct": 11.1,
+        "lcl": 5.7,
+        "ucl": 20.4
+      },
+      "radiology_n": 0,
+      "pathology_n": 8,
+      "optical_n": 0,
+      "codes_breakdown": "NQN (6), NTH (1), SHW (1)",
+      "years_range": "2004–2026",
+      "cleared_dy": 140.4,
+      "ren_exact_matched": {
+        "k": 0,
+        "n": 8,
+        "pct": 0.0,
+        "lcl": 0.0,
+        "ucl": 32.4
+      },
+      "stanford_exact_matched": {
+        "k": 0,
+        "n": 8,
+        "pct": 0.0,
+        "lcl": 0.0,
+        "ucl": 32.4
+      }
+    },
+    {
+      "doc_short": "PMA SSED",
+      "pathway_label": "PMA — SSED (Original + 58 Parent-Linked Supp.)",
+      "n": 10,
+      "share_of_72": {
+        "k": 10,
+        "n": 72,
+        "pct": 13.9,
+        "lcl": 7.7,
+        "ucl": 23.7
+      },
+      "radiology_n": 9,
+      "pathology_n": 0,
+      "optical_n": 1,
+      "codes_breakdown": "MYN (9), SHH (1)",
+      "years_range": "1998–2026",
+      "cleared_dy": 157.5,
+      "ren_exact_matched": {
+        "k": 1,
+        "n": 10,
+        "pct": 10.0,
+        "lcl": 1.8,
+        "ucl": 40.4
+      },
+      "stanford_exact_matched": {
+        "k": 0,
+        "n": 10,
+        "pct": 0.0,
+        "lcl": 0.0,
+        "ucl": 27.8
+      }
+    },
+    {
+      "doc_short": "De Novo Summary",
+      "pathway_label": "De Novo — Decision Summary / Class. Order",
+      "n": 2,
+      "share_of_72": {
+        "k": 2,
+        "n": 72,
+        "pct": 2.8,
+        "lcl": 0.8,
+        "ucl": 9.6
+      },
+      "radiology_n": 2,
+      "pathology_n": 0,
+      "optical_n": 0,
+      "codes_breakdown": "POK (1), SEZ (1)",
+      "years_range": "2017–2025",
+      "cleared_dy": 10.9,
+      "ren_exact_matched": {
+        "k": 1,
+        "n": 2,
+        "pct": 50.0,
+        "lcl": 9.5,
+        "ucl": 90.5
+      },
+      "stanford_exact_matched": {
+        "k": 1,
+        "n": 2,
+        "pct": 50.0,
+        "lcl": 9.5,
+        "ucl": 90.5
+      }
+    }
+  ],
+  "codes_8_profile": [
+    {
+      "product_code": "QDQ",
+      "domain": "Radiology AI",
+      "modality_desc": "Breast Mammography / DBT / Ultrasound CADe/CADx AI",
+      "device_class": "2",
+      "n_510k_summary": 34,
+      "n_510k_statement": 0,
+      "n_denovo": 0,
+      "n_pma_orig": 0,
+      "n_pma_supp_parent_linked": 0,
+      "n_index_total": 34,
+      "years_range": "2018–2026",
+      "cleared_dy": 111.5,
+      "maude_confirmed_software": 0,
+      "maude_raw": 0,
+      "recalls_breast_domain": 0,
+      "recalls_raw": 0
+    },
+    {
+      "product_code": "POK",
+      "domain": "Radiology AI",
+      "modality_desc": "Breast Ultrasound / MRI Diagnostic AI",
+      "device_class": "2",
+      "n_510k_summary": 4,
+      "n_510k_statement": 0,
+      "n_denovo": 1,
+      "n_pma_orig": 0,
+      "n_pma_supp_parent_linked": 0,
+      "n_index_total": 5,
+      "years_range": "2017–2026",
+      "cleared_dy": 24.4,
+      "maude_confirmed_software": 1,
+      "maude_raw": 1,
+      "recalls_breast_domain": 0,
+      "recalls_raw": 0
+    },
+    {
+      "product_code": "MYN",
+      "domain": "Radiology AI",
+      "modality_desc": "Legacy & Modern Breast CAD (PMA)",
+      "device_class": "2",
+      "n_510k_summary": 0,
+      "n_510k_statement": 0,
+      "n_denovo": 0,
+      "n_pma_orig": 9,
+      "n_pma_supp_parent_linked": 57,
+      "n_index_total": 9,
+      "years_range": "1998–2017",
+      "cleared_dy": 156.8,
+      "maude_confirmed_software": 1,
+      "maude_raw": 5,
+      "recalls_breast_domain": 0,
+      "recalls_raw": 3
+    },
+    {
+      "product_code": "SEZ",
+      "domain": "Radiology AI",
+      "modality_desc": "Future Breast Cancer Risk Prediction AI",
+      "device_class": "2",
+      "n_510k_summary": 1,
+      "n_510k_statement": 0,
+      "n_denovo": 1,
+      "n_pma_orig": 0,
+      "n_pma_supp_parent_linked": 0,
+      "n_index_total": 2,
+      "years_range": "2025–2026",
+      "cleared_dy": 1.6,
+      "maude_confirmed_software": 0,
+      "maude_raw": 0,
+      "recalls_breast_domain": 0,
+      "recalls_raw": 0
+    },
+    {
+      "product_code": "SHW",
+      "domain": "Digital Pathology AI",
+      "modality_desc": "Breast Prognosis AI (Histopathology & MRI/Clinicopath.)",
+      "device_class": "2",
+      "n_510k_summary": 1,
+      "n_510k_statement": 1,
+      "n_denovo": 0,
+      "n_pma_orig": 0,
+      "n_pma_supp_parent_linked": 0,
+      "n_index_total": 2,
+      "years_range": "2026–2026",
+      "cleared_dy": 0.8,
+      "maude_confirmed_software": 0,
+      "maude_raw": 0,
+      "recalls_breast_domain": 0,
+      "recalls_raw": 0
+    },
+    {
+      "product_code": "SHH",
+      "domain": "Optical OCT AI",
+      "modality_desc": "Breast OCT AI/ML Detection (PMA)",
+      "device_class": "3",
+      "n_510k_summary": 0,
+      "n_510k_statement": 0,
+      "n_denovo": 0,
+      "n_pma_orig": 1,
+      "n_pma_supp_parent_linked": 1,
+      "n_index_total": 1,
+      "years_range": "2026–2026",
+      "cleared_dy": 0.8,
+      "maude_confirmed_software": 0,
+      "maude_raw": 0,
+      "recalls_breast_domain": 0,
+      "recalls_raw": 0
+    },
+    {
+      "product_code": "NQN",
+      "domain": "Digital Pathology AI",
+      "modality_desc": "Breast IHC (HER2/ER/PR/Ki-67) Image AI",
+      "device_class": "2",
+      "n_510k_summary": 7,
+      "n_510k_statement": 6,
+      "n_denovo": 0,
+      "n_pma_orig": 0,
+      "n_pma_supp_parent_linked": 0,
+      "n_index_total": 13,
+      "years_range": "2004–2014",
+      "cleared_dy": 221.3,
+      "maude_confirmed_software": 2,
+      "maude_raw": 5,
+      "recalls_breast_domain": 4,
+      "recalls_raw": 4
+    },
+    {
+      "product_code": "NTH",
+      "domain": "Digital Pathology AI",
+      "modality_desc": "Automated HER2/neu FISH Scanning AI",
+      "device_class": "2",
+      "n_510k_summary": 5,
+      "n_510k_statement": 1,
+      "n_denovo": 0,
+      "n_pma_orig": 0,
+      "n_pma_supp_parent_linked": 0,
+      "n_index_total": 6,
+      "years_range": "2005–2014",
+      "cleared_dy": 97.4,
+      "maude_confirmed_software": 0,
+      "maude_raw": 2,
+      "recalls_breast_domain": 0,
+      "recalls_raw": 0
+    }
+  ],
+  "yearly_authorizations": {
+    "Radiology AI": {
+      "1998": 1,
+      "2002": 2,
+      "2004": 1,
+      "2012": 2,
+      "2013": 1,
+      "2016": 1,
+      "2017": 2,
+      "2018": 2,
+      "2019": 3,
+      "2020": 3,
+      "2021": 5,
+      "2022": 3,
+      "2023": 2,
+      "2024": 7,
+      "2025": 4,
+      "2026": 11
+    },
+    "ALL": {
+      "1998": 1,
+      "2002": 2,
+      "2004": 2,
+      "2005": 2,
+      "2006": 2,
+      "2007": 1,
+      "2008": 2,
+      "2010": 2,
+      "2011": 1,
+      "2012": 4,
+      "2013": 5,
+      "2014": 2,
+      "2016": 1,
+      "2017": 2,
+      "2018": 2,
+      "2019": 3,
+      "2020": 3,
+      "2021": 5,
+      "2022": 3,
+      "2023": 2,
+      "2024": 7,
+      "2025": 4,
+      "2026": 14
+    },
+    "Digital Pathology AI": {
+      "2004": 1,
+      "2005": 2,
+      "2006": 2,
+      "2007": 1,
+      "2008": 2,
+      "2010": 2,
+      "2011": 1,
+      "2012": 2,
+      "2013": 4,
+      "2014": 2,
+      "2026": 2
+    },
+    "Optical OCT AI": {
+      "2026": 1
+    }
+  },
+  "matched_external_pdf_audits": {
+    "stanford_wu_exact_join": {
+      "n_stanford_total": 130,
+      "n_stanford_breast_subset": 15,
+      "n_matched_to_72": 8,
+      "n_unmatched_nonindex": 7,
+      "matched_ids": [
+        "DEN170022",
+        "K181704",
+        "K182373",
+        "K190442",
+        "K191994",
+        "K192287",
+        "K192854",
+        "K193229"
+      ],
+      "unmatched_nonindex_ids": [
+        "K161959",
+        "K170540",
+        "K173744",
+        "K183285",
+        "K192973",
+        "K200905",
+        "K202013"
+      ],
+      "unmatched_product_codes": {
+        "LLZ": 4,
+        "QFM": 2,
+        "QIH": 1
+      },
+      "unmatched_llz_detail": "2 breast CAD (K161959 ClearView cCAD, K173744 ProFuse CAD) + 2 breast density (K170540 DM-Density, K192973 Densitas DensityAI)",
+      "matched_8_metrics": {
+        "prospective": {
+          "k": 0,
+          "n": 8,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 32.4
+        },
+        "demographics_reported": {
+          "k": 2,
+          "n": 8,
+          "pct": 25.0,
+          "lcl": 7.1,
+          "ucl": 59.1
+        },
+        "subtype_analysis_reported": {
+          "k": 3,
+          "n": 8,
+          "pct": 37.5,
+          "lcl": 13.7,
+          "ucl": 69.4
+        },
+        "site_count_disclosed": {
+          "k": 4,
+          "n": 8,
+          "pct": 50.0,
+          "lcl": 21.5,
+          "ucl": 78.5
+        },
+        "median_sample_size": 240.0,
+        "iqr_sample_size": [
+          240.0,
+          580.0
+        ],
+        "n_with_sample_size": 7
+      }
+    },
+    "ren_903_exact_join": {
+      "n_ren_total": 903,
+      "n_matched_to_72": 20,
+      "n_distinct_applicants_among_20": 9,
+      "match_rate_of_72": {
+        "k": 20,
+        "n": 72,
+        "pct": 27.8,
+        "lcl": 18.8,
+        "ucl": 39.0
+      },
+      "n_index_by_ren_20240831_cutoff": 48,
+      "match_rate_within_ren_cutoff": {
+        "k": 20,
+        "n": 48,
+        "pct": 41.7,
+        "lcl": 28.8,
+        "ucl": 55.7
+      },
+      "matched_20_metrics": {
+        "clinical_perf_disclosed": {
+          "k": 16,
+          "n": 20,
+          "pct": 80.0,
+          "lcl": 58.4,
+          "ucl": 91.9
+        },
+        "dicom_compliance_disclosed": {
+          "k": 17,
+          "n": 20,
+          "pct": 85.0,
+          "lcl": 64.0,
+          "ucl": 94.8
+        },
+        "fda_decision_summary": {
+          "k": 1,
+          "n": 20,
+          "pct": 5.0,
+          "lcl": 0.9,
+          "ucl": 23.6
+        },
+        "development_study_disclosed": {
+          "k": 0,
+          "n": 20,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 16.1
+        },
+        "recall_event_ever": {
+          "k": 0,
+          "n": 20,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 16.1
+        },
+        "geo_origin_by_submission": {
+          "Northamerica": 11,
+          "Europe": 7,
+          "Asia": 2
+        }
+      }
+    }
+  },
+  "predicate_lineage_audit": {
+    "baseline_local_archive_46": {
+      "n_510k_total": 60,
+      "direct_predicate_linked": {
+        "k": 46,
+        "n": 60,
+        "pct": 76.7,
+        "lcl": 64.6,
+        "ucl": 85.6
+      },
+      "unlinked": {
+        "k": 14,
+        "n": 60,
+        "pct": 23.3,
+        "lcl": 14.4,
+        "ucl": 35.4
+      },
+      "overall_linked": {
+        "n": 46,
+        "cross_specialty_or_legacy_tech": {
+          "k": 39,
+          "n": 46,
+          "pct": 84.8,
+          "lcl": 71.8,
+          "ucl": 92.4
+        },
+        "qbs_osteodetect": {
+          "k": 30,
+          "n": 46,
+          "pct": 65.2,
+          "lcl": 50.8,
+          "ucl": 77.3
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 46,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 7.7
+        },
+        "legacy_nonindex_tech": {
+          "k": 10,
+          "n": 46,
+          "pct": 21.7,
+          "lcl": 12.3,
+          "ucl": 35.6
+        },
+        "overlap_qbs_and_legacy_tech_n": 1,
+        "overlap_qbs_and_legacy_tech_ids": [
+          "K260303"
+        ],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 46,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 7.7
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 46,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 7.7
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 39,
+          "n": 46,
+          "pct": 84.8,
+          "lcl": 71.8,
+          "ucl": 92.4
+        },
+        "strictly_within_same_code": {
+          "k": 7,
+          "n": 46,
+          "pct": 15.2,
+          "lcl": 7.6,
+          "ucl": 28.2
+        },
+        "within_same_code_ids": [
+          "K073677",
+          "K092333",
+          "K111869",
+          "K111872",
+          "K121516",
+          "K122143",
+          "K140465"
+        ],
+        "prior_recalled_ancestor": {
+          "k": 10,
+          "n": 46,
+          "pct": 21.7,
+          "lcl": 12.3,
+          "ucl": 35.6
+        },
+        "self_brand_iteration": {
+          "k": 33,
+          "n": 46,
+          "pct": 71.7,
+          "lcl": 57.5,
+          "ucl": 82.7
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 4.0,
+        "max_bfs_shortest_hop_overall": 11,
+        "longest_directed_path_overall": 13
+      },
+      "pre2018_legacy": {
+        "n": 12,
+        "cross_specialty_or_legacy_tech": {
+          "k": 5,
+          "n": 12,
+          "pct": 41.7,
+          "lcl": 19.3,
+          "ucl": 68.0
+        },
+        "qbs_osteodetect": {
+          "k": 0,
+          "n": 12,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 24.2
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 12,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 24.2
+        },
+        "legacy_nonindex_tech": {
+          "k": 5,
+          "n": 12,
+          "pct": 41.7,
+          "lcl": 19.3,
+          "ucl": 68.0
+        },
+        "overlap_qbs_and_legacy_tech_n": 0,
+        "overlap_qbs_and_legacy_tech_ids": [],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 12,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 24.2
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 12,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 24.2
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 5,
+          "n": 12,
+          "pct": 41.7,
+          "lcl": 19.3,
+          "ucl": 68.0
+        },
+        "strictly_within_same_code": {
+          "k": 7,
+          "n": 12,
+          "pct": 58.3,
+          "lcl": 32.0,
+          "ucl": 80.7
+        },
+        "within_same_code_ids": [
+          "K073677",
+          "K092333",
+          "K111869",
+          "K111872",
+          "K121516",
+          "K122143",
+          "K140465"
+        ],
+        "prior_recalled_ancestor": {
+          "k": 5,
+          "n": 12,
+          "pct": 41.7,
+          "lcl": 19.3,
+          "ucl": 68.0
+        },
+        "self_brand_iteration": {
+          "k": 7,
+          "n": 12,
+          "pct": 58.3,
+          "lcl": 32.0,
+          "ucl": 80.7
+        },
+        "median_ancestors": 3.0,
+        "median_max_bfs_hop": 3.0,
+        "max_bfs_shortest_hop_overall": 5,
+        "longest_directed_path_overall": 8
+      },
+      "dl_frontier_2018plus": {
+        "n": 34,
+        "cross_specialty_or_legacy_tech": {
+          "k": 34,
+          "n": 34,
+          "pct": 100.0,
+          "lcl": 89.8,
+          "ucl": 100.0
+        },
+        "qbs_osteodetect": {
+          "k": 30,
+          "n": 34,
+          "pct": 88.2,
+          "lcl": 73.4,
+          "ucl": 95.3
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_nonindex_tech": {
+          "k": 5,
+          "n": 34,
+          "pct": 14.7,
+          "lcl": 6.4,
+          "ucl": 30.1
+        },
+        "overlap_qbs_and_legacy_tech_n": 1,
+        "overlap_qbs_and_legacy_tech_ids": [
+          "K260303"
+        ],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 34,
+          "n": 34,
+          "pct": 100.0,
+          "lcl": 89.8,
+          "ucl": 100.0
+        },
+        "strictly_within_same_code": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "within_same_code_ids": [],
+        "prior_recalled_ancestor": {
+          "k": 5,
+          "n": 34,
+          "pct": 14.7,
+          "lcl": 6.4,
+          "ucl": 30.1
+        },
+        "self_brand_iteration": {
+          "k": 26,
+          "n": 34,
+          "pct": 76.5,
+          "lcl": 60.0,
+          "ucl": 87.6
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 4.0,
+        "max_bfs_shortest_hop_overall": 11,
+        "longest_directed_path_overall": 13
+      },
+      "radiology_ai": {
+        "n": 34,
+        "cross_specialty_or_legacy_tech": {
+          "k": 34,
+          "n": 34,
+          "pct": 100.0,
+          "lcl": 89.8,
+          "ucl": 100.0
+        },
+        "qbs_osteodetect": {
+          "k": 30,
+          "n": 34,
+          "pct": 88.2,
+          "lcl": 73.4,
+          "ucl": 95.3
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_nonindex_tech": {
+          "k": 5,
+          "n": 34,
+          "pct": 14.7,
+          "lcl": 6.4,
+          "ucl": 30.1
+        },
+        "overlap_qbs_and_legacy_tech_n": 1,
+        "overlap_qbs_and_legacy_tech_ids": [
+          "K260303"
+        ],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 34,
+          "n": 34,
+          "pct": 100.0,
+          "lcl": 89.8,
+          "ucl": 100.0
+        },
+        "strictly_within_same_code": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "within_same_code_ids": [],
+        "prior_recalled_ancestor": {
+          "k": 5,
+          "n": 34,
+          "pct": 14.7,
+          "lcl": 6.4,
+          "ucl": 30.1
+        },
+        "self_brand_iteration": {
+          "k": 26,
+          "n": 34,
+          "pct": 76.5,
+          "lcl": 60.0,
+          "ucl": 87.6
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 4.0,
+        "max_bfs_shortest_hop_overall": 11,
+        "longest_directed_path_overall": 13
+      },
+      "qdq_only": {
+        "n": 30,
+        "cross_specialty_or_legacy_tech": {
+          "k": 30,
+          "n": 30,
+          "pct": 100.0,
+          "lcl": 88.6,
+          "ucl": 100.0
+        },
+        "qbs_osteodetect": {
+          "k": 30,
+          "n": 30,
+          "pct": 100.0,
+          "lcl": 88.6,
+          "ucl": 100.0
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 30,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 11.4
+        },
+        "legacy_nonindex_tech": {
+          "k": 1,
+          "n": 30,
+          "pct": 3.3,
+          "lcl": 0.6,
+          "ucl": 16.7
+        },
+        "overlap_qbs_and_legacy_tech_n": 1,
+        "overlap_qbs_and_legacy_tech_ids": [
+          "K260303"
+        ],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 30,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 11.4
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 30,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 11.4
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 30,
+          "n": 30,
+          "pct": 100.0,
+          "lcl": 88.6,
+          "ucl": 100.0
+        },
+        "strictly_within_same_code": {
+          "k": 0,
+          "n": 30,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 11.4
+        },
+        "within_same_code_ids": [],
+        "prior_recalled_ancestor": {
+          "k": 1,
+          "n": 30,
+          "pct": 3.3,
+          "lcl": 0.6,
+          "ucl": 16.7
+        },
+        "self_brand_iteration": {
+          "k": 23,
+          "n": 30,
+          "pct": 76.7,
+          "lcl": 59.1,
+          "ucl": 88.2
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 4.0,
+        "max_bfs_shortest_hop_overall": 11,
+        "longest_directed_path_overall": 13
+      },
+      "shw_only": {
+        "n": 0,
+        "cross_specialty_or_legacy_tech": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "qbs_osteodetect": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "legacy_nonindex_tech": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "overlap_qbs_and_legacy_tech_n": 0,
+        "overlap_qbs_and_legacy_tech_ids": [],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "strictly_within_same_code": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "within_same_code_ids": [],
+        "prior_recalled_ancestor": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "self_brand_iteration": {
+          "k": 0,
+          "n": 0,
+          "pct": null,
+          "lcl": null,
+          "ucl": null
+        },
+        "median_ancestors": null,
+        "median_max_bfs_hop": null,
+        "max_bfs_shortest_hop_overall": null,
+        "longest_directed_path_overall": null
+      },
+      "digital_pathology_ai": {
+        "n": 12,
+        "cross_specialty_or_legacy_tech": {
+          "k": 5,
+          "n": 12,
+          "pct": 41.7,
+          "lcl": 19.3,
+          "ucl": 68.0
+        },
+        "qbs_osteodetect": {
+          "k": 0,
+          "n": 12,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 24.2
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 12,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 24.2
+        },
+        "legacy_nonindex_tech": {
+          "k": 5,
+          "n": 12,
+          "pct": 41.7,
+          "lcl": 19.3,
+          "ucl": 68.0
+        },
+        "overlap_qbs_and_legacy_tech_n": 0,
+        "overlap_qbs_and_legacy_tech_ids": [],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 12,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 24.2
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 12,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 24.2
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 5,
+          "n": 12,
+          "pct": 41.7,
+          "lcl": 19.3,
+          "ucl": 68.0
+        },
+        "strictly_within_same_code": {
+          "k": 7,
+          "n": 12,
+          "pct": 58.3,
+          "lcl": 32.0,
+          "ucl": 80.7
+        },
+        "within_same_code_ids": [
+          "K073677",
+          "K092333",
+          "K111869",
+          "K111872",
+          "K121516",
+          "K122143",
+          "K140465"
+        ],
+        "prior_recalled_ancestor": {
+          "k": 5,
+          "n": 12,
+          "pct": 41.7,
+          "lcl": 19.3,
+          "ucl": 68.0
+        },
+        "self_brand_iteration": {
+          "k": 7,
+          "n": 12,
+          "pct": 58.3,
+          "lcl": 32.0,
+          "ucl": 80.7
+        },
+        "median_ancestors": 3.0,
+        "median_max_bfs_hop": 3.0,
+        "max_bfs_shortest_hop_overall": 5,
+        "longest_directed_path_overall": 8
+      },
+      "domain_by_era": {
+        "radiology_pre2018": {
+          "n": 0,
+          "cross_specialty_or_legacy_tech": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "qbs_osteodetect": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "sfh_prostate": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_nonindex_tech": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "overlap_qbs_and_legacy_tech_n": 0,
+          "overlap_qbs_and_legacy_tech_ids": [],
+          "overlap_qbs_and_sfh": 0,
+          "legacy_breast_ihc_only": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_breast_ihc_any": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_breast_ihc_overlapping_composite_n": 0,
+          "any_outside_8codes": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "strictly_within_same_code": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "within_same_code_ids": [],
+          "prior_recalled_ancestor": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "self_brand_iteration": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "median_ancestors": null,
+          "median_max_bfs_hop": null,
+          "max_bfs_shortest_hop_overall": null,
+          "longest_directed_path_overall": null
+        },
+        "radiology_2018plus": {
+          "n": 34,
+          "cross_specialty_or_legacy_tech": {
+            "k": 34,
+            "n": 34,
+            "pct": 100.0,
+            "lcl": 89.8,
+            "ucl": 100.0
+          },
+          "qbs_osteodetect": {
+            "k": 30,
+            "n": 34,
+            "pct": 88.2,
+            "lcl": 73.4,
+            "ucl": 95.3
+          },
+          "sfh_prostate": {
+            "k": 0,
+            "n": 34,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 10.2
+          },
+          "legacy_nonindex_tech": {
+            "k": 5,
+            "n": 34,
+            "pct": 14.7,
+            "lcl": 6.4,
+            "ucl": 30.1
+          },
+          "overlap_qbs_and_legacy_tech_n": 1,
+          "overlap_qbs_and_legacy_tech_ids": [
+            "K260303"
+          ],
+          "overlap_qbs_and_sfh": 0,
+          "legacy_breast_ihc_only": {
+            "k": 0,
+            "n": 34,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 10.2
+          },
+          "legacy_breast_ihc_any": {
+            "k": 0,
+            "n": 34,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 10.2
+          },
+          "legacy_breast_ihc_overlapping_composite_n": 0,
+          "any_outside_8codes": {
+            "k": 34,
+            "n": 34,
+            "pct": 100.0,
+            "lcl": 89.8,
+            "ucl": 100.0
+          },
+          "strictly_within_same_code": {
+            "k": 0,
+            "n": 34,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 10.2
+          },
+          "within_same_code_ids": [],
+          "prior_recalled_ancestor": {
+            "k": 5,
+            "n": 34,
+            "pct": 14.7,
+            "lcl": 6.4,
+            "ucl": 30.1
+          },
+          "self_brand_iteration": {
+            "k": 26,
+            "n": 34,
+            "pct": 76.5,
+            "lcl": 60.0,
+            "ucl": 87.6
+          },
+          "median_ancestors": 4.0,
+          "median_max_bfs_hop": 4.0,
+          "max_bfs_shortest_hop_overall": 11,
+          "longest_directed_path_overall": 13
+        },
+        "pathology_pre2018": {
+          "n": 12,
+          "cross_specialty_or_legacy_tech": {
+            "k": 5,
+            "n": 12,
+            "pct": 41.7,
+            "lcl": 19.3,
+            "ucl": 68.0
+          },
+          "qbs_osteodetect": {
+            "k": 0,
+            "n": 12,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 24.2
+          },
+          "sfh_prostate": {
+            "k": 0,
+            "n": 12,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 24.2
+          },
+          "legacy_nonindex_tech": {
+            "k": 5,
+            "n": 12,
+            "pct": 41.7,
+            "lcl": 19.3,
+            "ucl": 68.0
+          },
+          "overlap_qbs_and_legacy_tech_n": 0,
+          "overlap_qbs_and_legacy_tech_ids": [],
+          "overlap_qbs_and_sfh": 0,
+          "legacy_breast_ihc_only": {
+            "k": 0,
+            "n": 12,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 24.2
+          },
+          "legacy_breast_ihc_any": {
+            "k": 0,
+            "n": 12,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 24.2
+          },
+          "legacy_breast_ihc_overlapping_composite_n": 0,
+          "any_outside_8codes": {
+            "k": 5,
+            "n": 12,
+            "pct": 41.7,
+            "lcl": 19.3,
+            "ucl": 68.0
+          },
+          "strictly_within_same_code": {
+            "k": 7,
+            "n": 12,
+            "pct": 58.3,
+            "lcl": 32.0,
+            "ucl": 80.7
+          },
+          "within_same_code_ids": [
+            "K073677",
+            "K092333",
+            "K111869",
+            "K111872",
+            "K121516",
+            "K122143",
+            "K140465"
+          ],
+          "prior_recalled_ancestor": {
+            "k": 5,
+            "n": 12,
+            "pct": 41.7,
+            "lcl": 19.3,
+            "ucl": 68.0
+          },
+          "self_brand_iteration": {
+            "k": 7,
+            "n": 12,
+            "pct": 58.3,
+            "lcl": 32.0,
+            "ucl": 80.7
+          },
+          "median_ancestors": 3.0,
+          "median_max_bfs_hop": 3.0,
+          "max_bfs_shortest_hop_overall": 5,
+          "longest_directed_path_overall": 8
+        },
+        "pathology_2018plus": {
+          "n": 0,
+          "cross_specialty_or_legacy_tech": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "qbs_osteodetect": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "sfh_prostate": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_nonindex_tech": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "overlap_qbs_and_legacy_tech_n": 0,
+          "overlap_qbs_and_legacy_tech_ids": [],
+          "overlap_qbs_and_sfh": 0,
+          "legacy_breast_ihc_only": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_breast_ihc_any": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_breast_ihc_overlapping_composite_n": 0,
+          "any_outside_8codes": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "strictly_within_same_code": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "within_same_code_ids": [],
+          "prior_recalled_ancestor": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "self_brand_iteration": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "median_ancestors": null,
+          "median_max_bfs_hop": null,
+          "max_bfs_shortest_hop_overall": null,
+          "longest_directed_path_overall": null
+        }
+      },
+      "n_unique_legacy_tech_nodes": 102,
+      "all_legacy_tech_codes_unique_nodes": {
+        "LLZ": 51,
+        "JAK": 11,
+        "LNH": 9,
+        "JOY": 8,
+        "LMD": 4,
+        "LPH": 4,
+        "LNJ": 3,
+        "LNI": 2,
+        "MMW": 2,
+        "IZI": 1,
+        "KPR": 1,
+        "KPS": 1,
+        "MEH": 1,
+        "MOS": 1,
+        "MQB": 1,
+        "OEB": 1,
+        "OWB": 1
+      },
+      "all_legacy_tech_codes_device_reach": {
+        "IZI": 5,
+        "JOY": 5,
+        "LLZ": 5,
+        "LNH": 5,
+        "LNJ": 5,
+        "MMW": 5,
+        "JAK": 1,
+        "KPR": 1,
+        "KPS": 1,
+        "LMD": 1,
+        "LNI": 1,
+        "LPH": 1,
+        "MEH": 1,
+        "MOS": 1,
+        "MQB": 1,
+        "OEB": 1,
+        "OWB": 1
+      },
+      "n_unique_legacy_ihc_nodes": 0,
+      "legacy_ihc_nodes_by_code": {},
+      "max_shortest_distance_to_den180005": 6,
+      "prior_recalled_devices_detail": [
+        {
+          "submission": "K080909",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2008-10-17",
+          "device_name": "ICONOSCOPE ONCOFISH HER2 TEST SYSTEM, MODEL 2000",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 2,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K101291",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2010-11-23",
+          "device_name": "SCANVIEW HER2/NEU FISH SYSTEM",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 3,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K110345",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2011-10-19",
+          "device_name": "SCANVIEW SYSTEM",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 2,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K122554",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2013-02-07",
+          "device_name": "GENASIS SCANVIEW SYSTEM",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 3,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K130775",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2014-05-09",
+          "device_name": "DUET SYSTEM",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 2,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K190442",
+          "product_code": "POK",
+          "domain": "Radiology AI",
+          "decision_date": "2019-07-03",
+          "device_name": "Koios DS for Breast",
+          "n_unique_prior_recall_hits": 8,
+          "nearest_recalled_ancestor": "K033400",
+          "hop_distance": 4,
+          "recall_date": "2012-05-24",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K212616",
+          "product_code": "POK",
+          "domain": "Radiology AI",
+          "decision_date": "2021-12-16",
+          "device_name": "Koios DS",
+          "n_unique_prior_recall_hits": 9,
+          "nearest_recalled_ancestor": "K161959",
+          "hop_distance": 2,
+          "recall_date": "2019-12-31",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K242130",
+          "product_code": "POK",
+          "domain": "Radiology AI",
+          "decision_date": "2024-11-15",
+          "device_name": "Koios DS",
+          "n_unique_prior_recall_hits": 9,
+          "nearest_recalled_ancestor": "K161959",
+          "hop_distance": 3,
+          "recall_date": "2019-12-31",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K253884",
+          "product_code": "POK",
+          "domain": "Radiology AI",
+          "decision_date": "2026-07-02",
+          "device_name": "Koios DS (3.8)",
+          "n_unique_prior_recall_hits": 9,
+          "nearest_recalled_ancestor": "K161959",
+          "hop_distance": 4,
+          "recall_date": "2019-12-31",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K260303",
+          "product_code": "QDQ",
+          "domain": "Radiology AI",
+          "decision_date": "2026-07-28",
+          "device_name": "See-Mode Augmented Reporting Tool, Breast (SMART-B)",
+          "n_unique_prior_recall_hits": 54,
+          "nearest_recalled_ancestor": "K092954",
+          "hop_distance": 3,
+          "recall_date": "2011-10-19",
+          "ancestor_code": "LLZ"
+        }
+      ]
+    },
+    "pre_augmentation_conditional_scenarios_60": {
+      "n_510k_total": 60,
+      "n_linked_baseline": 46,
+      "n_unlinked_baseline": 14,
+      "caveat": "Conditional scenario bounds holding baseline 46 classifications fixed; note 7 legacy NQN clearances predating 2018 cannot chronologically cite DEN180005 and 7 baseline NQN devices gained transitive MYA ancestry after Statement PDF recovery.",
+      "cross_specialty_or_legacy_tech": {
+        "low_k": 39,
+        "low_pct": 65.0,
+        "high_k": 53,
+        "high_pct": 88.3,
+        "augmented_k": 45,
+        "augmented_pct": 75.0
+      },
+      "qbs_osteodetect": {
+        "low_k": 30,
+        "low_pct": 50.0,
+        "high_k_unconstrained": 44,
+        "high_pct_unconstrained": 73.3,
+        "high_k_post2018_chronological": 37,
+        "high_pct_post2018_chronological": 61.7,
+        "augmented_k": 34,
+        "augmented_pct": 56.7
+      },
+      "prior_recalled_ancestor": {
+        "low_k": 10,
+        "low_pct": 16.7,
+        "high_k": 24,
+        "high_pct": 40.0,
+        "augmented_k": 12,
+        "augmented_pct": 20.0
+      }
+    },
+    "augmented_fda_pdf_60": {
+      "n_510k_total": 60,
+      "direct_predicate_linked": {
+        "k": 60,
+        "n": 60,
+        "pct": 100.0,
+        "lcl": 94.0,
+        "ucl": 100.0
+      },
+      "unlinked": {
+        "k": 0,
+        "n": 60,
+        "pct": 0.0,
+        "lcl": 0.0,
+        "ucl": 6.0
+      },
+      "overall_linked": {
+        "n": 60,
+        "cross_specialty_or_legacy_tech": {
+          "k": 45,
+          "n": 60,
+          "pct": 75.0,
+          "lcl": 62.8,
+          "ucl": 84.2
+        },
+        "qbs_osteodetect": {
+          "k": 34,
+          "n": 60,
+          "pct": 56.7,
+          "lcl": 44.1,
+          "ucl": 68.4
+        },
+        "sfh_prostate": {
+          "k": 2,
+          "n": 60,
+          "pct": 3.3,
+          "lcl": 0.9,
+          "ucl": 11.4
+        },
+        "legacy_nonindex_tech": {
+          "k": 12,
+          "n": 60,
+          "pct": 20.0,
+          "lcl": 11.8,
+          "ucl": 31.8
+        },
+        "overlap_qbs_and_legacy_tech_n": 3,
+        "overlap_qbs_and_legacy_tech_ids": [
+          "K260086",
+          "K260303",
+          "K263749"
+        ],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 14,
+          "n": 60,
+          "pct": 23.3,
+          "lcl": 14.4,
+          "ucl": 35.4
+        },
+        "legacy_breast_ihc_any": {
+          "k": 19,
+          "n": 60,
+          "pct": 31.7,
+          "lcl": 21.3,
+          "ucl": 44.2
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 5,
+        "any_outside_8codes": {
+          "k": 59,
+          "n": 60,
+          "pct": 98.3,
+          "lcl": 91.1,
+          "ucl": 99.7
+        },
+        "strictly_within_same_code": {
+          "k": 1,
+          "n": 60,
+          "pct": 1.7,
+          "lcl": 0.3,
+          "ucl": 8.9
+        },
+        "within_same_code_ids": [
+          "K262709"
+        ],
+        "prior_recalled_ancestor": {
+          "k": 12,
+          "n": 60,
+          "pct": 20.0,
+          "lcl": 11.8,
+          "ucl": 31.8
+        },
+        "self_brand_iteration": {
+          "k": 40,
+          "n": 60,
+          "pct": 66.7,
+          "lcl": 54.1,
+          "ucl": 77.3
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 4.0,
+        "max_bfs_shortest_hop_overall": 12,
+        "longest_directed_path_overall": 14
+      },
+      "pre2018_legacy": {
+        "n": 19,
+        "cross_specialty_or_legacy_tech": {
+          "k": 5,
+          "n": 19,
+          "pct": 26.3,
+          "lcl": 11.8,
+          "ucl": 48.8
+        },
+        "qbs_osteodetect": {
+          "k": 0,
+          "n": 19,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 16.8
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 19,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 16.8
+        },
+        "legacy_nonindex_tech": {
+          "k": 5,
+          "n": 19,
+          "pct": 26.3,
+          "lcl": 11.8,
+          "ucl": 48.8
+        },
+        "overlap_qbs_and_legacy_tech_n": 0,
+        "overlap_qbs_and_legacy_tech_ids": [],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 14,
+          "n": 19,
+          "pct": 73.7,
+          "lcl": 51.2,
+          "ucl": 88.2
+        },
+        "legacy_breast_ihc_any": {
+          "k": 19,
+          "n": 19,
+          "pct": 100.0,
+          "lcl": 83.2,
+          "ucl": 100.0
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 5,
+        "any_outside_8codes": {
+          "k": 19,
+          "n": 19,
+          "pct": 100.0,
+          "lcl": 83.2,
+          "ucl": 100.0
+        },
+        "strictly_within_same_code": {
+          "k": 0,
+          "n": 19,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 16.8
+        },
+        "within_same_code_ids": [],
+        "prior_recalled_ancestor": {
+          "k": 5,
+          "n": 19,
+          "pct": 26.3,
+          "lcl": 11.8,
+          "ucl": 48.8
+        },
+        "self_brand_iteration": {
+          "k": 11,
+          "n": 19,
+          "pct": 57.9,
+          "lcl": 36.3,
+          "ucl": 76.9
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 3.0,
+        "max_bfs_shortest_hop_overall": 5,
+        "longest_directed_path_overall": 8
+      },
+      "dl_frontier_2018plus": {
+        "n": 41,
+        "cross_specialty_or_legacy_tech": {
+          "k": 40,
+          "n": 41,
+          "pct": 97.6,
+          "lcl": 87.4,
+          "ucl": 99.6
+        },
+        "qbs_osteodetect": {
+          "k": 34,
+          "n": 41,
+          "pct": 82.9,
+          "lcl": 68.7,
+          "ucl": 91.5
+        },
+        "sfh_prostate": {
+          "k": 2,
+          "n": 41,
+          "pct": 4.9,
+          "lcl": 1.3,
+          "ucl": 16.1
+        },
+        "legacy_nonindex_tech": {
+          "k": 7,
+          "n": 41,
+          "pct": 17.1,
+          "lcl": 8.5,
+          "ucl": 31.3
+        },
+        "overlap_qbs_and_legacy_tech_n": 3,
+        "overlap_qbs_and_legacy_tech_ids": [
+          "K260086",
+          "K260303",
+          "K263749"
+        ],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 41,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 8.6
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 41,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 8.6
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 40,
+          "n": 41,
+          "pct": 97.6,
+          "lcl": 87.4,
+          "ucl": 99.6
+        },
+        "strictly_within_same_code": {
+          "k": 1,
+          "n": 41,
+          "pct": 2.4,
+          "lcl": 0.4,
+          "ucl": 12.6
+        },
+        "within_same_code_ids": [
+          "K262709"
+        ],
+        "prior_recalled_ancestor": {
+          "k": 7,
+          "n": 41,
+          "pct": 17.1,
+          "lcl": 8.5,
+          "ucl": 31.3
+        },
+        "self_brand_iteration": {
+          "k": 29,
+          "n": 41,
+          "pct": 70.7,
+          "lcl": 55.5,
+          "ucl": 82.4
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 4.0,
+        "max_bfs_shortest_hop_overall": 12,
+        "longest_directed_path_overall": 14
+      },
+      "radiology_ai": {
+        "n": 39,
+        "cross_specialty_or_legacy_tech": {
+          "k": 38,
+          "n": 39,
+          "pct": 97.4,
+          "lcl": 86.8,
+          "ucl": 99.5
+        },
+        "qbs_osteodetect": {
+          "k": 34,
+          "n": 39,
+          "pct": 87.2,
+          "lcl": 73.3,
+          "ucl": 94.4
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 39,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 9.0
+        },
+        "legacy_nonindex_tech": {
+          "k": 7,
+          "n": 39,
+          "pct": 17.9,
+          "lcl": 9.0,
+          "ucl": 32.7
+        },
+        "overlap_qbs_and_legacy_tech_n": 3,
+        "overlap_qbs_and_legacy_tech_ids": [
+          "K260086",
+          "K260303",
+          "K263749"
+        ],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 39,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 9.0
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 39,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 9.0
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 38,
+          "n": 39,
+          "pct": 97.4,
+          "lcl": 86.8,
+          "ucl": 99.5
+        },
+        "strictly_within_same_code": {
+          "k": 1,
+          "n": 39,
+          "pct": 2.6,
+          "lcl": 0.5,
+          "ucl": 13.2
+        },
+        "within_same_code_ids": [
+          "K262709"
+        ],
+        "prior_recalled_ancestor": {
+          "k": 7,
+          "n": 39,
+          "pct": 17.9,
+          "lcl": 9.0,
+          "ucl": 32.7
+        },
+        "self_brand_iteration": {
+          "k": 28,
+          "n": 39,
+          "pct": 71.8,
+          "lcl": 56.2,
+          "ucl": 83.5
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 4.0,
+        "max_bfs_shortest_hop_overall": 12,
+        "longest_directed_path_overall": 14
+      },
+      "qdq_only": {
+        "n": 34,
+        "cross_specialty_or_legacy_tech": {
+          "k": 34,
+          "n": 34,
+          "pct": 100.0,
+          "lcl": 89.8,
+          "ucl": 100.0
+        },
+        "qbs_osteodetect": {
+          "k": 34,
+          "n": 34,
+          "pct": 100.0,
+          "lcl": 89.8,
+          "ucl": 100.0
+        },
+        "sfh_prostate": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_nonindex_tech": {
+          "k": 3,
+          "n": 34,
+          "pct": 8.8,
+          "lcl": 3.0,
+          "ucl": 23.0
+        },
+        "overlap_qbs_and_legacy_tech_n": 3,
+        "overlap_qbs_and_legacy_tech_ids": [
+          "K260086",
+          "K260303",
+          "K263749"
+        ],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 34,
+          "n": 34,
+          "pct": 100.0,
+          "lcl": 89.8,
+          "ucl": 100.0
+        },
+        "strictly_within_same_code": {
+          "k": 0,
+          "n": 34,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 10.2
+        },
+        "within_same_code_ids": [],
+        "prior_recalled_ancestor": {
+          "k": 3,
+          "n": 34,
+          "pct": 8.8,
+          "lcl": 3.0,
+          "ucl": 23.0
+        },
+        "self_brand_iteration": {
+          "k": 25,
+          "n": 34,
+          "pct": 73.5,
+          "lcl": 56.9,
+          "ucl": 85.4
+        },
+        "median_ancestors": 4.0,
+        "median_max_bfs_hop": 4.0,
+        "max_bfs_shortest_hop_overall": 12,
+        "longest_directed_path_overall": 14
+      },
+      "shw_only": {
+        "n": 2,
+        "cross_specialty_or_legacy_tech": {
+          "k": 2,
+          "n": 2,
+          "pct": 100.0,
+          "lcl": 34.2,
+          "ucl": 100.0
+        },
+        "qbs_osteodetect": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 65.8
+        },
+        "sfh_prostate": {
+          "k": 2,
+          "n": 2,
+          "pct": 100.0,
+          "lcl": 34.2,
+          "ucl": 100.0
+        },
+        "legacy_nonindex_tech": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 65.8
+        },
+        "overlap_qbs_and_legacy_tech_n": 0,
+        "overlap_qbs_and_legacy_tech_ids": [],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 65.8
+        },
+        "legacy_breast_ihc_any": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 65.8
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 0,
+        "any_outside_8codes": {
+          "k": 2,
+          "n": 2,
+          "pct": 100.0,
+          "lcl": 34.2,
+          "ucl": 100.0
+        },
+        "strictly_within_same_code": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 65.8
+        },
+        "within_same_code_ids": [],
+        "prior_recalled_ancestor": {
+          "k": 0,
+          "n": 2,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 65.8
+        },
+        "self_brand_iteration": {
+          "k": 1,
+          "n": 2,
+          "pct": 50.0,
+          "lcl": 9.5,
+          "ucl": 90.5
+        },
+        "median_ancestors": 1.5,
+        "median_max_bfs_hop": 1.5,
+        "max_bfs_shortest_hop_overall": 2,
+        "longest_directed_path_overall": 2
+      },
+      "digital_pathology_ai": {
+        "n": 21,
+        "cross_specialty_or_legacy_tech": {
+          "k": 7,
+          "n": 21,
+          "pct": 33.3,
+          "lcl": 17.2,
+          "ucl": 54.6
+        },
+        "qbs_osteodetect": {
+          "k": 0,
+          "n": 21,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 15.5
+        },
+        "sfh_prostate": {
+          "k": 2,
+          "n": 21,
+          "pct": 9.5,
+          "lcl": 2.7,
+          "ucl": 28.9
+        },
+        "legacy_nonindex_tech": {
+          "k": 5,
+          "n": 21,
+          "pct": 23.8,
+          "lcl": 10.6,
+          "ucl": 45.1
+        },
+        "overlap_qbs_and_legacy_tech_n": 0,
+        "overlap_qbs_and_legacy_tech_ids": [],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 14,
+          "n": 21,
+          "pct": 66.7,
+          "lcl": 45.4,
+          "ucl": 82.8
+        },
+        "legacy_breast_ihc_any": {
+          "k": 19,
+          "n": 21,
+          "pct": 90.5,
+          "lcl": 71.1,
+          "ucl": 97.3
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 5,
+        "any_outside_8codes": {
+          "k": 21,
+          "n": 21,
+          "pct": 100.0,
+          "lcl": 84.5,
+          "ucl": 100.0
+        },
+        "strictly_within_same_code": {
+          "k": 0,
+          "n": 21,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 15.5
+        },
+        "within_same_code_ids": [],
+        "prior_recalled_ancestor": {
+          "k": 5,
+          "n": 21,
+          "pct": 23.8,
+          "lcl": 10.6,
+          "ucl": 45.1
+        },
+        "self_brand_iteration": {
+          "k": 12,
+          "n": 21,
+          "pct": 57.1,
+          "lcl": 36.5,
+          "ucl": 75.5
+        },
+        "median_ancestors": 3.0,
+        "median_max_bfs_hop": 3.0,
+        "max_bfs_shortest_hop_overall": 5,
+        "longest_directed_path_overall": 8
+      },
+      "domain_by_era": {
+        "radiology_pre2018": {
+          "n": 0,
+          "cross_specialty_or_legacy_tech": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "qbs_osteodetect": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "sfh_prostate": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_nonindex_tech": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "overlap_qbs_and_legacy_tech_n": 0,
+          "overlap_qbs_and_legacy_tech_ids": [],
+          "overlap_qbs_and_sfh": 0,
+          "legacy_breast_ihc_only": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_breast_ihc_any": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "legacy_breast_ihc_overlapping_composite_n": 0,
+          "any_outside_8codes": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "strictly_within_same_code": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "within_same_code_ids": [],
+          "prior_recalled_ancestor": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "self_brand_iteration": {
+            "k": 0,
+            "n": 0,
+            "pct": null,
+            "lcl": null,
+            "ucl": null
+          },
+          "median_ancestors": null,
+          "median_max_bfs_hop": null,
+          "max_bfs_shortest_hop_overall": null,
+          "longest_directed_path_overall": null
+        },
+        "radiology_2018plus": {
+          "n": 39,
+          "cross_specialty_or_legacy_tech": {
+            "k": 38,
+            "n": 39,
+            "pct": 97.4,
+            "lcl": 86.8,
+            "ucl": 99.5
+          },
+          "qbs_osteodetect": {
+            "k": 34,
+            "n": 39,
+            "pct": 87.2,
+            "lcl": 73.3,
+            "ucl": 94.4
+          },
+          "sfh_prostate": {
+            "k": 0,
+            "n": 39,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 9.0
+          },
+          "legacy_nonindex_tech": {
+            "k": 7,
+            "n": 39,
+            "pct": 17.9,
+            "lcl": 9.0,
+            "ucl": 32.7
+          },
+          "overlap_qbs_and_legacy_tech_n": 3,
+          "overlap_qbs_and_legacy_tech_ids": [
+            "K260086",
+            "K260303",
+            "K263749"
+          ],
+          "overlap_qbs_and_sfh": 0,
+          "legacy_breast_ihc_only": {
+            "k": 0,
+            "n": 39,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 9.0
+          },
+          "legacy_breast_ihc_any": {
+            "k": 0,
+            "n": 39,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 9.0
+          },
+          "legacy_breast_ihc_overlapping_composite_n": 0,
+          "any_outside_8codes": {
+            "k": 38,
+            "n": 39,
+            "pct": 97.4,
+            "lcl": 86.8,
+            "ucl": 99.5
+          },
+          "strictly_within_same_code": {
+            "k": 1,
+            "n": 39,
+            "pct": 2.6,
+            "lcl": 0.5,
+            "ucl": 13.2
+          },
+          "within_same_code_ids": [
+            "K262709"
+          ],
+          "prior_recalled_ancestor": {
+            "k": 7,
+            "n": 39,
+            "pct": 17.9,
+            "lcl": 9.0,
+            "ucl": 32.7
+          },
+          "self_brand_iteration": {
+            "k": 28,
+            "n": 39,
+            "pct": 71.8,
+            "lcl": 56.2,
+            "ucl": 83.5
+          },
+          "median_ancestors": 4.0,
+          "median_max_bfs_hop": 4.0,
+          "max_bfs_shortest_hop_overall": 12,
+          "longest_directed_path_overall": 14
+        },
+        "pathology_pre2018": {
+          "n": 19,
+          "cross_specialty_or_legacy_tech": {
+            "k": 5,
+            "n": 19,
+            "pct": 26.3,
+            "lcl": 11.8,
+            "ucl": 48.8
+          },
+          "qbs_osteodetect": {
+            "k": 0,
+            "n": 19,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 16.8
+          },
+          "sfh_prostate": {
+            "k": 0,
+            "n": 19,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 16.8
+          },
+          "legacy_nonindex_tech": {
+            "k": 5,
+            "n": 19,
+            "pct": 26.3,
+            "lcl": 11.8,
+            "ucl": 48.8
+          },
+          "overlap_qbs_and_legacy_tech_n": 0,
+          "overlap_qbs_and_legacy_tech_ids": [],
+          "overlap_qbs_and_sfh": 0,
+          "legacy_breast_ihc_only": {
+            "k": 14,
+            "n": 19,
+            "pct": 73.7,
+            "lcl": 51.2,
+            "ucl": 88.2
+          },
+          "legacy_breast_ihc_any": {
+            "k": 19,
+            "n": 19,
+            "pct": 100.0,
+            "lcl": 83.2,
+            "ucl": 100.0
+          },
+          "legacy_breast_ihc_overlapping_composite_n": 5,
+          "any_outside_8codes": {
+            "k": 19,
+            "n": 19,
+            "pct": 100.0,
+            "lcl": 83.2,
+            "ucl": 100.0
+          },
+          "strictly_within_same_code": {
+            "k": 0,
+            "n": 19,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 16.8
+          },
+          "within_same_code_ids": [],
+          "prior_recalled_ancestor": {
+            "k": 5,
+            "n": 19,
+            "pct": 26.3,
+            "lcl": 11.8,
+            "ucl": 48.8
+          },
+          "self_brand_iteration": {
+            "k": 11,
+            "n": 19,
+            "pct": 57.9,
+            "lcl": 36.3,
+            "ucl": 76.9
+          },
+          "median_ancestors": 4.0,
+          "median_max_bfs_hop": 3.0,
+          "max_bfs_shortest_hop_overall": 5,
+          "longest_directed_path_overall": 8
+        },
+        "pathology_2018plus": {
+          "n": 2,
+          "cross_specialty_or_legacy_tech": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "lcl": 34.2,
+            "ucl": 100.0
+          },
+          "qbs_osteodetect": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 65.8
+          },
+          "sfh_prostate": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "lcl": 34.2,
+            "ucl": 100.0
+          },
+          "legacy_nonindex_tech": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 65.8
+          },
+          "overlap_qbs_and_legacy_tech_n": 0,
+          "overlap_qbs_and_legacy_tech_ids": [],
+          "overlap_qbs_and_sfh": 0,
+          "legacy_breast_ihc_only": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 65.8
+          },
+          "legacy_breast_ihc_any": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 65.8
+          },
+          "legacy_breast_ihc_overlapping_composite_n": 0,
+          "any_outside_8codes": {
+            "k": 2,
+            "n": 2,
+            "pct": 100.0,
+            "lcl": 34.2,
+            "ucl": 100.0
+          },
+          "strictly_within_same_code": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 65.8
+          },
+          "within_same_code_ids": [],
+          "prior_recalled_ancestor": {
+            "k": 0,
+            "n": 2,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 65.8
+          },
+          "self_brand_iteration": {
+            "k": 1,
+            "n": 2,
+            "pct": 50.0,
+            "lcl": 9.5,
+            "ucl": 90.5
+          },
+          "median_ancestors": 1.5,
+          "median_max_bfs_hop": 1.5,
+          "max_bfs_shortest_hop_overall": 2,
+          "longest_directed_path_overall": 2
+        }
+      },
+      "n_unique_legacy_tech_nodes": 102,
+      "all_legacy_tech_codes_unique_nodes": {
+        "LLZ": 51,
+        "JAK": 11,
+        "LNH": 9,
+        "JOY": 8,
+        "LMD": 4,
+        "LPH": 4,
+        "LNJ": 3,
+        "LNI": 2,
+        "MMW": 2,
+        "IZI": 1,
+        "KPR": 1,
+        "KPS": 1,
+        "MEH": 1,
+        "MOS": 1,
+        "MQB": 1,
+        "OEB": 1,
+        "OWB": 1
+      },
+      "all_legacy_tech_codes_device_reach": {
+        "IZI": 7,
+        "LLZ": 7,
+        "LNH": 7,
+        "JOY": 5,
+        "LNJ": 5,
+        "MMW": 5,
+        "JAK": 3,
+        "KPR": 3,
+        "KPS": 3,
+        "LMD": 3,
+        "LNI": 3,
+        "LPH": 3,
+        "MEH": 3,
+        "MOS": 3,
+        "MQB": 3,
+        "OEB": 3,
+        "OWB": 3
+      },
+      "n_unique_legacy_ihc_nodes": 3,
+      "legacy_ihc_nodes_by_code": {
+        "MYA": 1,
+        "NOT": 2
+      },
+      "max_shortest_distance_to_den180005": 6,
+      "prior_recalled_devices_detail": [
+        {
+          "submission": "K080909",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2008-10-17",
+          "device_name": "ICONOSCOPE ONCOFISH HER2 TEST SYSTEM, MODEL 2000",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 2,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K101291",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2010-11-23",
+          "device_name": "SCANVIEW HER2/NEU FISH SYSTEM",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 3,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K110345",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2011-10-19",
+          "device_name": "SCANVIEW SYSTEM",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 2,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K122554",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2013-02-07",
+          "device_name": "GENASIS SCANVIEW SYSTEM",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 3,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K130775",
+          "product_code": "NTH",
+          "domain": "Digital Pathology AI",
+          "decision_date": "2014-05-09",
+          "device_name": "DUET SYSTEM",
+          "n_unique_prior_recall_hits": 1,
+          "nearest_recalled_ancestor": "K011031",
+          "hop_distance": 2,
+          "recall_date": "2004-02-19",
+          "ancestor_code": "MMW"
+        },
+        {
+          "submission": "K190442",
+          "product_code": "POK",
+          "domain": "Radiology AI",
+          "decision_date": "2019-07-03",
+          "device_name": "Koios DS for Breast",
+          "n_unique_prior_recall_hits": 8,
+          "nearest_recalled_ancestor": "K033400",
+          "hop_distance": 4,
+          "recall_date": "2012-05-24",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K212616",
+          "product_code": "POK",
+          "domain": "Radiology AI",
+          "decision_date": "2021-12-16",
+          "device_name": "Koios DS",
+          "n_unique_prior_recall_hits": 9,
+          "nearest_recalled_ancestor": "K161959",
+          "hop_distance": 2,
+          "recall_date": "2019-12-31",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K242130",
+          "product_code": "POK",
+          "domain": "Radiology AI",
+          "decision_date": "2024-11-15",
+          "device_name": "Koios DS",
+          "n_unique_prior_recall_hits": 9,
+          "nearest_recalled_ancestor": "K161959",
+          "hop_distance": 3,
+          "recall_date": "2019-12-31",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K253884",
+          "product_code": "POK",
+          "domain": "Radiology AI",
+          "decision_date": "2026-07-02",
+          "device_name": "Koios DS (3.8)",
+          "n_unique_prior_recall_hits": 9,
+          "nearest_recalled_ancestor": "K161959",
+          "hop_distance": 4,
+          "recall_date": "2019-12-31",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K260303",
+          "product_code": "QDQ",
+          "domain": "Radiology AI",
+          "decision_date": "2026-07-28",
+          "device_name": "See-Mode Augmented Reporting Tool, Breast (SMART-B)",
+          "n_unique_prior_recall_hits": 54,
+          "nearest_recalled_ancestor": "K092954",
+          "hop_distance": 3,
+          "recall_date": "2011-10-19",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K260086",
+          "product_code": "QDQ",
+          "domain": "Radiology AI",
+          "decision_date": "2026-08-12",
+          "device_name": "CadAI-B Dx",
+          "n_unique_prior_recall_hits": 54,
+          "nearest_recalled_ancestor": "K092954",
+          "hop_distance": 3,
+          "recall_date": "2011-10-19",
+          "ancestor_code": "LLZ"
+        },
+        {
+          "submission": "K263749",
+          "product_code": "QDQ",
+          "domain": "Radiology AI",
+          "decision_date": "2026-11-06",
+          "device_name": "CadAI-B Dx",
+          "n_unique_prior_recall_hits": 54,
+          "nearest_recalled_ancestor": "K092954",
+          "hop_distance": 4,
+          "recall_date": "2011-10-19",
+          "ancestor_code": "LLZ"
+        }
+      ]
+    },
+    "primary_only_sensitivity_excl_2_secondary_edges": {
+      "removed_secondary_edges": [
+        "K210670 -> K170195",
+        "K190442 -> K161959"
+      ],
+      "overall_60": {
+        "n": 60,
+        "cross_specialty_or_legacy_tech": {
+          "k": 41,
+          "n": 60,
+          "pct": 68.3,
+          "lcl": 55.8,
+          "ucl": 78.7
+        },
+        "qbs_osteodetect": {
+          "k": 34,
+          "n": 60,
+          "pct": 56.7,
+          "lcl": 44.1,
+          "ucl": 68.4
+        },
+        "sfh_prostate": {
+          "k": 2,
+          "n": 60,
+          "pct": 3.3,
+          "lcl": 0.9,
+          "ucl": 11.4
+        },
+        "legacy_nonindex_tech": {
+          "k": 5,
+          "n": 60,
+          "pct": 8.3,
+          "lcl": 3.6,
+          "ucl": 18.1
+        },
+        "overlap_qbs_and_legacy_tech_n": 0,
+        "overlap_qbs_and_legacy_tech_ids": [],
+        "overlap_qbs_and_sfh": 0,
+        "legacy_breast_ihc_only": {
+          "k": 14,
+          "n": 60,
+          "pct": 23.3,
+          "lcl": 14.4,
+          "ucl": 35.4
+        },
+        "legacy_breast_ihc_any": {
+          "k": 19,
+          "n": 60,
+          "pct": 31.7,
+          "lcl": 21.3,
+          "ucl": 44.2
+        },
+        "legacy_breast_ihc_overlapping_composite_n": 5,
+        "any_outside_8codes": {
+          "k": 55,
+          "n": 60,
+          "pct": 91.7,
+          "lcl": 81.9,
+          "ucl": 96.4
+        },
+        "strictly_within_same_code": {
+          "k": 5,
+          "n": 60,
+          "pct": 8.3,
+          "lcl": 3.6,
+          "ucl": 18.1
+        },
+        "within_same_code_ids": [
+          "K190442",
+          "K212616",
+          "K242130",
+          "K253884",
+          "K262709"
+        ],
+        "prior_recalled_ancestor": {
+          "k": 5,
+          "n": 60,
+          "pct": 8.3,
+          "lcl": 3.6,
+          "ucl": 18.1
+        },
+        "self_brand_iteration": {
+          "k": 40,
+          "n": 60,
+          "pct": 66.7,
+          "lcl": 54.1,
+          "ucl": 77.3
+        },
+        "median_ancestors": 3.0,
+        "median_max_bfs_hop": 3.0,
+        "max_bfs_shortest_hop_overall": 6,
+        "longest_directed_path_overall": 8
+      },
+      "n_unique_legacy_tech_nodes": 13
+    },
+    "transposition_quarantine_sensitivity": {
+      "quarantined_edge": "K052963 -> K993082 (documented FDA PDF typo for K993802 SharpView)",
+      "n_unique_legacy_tech_nodes": 97,
+      "cross_specialty_or_legacy_tech": {
+        "k": 45,
+        "n": 60,
+        "pct": 75.0,
+        "lcl": 62.8,
+        "ucl": 84.2
+      },
+      "prior_recalled_ancestor": {
+        "k": 12,
+        "n": 60,
+        "pct": 20.0,
+        "lcl": 11.8,
+        "ucl": 31.8
+      }
+    },
+    "verified_14_fda_pdf_edges": [
+      {
+        "child": "K033200",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Statement",
+        "verified_predicate": "K012138",
+        "pdf_page_1based": 3,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K033200.pdf",
+        "qa_note": "FDA decision summary",
+        "reachability_note": "No path found in augmented graph",
+        "pivotal_n": "150 slides (~75 ER, ~75 PR)",
+        "multicenter": "NR (1 commercial vendor set; 3 pathologists)",
+        "prospective": "No (archived FFPE slides)",
+        "race_ethnicity": "No",
+        "dense_breast": "N/A (Pathology)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 6–7",
+        "clinical_summary": "Method comparison vs manual microscopy across ~75 ER and ~75 PR commercial slides; 3 blinded pathologists; no patient demographics reported."
+      },
+      {
+        "child": "K050012",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Statement",
+        "verified_predicate": "K012138",
+        "pdf_page_1based": 5,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K050012.pdf",
+        "qa_note": "FDA decision summary",
+        "reachability_note": "No path found in augmented graph",
+        "pivotal_n": "409 analyzed slides (205/210 ER; 204/210 PR)",
+        "multicenter": "NR (1 VIAS system; 3 pathologists)",
+        "prospective": "No (archived FFPE slides)",
+        "race_ethnicity": "No",
+        "dense_breast": "N/A (Pathology)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 6–7",
+        "clinical_summary": "Blinded manual vs VIAS concordance on two outside FFPE breast tissue sets (210 ER, 210 PR; 11 excluded); no patient demographics reported."
+      },
+      {
+        "child": "K053520",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Statement",
+        "verified_predicate": "K050012",
+        "pdf_page_1based": 3,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K053520.pdf",
+        "qa_note": "FDA decision summary",
+        "reachability_note": "No path found in augmented graph",
+        "pivotal_n": "201 analyzed slides (207 initial; 6 excl.)",
+        "multicenter": "NR (1 VIAS system; 3 pathologists)",
+        "prospective": "No (archived FFPE slides)",
+        "race_ethnicity": "No",
+        "dense_breast": "N/A (Pathology)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 8–9",
+        "clinical_summary": "Ki-67 method comparison vs manual scoring (~75% IDC grades 1–3, ~25% ILC); no patient demographics reported."
+      },
+      {
+        "child": "K062428",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Statement",
+        "verified_predicate": "K053520",
+        "pdf_page_1based": 4,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K062428.pdf",
+        "qa_note": "FDA names Ki-67 as predicate. ER/PR and HER2 are historical indications.",
+        "reachability_note": "No path found in augmented graph",
+        "pivotal_n": "200 analyzed slides (204 initial; 4 excl.)",
+        "multicenter": "NR (1 VIAS system; 3 pathologists)",
+        "prospective": "No (archived FFPE slides)",
+        "race_ethnicity": "No",
+        "dense_breast": "N/A (Pathology)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 8–9",
+        "clinical_summary": "p53 method comparison vs manual scoring stratified across negative, 1–25%, and >25% staining; no patient demographics reported."
+      },
+      {
+        "child": "K061613",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Statement",
+        "verified_predicate": "K051282",
+        "pdf_page_1based": 3,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K061613.pdf",
+        "qa_note": "FDA section J identifies Her2 CB11",
+        "reachability_note": "No path found in augmented graph",
+        "pivotal_n": "206 analyzed slides (213 initial; 7 excl.)",
+        "multicenter": "NR (1 VIAS system; 3 pathologists)",
+        "prospective": "No (archived FFPE slides)",
+        "race_ethnicity": "No",
+        "dense_breast": "N/A (Pathology)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 8–9",
+        "clinical_summary": "HER2/neu (4B5) concordance vs manual microscopy stratified across 0/1+, 2+, and 3+; no patient demographics reported."
+      },
+      {
+        "child": "K130515",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Statement",
+        "verified_predicate": "K073677",
+        "pdf_page_1based": 5,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K130515.pdf",
+        "qa_note": "ScanScope XT",
+        "reachability_note": "No path found in augmented graph",
+        "pivotal_n": "120 specimens (113–118 analyzed/site)",
+        "multicenter": "Yes (3 sites; 1 pathologist/site)",
+        "prospective": "No (pre-stained archived slides)",
+        "race_ethnicity": "No",
+        "dense_breast": "N/A (Pathology)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 6–7",
+        "clinical_summary": "3-site ER (SP1) digital-read & image-analysis accuracy vs manual microscopy (OPA 91%–95%) plus 40-slide 2-scanner precision study; no demographics."
+      },
+      {
+        "child": "K043519",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Statement",
+        "verified_predicate": "K031715",
+        "pdf_page_1based": 2,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K043519.pdf",
+        "qa_note": "FDA decision summary",
+        "reachability_note": "No path found in augmented graph",
+        "pivotal_n": "82 cases (32 normal, 17 low-mod, 33 high)",
+        "multicenter": "Yes (4 clinical source sites; 1 scan site)",
+        "prospective": "No (archived FISH slides)",
+        "race_ethnicity": "No",
+        "dense_breast": "N/A (Pathology)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 6–7",
+        "clinical_summary": "HER2/neu PathVysion FISH concordance vs manual microscopy on 82 cases from 4 independent clinical sites (98% [80/82]); no demographics."
+      },
+      {
+        "child": "K254115",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Statement",
+        "verified_predicate": "DEN240068",
+        "pdf_page_1based": 10,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/reviews/K254115.pdf",
+        "qa_note": "Prostate. Check separately from OsteoDetect.",
+        "reachability_note": "K254115 -> DEN240068",
+        "pivotal_n": "1,271 patients (HR+/HER2- N0/N1)",
+        "multicenter": "Yes (3 US sites: 186, 54, 1,031)",
+        "prospective": "No (retrospective clinical study)",
+        "race_ethnicity": "Yes (White 84%, Black 11%, AAPI 2.8%, Hispanic 2.6%)",
+        "dense_breast": "N/A (Pathology)",
+        "pccp_authorized": "Yes (scanner PCCP)",
+        "clinical_pages": "pp. 1, 18–19",
+        "clinical_summary": "Retrospective 3-site US pivotal validation (N=1,271) of H&E WSI + age/size/nodal prognosis with full race/ethnicity breakdown & scanner PCCP."
+      },
+      {
+        "child": "K260086",
+        "domain": "Radiology AI",
+        "local_document_type": "Summary",
+        "verified_predicate": "K210670",
+        "pdf_page_1based": 6,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260086.pdf",
+        "qa_note": "BU-CAD, then K181704 as primary",
+        "reachability_note": "K260086 -> K210670 -> K181704 -> DEN180005",
+        "pivotal_n": "797 MRMC (16 readers); 1,285 standalone",
+        "multicenter": "Yes (multiple sites: US, Korea, Kazakhstan)",
+        "prospective": "No (retrospective 2011–2023)",
+        "race_ethnicity": "Yes (MRMC: Asian 50%, White 26%, Hisp. 14%, Black 9%)",
+        "dense_breast": "N/A (Ultrasound BI-RADS)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 12, 15–19",
+        "clinical_summary": "Fully crossed MRMC (N=797, 16 readers; AULROC 0.766→0.873) & independent multi-vendor standalone US testing (N=1,285; AUC 0.907) with race subgroups."
+      },
+      {
+        "child": "K260898",
+        "domain": "Radiology AI",
+        "local_document_type": "Summary",
+        "verified_predicate": "K241831",
+        "pdf_page_1based": 6,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260898.pdf",
+        "qa_note": "Transpara predecessor",
+        "reachability_note": "K260898 -> K241831 -> K221347 -> K210404 -> K193229 -> K181704 -> DEN180005",
+        "pivotal_n": "10,207 standalone (5,730 FFDM, 4,477 DBT) + 4,607 temporal",
+        "multicenter": "Yes (multiple centers, 7 EU countries + US)",
+        "prospective": "No (retrospective enriched)",
+        "race_ethnicity": "Yes (ethnicity subgroup table p. 10)",
+        "dense_breast": "Yes (BI-RADS A+B vs C+D subgroup)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 9–12",
+        "clinical_summary": "Multi-vendor (5 FFDM, 4 DBT) standalone (AUC 0.960 FFDM, 0.955 DBT) & temporal analysis (N=4,607) with ethnicity and BI-RADS density subgroups."
+      },
+      {
+        "child": "K263749",
+        "domain": "Radiology AI",
+        "local_document_type": "Summary",
+        "verified_predicate": "K260086",
+        "pdf_page_1based": 5,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K263749.pdf",
+        "qa_note": "CadAI-B Dx",
+        "reachability_note": "K263749 -> K260086 -> K210670 -> K181704 -> DEN180005",
+        "pivotal_n": "Leveraged K260086 (797 MRMC; 1,285 standalone)",
+        "multicenter": "Yes (leveraged K260086 multi-site)",
+        "prospective": "No (leveraged K260086 retrospective)",
+        "race_ethnicity": "Leveraged K260086 (not re-tabulated)",
+        "dense_breast": "N/A (Ultrasound)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 11–12",
+        "clinical_summary": "Live-scan display-timing update with unchanged AI algorithm; no new clinical testing required (relied entirely on K260086 studies)."
+      },
+      {
+        "child": "K252918",
+        "domain": "Radiology AI",
+        "local_document_type": "Summary",
+        "verified_predicate": "K193229",
+        "pdf_page_1based": 5,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf25/K252918.pdf",
+        "qa_note": "Primary predicate. K181704 is a reference device in this file.",
+        "reachability_note": "K252918 -> K193229 -> K181704 -> DEN180005",
+        "pivotal_n": "36,578 standalone (245 cancers) + 549 ext. D1 + 240 MRMC (14 readers)",
+        "multicenter": "Yes (16 US sites + 1 external site D1)",
+        "prospective": "No (retrospective temporal hold-out Jan–May 2022)",
+        "race_ethnicity": "Yes (White 61.1%, Black 12.1%, Asian 5.7%)",
+        "dense_breast": "Yes (BI-RADS A 6.3%, B 42.4%, C 47.2%, D 4.1%)",
+        "pccp_authorized": "Yes (PCCP)",
+        "clinical_pages": "pp. 7–10",
+        "clinical_summary": "16-site US Hologic-only consecutive hold-out (AUC 0.957) + external D1 (AUC 0.972) + crossover MRMC (N=240; AUC 0.863→0.925), race/density subgroups & PCCP."
+      },
+      {
+        "child": "K262709",
+        "domain": "Radiology AI",
+        "local_document_type": "Summary",
+        "verified_predicate": "DEN240047",
+        "pdf_page_1based": 5,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K262709.pdf",
+        "qa_note": "Allix5. Number on next sheet.",
+        "reachability_note": "No path found in augmented graph",
+        "pivotal_n": "65,867 screening DBT exams (1,327 5-yr cancers)",
+        "multicenter": "Yes (10 US clinical validation sites)",
+        "prospective": "No (retrospective blinded cohort)",
+        "race_ethnicity": "Yes (White 58.1%, Black 21.2%, Asian 10.0%, Hisp. 11.9%)",
+        "dense_breast": "Yes (49.6% dense breasts + subgroup)",
+        "pccp_authorized": "Yes (PCCP + PMPMP)",
+        "clinical_pages": "pp. 8–10",
+        "clinical_summary": "10-site US multi-vendor (Hologic 81.9%, GE 18.1%) retrospective DBT 3–5 yr risk validation (5-yr AUC(t) 0.734) with race/density subgroups, PMPMP & PCCP."
+      },
+      {
+        "child": "K260023",
+        "domain": "Digital Pathology AI",
+        "local_document_type": "Summary",
+        "verified_predicate": "K254115",
+        "pdf_page_1based": 5,
+        "fda_source_url": "https://www.accessdata.fda.gov/cdrh_docs/pdf26/K260023.pdf",
+        "qa_note": "K251766 is not the primary predicate.",
+        "reachability_note": "K260023 -> K254115 -> DEN240068",
+        "pivotal_n": "2,129 patients (Stage I–IIIA HR+/HER2-)",
+        "multicenter": "Yes (4 US sites: 712, 718, 447, 252)",
+        "prospective": "No (retrospective clinical study)",
+        "race_ethnicity": "Yes (White 72%, Black 16%, Asian 9%)",
+        "dense_breast": "No (DCE-MRI + clinicopathologic; density NR)",
+        "pccp_authorized": "No",
+        "clinical_pages": "pp. 6, 10–16",
+        "clinical_summary": "4-site US retrospective validation (N=2,129; GE/Siemens 1.5T–3T) using K251766 MRI segmentation input; sole 510(k) predicate K254115 (Table 6, pp. 15–16)."
+      }
+    ],
+    "verified_14_fda_pdf_clinical_summary": {
+      "n_pdfs": 14,
+      "legacy_pathology_statements_n": 7,
+      "modern_2026_clearances_n": 7,
+      "prospective_all14": {
+        "k": 0,
+        "n": 14,
+        "pct": 0.0,
+        "lcl": 0.0,
+        "ucl": 21.5
+      },
+      "multicenter_all14": {
+        "k": 9,
+        "n": 14,
+        "pct": 64.3,
+        "lcl": 38.8,
+        "ucl": 83.7
+      },
+      "multicenter_legacy7": {
+        "k": 2,
+        "n": 7,
+        "pct": 28.6,
+        "lcl": 8.2,
+        "ucl": 64.1
+      },
+      "multicenter_2026_7": {
+        "k": 7,
+        "n": 7,
+        "pct": 100.0,
+        "lcl": 64.6,
+        "ucl": 100.0
+      },
+      "race_ethnicity_direct_all14": {
+        "k": 6,
+        "n": 14,
+        "pct": 42.9,
+        "lcl": 21.4,
+        "ucl": 67.4
+      },
+      "race_ethnicity_direct_2026_7": {
+        "k": 6,
+        "n": 7,
+        "pct": 85.7,
+        "lcl": 48.7,
+        "ucl": 97.4
+      },
+      "race_ethnicity_incl_leveraged_k263749_2026_7": {
+        "k": 7,
+        "n": 7,
+        "pct": 100.0,
+        "lcl": 64.6,
+        "ucl": 100.0
+      },
+      "dense_breast_2026_mammo_dbt_3": {
+        "k": 3,
+        "n": 3,
+        "pct": 100.0,
+        "lcl": 43.9,
+        "ucl": 100.0
+      },
+      "pccp_authorized_2026_7": {
+        "k": 3,
+        "n": 7,
+        "pct": 42.9,
+        "lcl": 15.8,
+        "ucl": 75.0
+      }
+    },
+    "non_index_510k_110_partition": {
+      "total_distinct_nodes_in_60_graph": 170,
+      "index_510k_seeds": 60,
+      "distinct_non_index_510k_ancestors": 110,
+      "legacy_nonindex_tech_nodes": 102,
+      "legacy_breast_ihc_nodes": 3,
+      "non_index_denovo_roots": [
+        "DEN180005",
+        "DEN240068"
+      ],
+      "non_510k_index_denovo_ancestors": [
+        "DEN170022",
+        "DEN240047"
+      ],
+      "excluded_within_code_510k_ancestor": [
+        "K210670"
+      ]
+    },
+    "k111543_ocr_correction_note": "Archive OCR typo K111543 -> K080654 [GCJ] corrected to verified K080564 [NOT] (K111543.pdf p. 1) in global edge map; 0/60 baseline clearances traverse K111543 (baseline 45/60 unchanged before vs after), whereas in 63-clearance sensitivity K140957 traverses K111543 (47/63 uncorrected -> 46/63 verified)."
+  },
+  "ctgov_259_audit": {
+    "n_total": 259,
+    "n_completed": 56,
+    "n_missing_country": 31,
+    "n_with_country": 228,
+    "interventional": {
+      "k": 102,
+      "n": 259,
+      "pct": 39.4,
+      "lcl": 33.6,
+      "ucl": 45.4
+    },
+    "randomized": {
+      "k": 51,
+      "n": 259,
+      "pct": 19.7,
+      "lcl": 15.3,
+      "ucl": 25.0
+    },
+    "prospective": {
+      "k": 186,
+      "n": 259,
+      "pct": 71.8,
+      "lcl": 66.0,
+      "ucl": 76.9
+    },
+    "retrospective": {
+      "k": 49,
+      "n": 259,
+      "pct": 18.9,
+      "lcl": 14.6,
+      "ucl": 24.1
+    },
+    "multisite": {
+      "k": 65,
+      "n": 259,
+      "pct": 25.1,
+      "lcl": 20.2,
+      "ucl": 30.7
+    },
+    "results_posted_all259": {
+      "k": 3,
+      "n": 259,
+      "pct": 1.2,
+      "lcl": 0.4,
+      "ucl": 3.3
+    },
+    "results_posted_completed56": {
+      "k": 3,
+      "n": 56,
+      "pct": 5.4,
+      "lcl": 1.8,
+      "ucl": 14.6
+    },
+    "industry_sponsored": {
+      "k": 43,
+      "n": 259,
+      "pct": 16.6,
+      "lcl": 12.6,
+      "ucl": 21.6
+    },
+    "median_enrollment": 480.0,
+    "iqr_enrollment": [
+      125.5,
+      2000.0
+    ],
+    "modality_split": {
+      "Radiology AI": 129,
+      "Multimodal / Other AI": 92,
+      "Digital Pathology AI": 38
+    },
+    "continent_trial_presence": {
+      "Asia": 76,
+      "Europe": 76,
+      "North America": 54,
+      "Middle East / MENA": 14,
+      "Other": 12,
+      "Latin America": 8,
+      "Sub-Saharan / Africa": 2,
+      "Oceania": 1
+    },
+    "n_brand_linked_trials": 12,
+    "n_preauth_prosp_brand_trials": 2,
+    "n_postauth_prosp_brand_trials": 5,
+    "n_confirmed_postauth_brand_trials": 4,
+    "excluded_false_positive_trials": [
+      "NCT04996316 (patient questionnaire decision aid)",
+      "NCT07882420 (planned 2027-01-31 start post-cutoff)"
+    ],
+    "postauth_trial_km": {
+      "r_version": "4.5.3",
+      "n_brands": 30,
+      "n_events": 4,
+      "pct_ever": 13.3,
+      "inc_1yr": {
+        "time_yr": 1,
+        "n_risk": 23,
+        "inc": 0,
+        "inc_pct": 0,
+        "lcl": 0,
+        "ucl": 0,
+        "lcl_pct": 0,
+        "ucl_pct": 0
+      },
+      "inc_3yr": {
+        "time_yr": 3,
+        "n_risk": 20,
+        "inc": 0.0909,
+        "inc_pct": 9.1,
+        "lcl": 0,
+        "ucl": 0.2034,
+        "lcl_pct": 0,
+        "ucl_pct": 20.3
+      },
+      "inc_5yr": {
+        "time_yr": 5,
+        "n_risk": 18,
+        "inc": 0.1364,
+        "inc_pct": 13.6,
+        "lcl": 0,
+        "ucl": 0.2685,
+        "lcl_pct": 0,
+        "ucl_pct": 26.8
+      },
+      "inc_10yr": {
+        "time_yr": 10,
+        "n_risk": 14,
+        "inc": 0.1903,
+        "inc_pct": 19,
+        "lcl": 0.0024,
+        "ucl": 0.3429,
+        "lcl_pct": 0.2,
+        "ucl_pct": 34.3
+      },
+      "curve": [
+        {
+          "time": 0,
+          "surv": 1,
+          "inc": 0,
+          "lcl": 0,
+          "ucl": 0,
+          "n_risk": 30
+        },
+        {
+          "time": 2.2067,
+          "surv": 0.9545,
+          "inc": 0.0455,
+          "lcl": 0,
+          "ucl": 0.1286,
+          "n_risk": 22
+        },
+        {
+          "time": 2.8994,
+          "surv": 0.9091,
+          "inc": 0.0909,
+          "lcl": 0,
+          "ucl": 0.2034,
+          "n_risk": 21
+        },
+        {
+          "time": 3.1841,
+          "surv": 0.8636,
+          "inc": 0.1364,
+          "lcl": 0,
+          "ucl": 0.2685,
+          "n_risk": 20
+        },
+        {
+          "time": 8.5366,
+          "surv": 0.8097,
+          "inc": 0.1903,
+          "lcl": 0.0024,
+          "ucl": 0.3429,
+          "n_risk": 16
+        }
+      ],
+      "conservative_confirmed_sensitivity": {
+        "n_brands": 30,
+        "n_events": 3,
+        "pct_ever": 10,
+        "inc_1yr": {
+          "time_yr": 1,
+          "n_risk": 23,
+          "inc": 0,
+          "inc_pct": 0,
+          "lcl": 0,
+          "ucl": 0,
+          "lcl_pct": 0,
+          "ucl_pct": 0
+        },
+        "inc_3yr": {
+          "time_yr": 3,
+          "n_risk": 21,
+          "inc": 0.0455,
+          "inc_pct": 4.5,
+          "lcl": 0,
+          "ucl": 0.1286,
+          "lcl_pct": 0,
+          "ucl_pct": 12.9
+        },
+        "inc_5yr": {
+          "time_yr": 5,
+          "n_risk": 19,
+          "inc": 0.0909,
+          "inc_pct": 9.1,
+          "lcl": 0,
+          "ucl": 0.2034,
+          "lcl_pct": 0,
+          "ucl_pct": 20.3
+        },
+        "inc_10yr": {
+          "time_yr": 10,
+          "n_risk": 14,
+          "inc": 0.1477,
+          "inc_pct": 14.8,
+          "lcl": 0,
+          "ucl": 0.2902,
+          "lcl_pct": 0,
+          "ucl_pct": 29
+        },
+        "curve": [
+          {
+            "time": 0,
+            "surv": 1,
+            "inc": 0,
+            "lcl": 0,
+            "ucl": 0,
+            "n_risk": 30
+          },
+          {
+            "time": 2.8994,
+            "surv": 0.9545,
+            "inc": 0.0455,
+            "lcl": 0,
+            "ucl": 0.1286,
+            "n_risk": 22
+          },
+          {
+            "time": 3.1841,
+            "surv": 0.9091,
+            "inc": 0.0909,
+            "lcl": 0,
+            "ucl": 0.2034,
+            "n_risk": 21
+          },
+          {
+            "time": 8.5366,
+            "surv": 0.8523,
+            "inc": 0.1477,
+            "lcl": 0,
+            "ucl": 0.2902,
+            "n_risk": 16
+          }
+        ]
+      },
+      "applicant_29_sensitivity": {
+        "primary": {
+          "n_brands": 29,
+          "n_events": 4,
+          "pct_ever": 13.8,
+          "inc_1yr": {
+            "time_yr": 1,
+            "n_risk": 23,
+            "inc": 0,
+            "inc_pct": 0,
+            "lcl": 0,
+            "ucl": 0,
+            "lcl_pct": 0,
+            "ucl_pct": 0
+          },
+          "inc_3yr": {
+            "time_yr": 3,
+            "n_risk": 20,
+            "inc": 0.0909,
+            "inc_pct": 9.1,
+            "lcl": 0,
+            "ucl": 0.2034,
+            "lcl_pct": 0,
+            "ucl_pct": 20.3
+          },
+          "inc_5yr": {
+            "time_yr": 5,
+            "n_risk": 18,
+            "inc": 0.1364,
+            "inc_pct": 13.6,
+            "lcl": 0,
+            "ucl": 0.2685,
+            "lcl_pct": 0,
+            "ucl_pct": 26.8
+          },
+          "inc_10yr": {
+            "time_yr": 10,
+            "n_risk": 16,
+            "inc": 0.1364,
+            "inc_pct": 13.6,
+            "lcl": 0,
+            "ucl": 0.2685,
+            "lcl_pct": 0,
+            "ucl_pct": 26.8
+          },
+          "curve": [
+            {
+              "time": 0,
+              "surv": 1,
+              "inc": 0,
+              "lcl": 0,
+              "ucl": 0,
+              "n_risk": 29
+            },
+            {
+              "time": 2.2067,
+              "surv": 0.9545,
+              "inc": 0.0455,
+              "lcl": 0,
+              "ucl": 0.1286,
+              "n_risk": 22
+            },
+            {
+              "time": 2.8994,
+              "surv": 0.9091,
+              "inc": 0.0909,
+              "lcl": 0,
+              "ucl": 0.2034,
+              "n_risk": 21
+            },
+            {
+              "time": 3.1841,
+              "surv": 0.8636,
+              "inc": 0.1364,
+              "lcl": 0,
+              "ucl": 0.2685,
+              "n_risk": 20
+            },
+            {
+              "time": 23.7235,
+              "surv": 0.4318,
+              "inc": 0.5682,
+              "lcl": 0,
+              "ucl": 0.8931,
+              "n_risk": 2
+            }
+          ]
+        },
+        "conservative_confirmed_sensitivity": {
+          "n_brands": 29,
+          "n_events": 3,
+          "pct_ever": 10.3,
+          "inc_1yr": {
+            "time_yr": 1,
+            "n_risk": 23,
+            "inc": 0,
+            "inc_pct": 0,
+            "lcl": 0,
+            "ucl": 0,
+            "lcl_pct": 0,
+            "ucl_pct": 0
+          },
+          "inc_3yr": {
+            "time_yr": 3,
+            "n_risk": 21,
+            "inc": 0.0455,
+            "inc_pct": 4.5,
+            "lcl": 0,
+            "ucl": 0.1286,
+            "lcl_pct": 0,
+            "ucl_pct": 12.9
+          },
+          "inc_5yr": {
+            "time_yr": 5,
+            "n_risk": 19,
+            "inc": 0.0909,
+            "inc_pct": 9.1,
+            "lcl": 0,
+            "ucl": 0.2034,
+            "lcl_pct": 0,
+            "ucl_pct": 20.3
+          },
+          "inc_10yr": {
+            "time_yr": 10,
+            "n_risk": 16,
+            "inc": 0.0909,
+            "inc_pct": 9.1,
+            "lcl": 0,
+            "ucl": 0.2034,
+            "lcl_pct": 0,
+            "ucl_pct": 20.3
+          },
+          "curve": [
+            {
+              "time": 0,
+              "surv": 1,
+              "inc": 0,
+              "lcl": 0,
+              "ucl": 0,
+              "n_risk": 29
+            },
+            {
+              "time": 2.8994,
+              "surv": 0.9545,
+              "inc": 0.0455,
+              "lcl": 0,
+              "ucl": 0.1286,
+              "n_risk": 22
+            },
+            {
+              "time": 3.1841,
+              "surv": 0.9091,
+              "inc": 0.0909,
+              "lcl": 0,
+              "ucl": 0.2034,
+              "n_risk": 21
+            },
+            {
+              "time": 23.7235,
+              "surv": 0.4545,
+              "inc": 0.5455,
+              "lcl": 0,
+              "ucl": 0.887,
+              "n_risk": 2
+            }
+          ]
+        }
+      }
+    }
+  },
+  "pubmed_163_audit": {
+    "n_studies": 163,
+    "n_radiology": 122,
+    "n_pathology": 41,
+    "dense_breast": {
+      "k": 22,
+      "n": 163,
+      "pct": 13.5,
+      "lcl": 9.1,
+      "ucl": 19.6
+    },
+    "dense_breast_radiology_only": {
+      "k": 22,
+      "n": 122,
+      "pct": 18.0,
+      "lcl": 12.2,
+      "ucl": 25.8
+    },
+    "race_ethnicity": {
+      "k": 3,
+      "n": 163,
+      "pct": 1.8,
+      "lcl": 0.6,
+      "ucl": 5.3
+    },
+    "multivendor": {
+      "k": 3,
+      "n": 163,
+      "pct": 1.8,
+      "lcl": 0.6,
+      "ucl": 5.3
+    },
+    "multivendor_radiology_only": {
+      "k": 3,
+      "n": 122,
+      "pct": 2.5,
+      "lcl": 0.8,
+      "ucl": 7.0
+    },
+    "prospective": {
+      "k": 22,
+      "n": 163,
+      "pct": 13.5,
+      "lcl": 9.1,
+      "ucl": 19.6
+    },
+    "multicenter_strict": {
+      "k": 12,
+      "n": 163,
+      "pct": 7.4,
+      "lcl": 4.3,
+      "ucl": 12.4
+    },
+    "independent_ext": {
+      "k": 42,
+      "n": 163,
+      "pct": 25.8,
+      "lcl": 19.7,
+      "ucl": 33.0
+    },
+    "independent_ext_subterms": {
+      "external_validation": {
+        "k": 4,
+        "n": 163,
+        "pct": 2.5,
+        "lcl": 1.0,
+        "ucl": 6.1
+      },
+      "independent": {
+        "k": 20,
+        "n": 163,
+        "pct": 12.3,
+        "lcl": 8.1,
+        "ucl": 18.2
+      },
+      "population_based": {
+        "k": 8,
+        "n": 163,
+        "pct": 4.9,
+        "lcl": 2.5,
+        "ucl": 9.4
+      },
+      "real_world": {
+        "k": 7,
+        "n": 163,
+        "pct": 4.3,
+        "lcl": 2.1,
+        "ucl": 8.6
+      },
+      "screening_program": {
+        "k": 17,
+        "n": 163,
+        "pct": 10.4,
+        "lcl": 6.6,
+        "ucl": 16.1
+      }
+    },
+    "corpus_exclusion_sensitivities": {
+      "dense_breast": {
+        "all_163": {
+          "k": 22,
+          "n": 163,
+          "pct": 13.5,
+          "lcl": 9.1,
+          "ucl": 19.6
+        },
+        "index_151": {
+          "k": 21,
+          "n": 151,
+          "pct": 13.9,
+          "lcl": 9.3,
+          "ucl": 20.3
+        },
+        "excl_review_and_bac_161": {
+          "k": 21,
+          "n": 161,
+          "pct": 13.0,
+          "lcl": 8.7,
+          "ucl": 19.1
+        },
+        "index_excl_review_150": {
+          "k": 20,
+          "n": 150,
+          "pct": 13.3,
+          "lcl": 8.8,
+          "ucl": 19.7
+        }
+      },
+      "race_ethnicity": {
+        "all_163": {
+          "k": 3,
+          "n": 163,
+          "pct": 1.8,
+          "lcl": 0.6,
+          "ucl": 5.3
+        },
+        "index_151": {
+          "k": 3,
+          "n": 151,
+          "pct": 2.0,
+          "lcl": 0.7,
+          "ucl": 5.7
+        },
+        "excl_review_and_bac_161": {
+          "k": 3,
+          "n": 161,
+          "pct": 1.9,
+          "lcl": 0.6,
+          "ucl": 5.3
+        },
+        "index_excl_review_150": {
+          "k": 3,
+          "n": 150,
+          "pct": 2.0,
+          "lcl": 0.7,
+          "ucl": 5.7
+        }
+      },
+      "multivendor": {
+        "all_163": {
+          "k": 3,
+          "n": 163,
+          "pct": 1.8,
+          "lcl": 0.6,
+          "ucl": 5.3
+        },
+        "index_151": {
+          "k": 2,
+          "n": 151,
+          "pct": 1.3,
+          "lcl": 0.4,
+          "ucl": 4.7
+        },
+        "excl_review_and_bac_161": {
+          "k": 2,
+          "n": 161,
+          "pct": 1.2,
+          "lcl": 0.3,
+          "ucl": 4.4
+        },
+        "index_excl_review_150": {
+          "k": 1,
+          "n": 150,
+          "pct": 0.7,
+          "lcl": 0.1,
+          "ucl": 3.7
+        }
+      },
+      "prospective": {
+        "all_163": {
+          "k": 22,
+          "n": 163,
+          "pct": 13.5,
+          "lcl": 9.1,
+          "ucl": 19.6
+        },
+        "index_151": {
+          "k": 19,
+          "n": 151,
+          "pct": 12.6,
+          "lcl": 8.2,
+          "ucl": 18.8
+        },
+        "excl_review_and_bac_161": {
+          "k": 21,
+          "n": 161,
+          "pct": 13.0,
+          "lcl": 8.7,
+          "ucl": 19.1
+        },
+        "index_excl_review_150": {
+          "k": 18,
+          "n": 150,
+          "pct": 12.0,
+          "lcl": 7.7,
+          "ucl": 18.2
+        }
+      },
+      "multicenter_strict": {
+        "all_163": {
+          "k": 12,
+          "n": 163,
+          "pct": 7.4,
+          "lcl": 4.3,
+          "ucl": 12.4
+        },
+        "index_151": {
+          "k": 10,
+          "n": 151,
+          "pct": 6.6,
+          "lcl": 3.6,
+          "ucl": 11.8
+        },
+        "excl_review_and_bac_161": {
+          "k": 10,
+          "n": 161,
+          "pct": 6.2,
+          "lcl": 3.4,
+          "ucl": 11.1
+        },
+        "index_excl_review_150": {
+          "k": 9,
+          "n": 150,
+          "pct": 6.0,
+          "lcl": 3.2,
+          "ucl": 11.0
+        }
+      },
+      "independent_ext": {
+        "all_163": {
+          "k": 42,
+          "n": 163,
+          "pct": 25.8,
+          "lcl": 19.7,
+          "ucl": 33.0
+        },
+        "index_151": {
+          "k": 38,
+          "n": 151,
+          "pct": 25.2,
+          "lcl": 18.9,
+          "ucl": 32.6
+        },
+        "excl_review_and_bac_161": {
+          "k": 40,
+          "n": 161,
+          "pct": 24.8,
+          "lcl": 18.8,
+          "ucl": 32.1
+        },
+        "index_excl_review_150": {
+          "k": 37,
+          "n": 150,
+          "pct": 24.7,
+          "lcl": 18.5,
+          "ucl": 32.1
+        }
+      }
+    },
+    "dual_script_automated_crosscheck_kappa": {
+      "method_label": "Dual-script automated extraction cross-check across all 6 dimensions (structured regex vs lexical stems on same abstracts; programmatic parser concordance, not manual clinical review)",
+      "dense_breast": 0.7984,
+      "race_ethnicity": 1.0,
+      "multivendor": 0.797,
+      "prospective": 0.9494,
+      "multicenter_strict": 1.0,
+      "independent_ext": 1.0
+    },
+    "pmc_oa_fulltext_audit": {
+      "n_pubmed_total": 163,
+      "with_pmcid": {
+        "k": 86,
+        "n": 163,
+        "pct": 52.8,
+        "lcl": 45.1,
+        "ucl": 60.3
+      },
+      "pmc_oa_xml_retrieved": {
+        "k": 68,
+        "n": 163,
+        "pct": 41.7,
+        "lcl": 34.4,
+        "ucl": 49.4
+      },
+      "n_unretrieved_total": 95,
+      "n_unretrieved_with_pmcid": 18,
+      "n_unretrieved_no_pmcid": 77,
+      "n_radiology_oa": 47,
+      "n_pathology_oa": 21,
+      "n_index_oa": 62,
+      "n_non_index_oa": 6,
+      "paired_68_domains": {
+        "dense_breast": {
+          "abstract_only_68": {
+            "k": 9,
+            "n": 68,
+            "pct": 13.2,
+            "lcl": 7.1,
+            "ucl": 23.3
+          },
+          "methods_results_alone_68": {
+            "k": 25,
+            "n": 68,
+            "pct": 36.8,
+            "lcl": 26.3,
+            "ucl": 48.6
+          },
+          "combined_abs_plus_mr_68": {
+            "k": 26,
+            "n": 68,
+            "pct": 38.2,
+            "lcl": 27.6,
+            "ucl": 50.1
+          },
+          "combined_abs_plus_fullbody_68": {
+            "k": 34,
+            "n": 68,
+            "pct": 50.0,
+            "lcl": 38.4,
+            "ucl": 61.6
+          },
+          "paired_diff_pp_abs_to_combined": 25.0,
+          "paired_diff_pp_abs_to_mr": 23.5,
+          "mcnemar_exact_abs_vs_combined_p": 1.526e-05,
+          "mcnemar_discordant_abs_vs_combined": {
+            "abs0_comb1": 17,
+            "abs1_comb0": 0
+          },
+          "mcnemar_exact_abs_vs_mr_p": 0.000145,
+          "mcnemar_discordant_abs_vs_mr": {
+            "abs0_mr1": 17,
+            "abs1_mr0": 1
+          },
+          "radiology_oa50_mr_alone": {
+            "k": 25,
+            "n": 47,
+            "pct": 53.2,
+            "lcl": 39.2,
+            "ucl": 66.7
+          },
+          "radiology_oa50_combined_abs_mr": {
+            "k": 26,
+            "n": 47,
+            "pct": 55.3,
+            "lcl": 41.2,
+            "ucl": 68.6
+          },
+          "index_oa62_combined_abs_mr": {
+            "k": 25,
+            "n": 62,
+            "pct": 40.3,
+            "lcl": 29.0,
+            "ucl": 52.7
+          }
+        },
+        "race_ethnicity": {
+          "abstract_only_68": {
+            "k": 1,
+            "n": 68,
+            "pct": 1.5,
+            "lcl": 0.3,
+            "ucl": 7.9
+          },
+          "methods_results_alone_68": {
+            "k": 10,
+            "n": 68,
+            "pct": 14.7,
+            "lcl": 8.2,
+            "ucl": 25.0
+          },
+          "combined_abs_plus_mr_68": {
+            "k": 10,
+            "n": 68,
+            "pct": 14.7,
+            "lcl": 8.2,
+            "ucl": 25.0
+          },
+          "combined_abs_plus_fullbody_68": {
+            "k": 20,
+            "n": 68,
+            "pct": 29.4,
+            "lcl": 19.9,
+            "ucl": 41.1
+          },
+          "paired_diff_pp_abs_to_combined": 13.2,
+          "paired_diff_pp_abs_to_mr": 13.2,
+          "mcnemar_exact_abs_vs_combined_p": 0.003906,
+          "mcnemar_discordant_abs_vs_combined": {
+            "abs0_comb1": 9,
+            "abs1_comb0": 0
+          },
+          "mcnemar_exact_abs_vs_mr_p": 0.003906,
+          "mcnemar_discordant_abs_vs_mr": {
+            "abs0_mr1": 9,
+            "abs1_mr0": 0
+          },
+          "radiology_oa50_mr_alone": {
+            "k": 8,
+            "n": 47,
+            "pct": 17.0,
+            "lcl": 8.9,
+            "ucl": 30.1
+          },
+          "radiology_oa50_combined_abs_mr": {
+            "k": 8,
+            "n": 47,
+            "pct": 17.0,
+            "lcl": 8.9,
+            "ucl": 30.1
+          },
+          "index_oa62_combined_abs_mr": {
+            "k": 10,
+            "n": 62,
+            "pct": 16.1,
+            "lcl": 9.0,
+            "ucl": 27.2
+          }
+        },
+        "multivendor": {
+          "abstract_only_68": {
+            "k": 0,
+            "n": 68,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 5.3
+          },
+          "methods_results_alone_68": {
+            "k": 7,
+            "n": 68,
+            "pct": 10.3,
+            "lcl": 5.1,
+            "ucl": 19.8
+          },
+          "combined_abs_plus_mr_68": {
+            "k": 7,
+            "n": 68,
+            "pct": 10.3,
+            "lcl": 5.1,
+            "ucl": 19.8
+          },
+          "combined_abs_plus_fullbody_68": {
+            "k": 18,
+            "n": 68,
+            "pct": 26.5,
+            "lcl": 17.4,
+            "ucl": 38.0
+          },
+          "paired_diff_pp_abs_to_combined": 10.3,
+          "paired_diff_pp_abs_to_mr": 10.3,
+          "mcnemar_exact_abs_vs_combined_p": 0.01562,
+          "mcnemar_discordant_abs_vs_combined": {
+            "abs0_comb1": 7,
+            "abs1_comb0": 0
+          },
+          "mcnemar_exact_abs_vs_mr_p": 0.01562,
+          "mcnemar_discordant_abs_vs_mr": {
+            "abs0_mr1": 7,
+            "abs1_mr0": 0
+          },
+          "radiology_oa50_mr_alone": {
+            "k": 6,
+            "n": 47,
+            "pct": 12.8,
+            "lcl": 6.0,
+            "ucl": 25.2
+          },
+          "radiology_oa50_combined_abs_mr": {
+            "k": 6,
+            "n": 47,
+            "pct": 12.8,
+            "lcl": 6.0,
+            "ucl": 25.2
+          },
+          "index_oa62_combined_abs_mr": {
+            "k": 7,
+            "n": 62,
+            "pct": 11.3,
+            "lcl": 5.6,
+            "ucl": 21.5
+          }
+        },
+        "prospective": {
+          "abstract_only_68": {
+            "k": 12,
+            "n": 68,
+            "pct": 17.6,
+            "lcl": 10.4,
+            "ucl": 28.4
+          },
+          "methods_results_alone_68": {
+            "k": 14,
+            "n": 68,
+            "pct": 20.6,
+            "lcl": 12.7,
+            "ucl": 31.6
+          },
+          "combined_abs_plus_mr_68": {
+            "k": 18,
+            "n": 68,
+            "pct": 26.5,
+            "lcl": 17.4,
+            "ucl": 38.0
+          },
+          "combined_abs_plus_fullbody_68": {
+            "k": 42,
+            "n": 68,
+            "pct": 61.8,
+            "lcl": 49.9,
+            "ucl": 72.4
+          },
+          "paired_diff_pp_abs_to_combined": 8.8,
+          "paired_diff_pp_abs_to_mr": 2.9,
+          "mcnemar_exact_abs_vs_combined_p": 0.03125,
+          "mcnemar_discordant_abs_vs_combined": {
+            "abs0_comb1": 6,
+            "abs1_comb0": 0
+          },
+          "mcnemar_exact_abs_vs_mr_p": 0.7539,
+          "mcnemar_discordant_abs_vs_mr": {
+            "abs0_mr1": 6,
+            "abs1_mr0": 4
+          },
+          "radiology_oa50_mr_alone": {
+            "k": 11,
+            "n": 47,
+            "pct": 23.4,
+            "lcl": 13.6,
+            "ucl": 37.2
+          },
+          "radiology_oa50_combined_abs_mr": {
+            "k": 15,
+            "n": 47,
+            "pct": 31.9,
+            "lcl": 20.4,
+            "ucl": 46.2
+          },
+          "index_oa62_combined_abs_mr": {
+            "k": 17,
+            "n": 62,
+            "pct": 27.4,
+            "lcl": 17.9,
+            "ucl": 39.6
+          }
+        }
+      },
+      "oa68_vs_nonoa95_selection_bias": [
+        {
+          "characteristic": "Publication year, median (IQR)",
+          "oa_68": "2024 (2022–2026)",
+          "non_oa_95": "2023 (2013–2025)",
+          "test": "Mann-Whitney U",
+          "p_value": 0.04921
+        },
+        {
+          "characteristic": "Published 2020–2026",
+          "oa_68": "53/68 (77.9%)",
+          "non_oa_95": "62/95 (65.3%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 0.08501
+        },
+        {
+          "characteristic": "Radiology AI domain",
+          "oa_68": "47/68 (69.1%)",
+          "non_oa_95": "75/95 (78.9%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 0.1999
+        },
+        {
+          "characteristic": "Index FDA device corpus (vs non-index)",
+          "oa_68": "62/68 (91.2%)",
+          "non_oa_95": "89/95 (93.7%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 0.5584
+        },
+        {
+          "characteristic": "Abstract dense-breast mention",
+          "oa_68": "9/68 (13.2%)",
+          "non_oa_95": "13/95 (13.7%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 1.0
+        },
+        {
+          "characteristic": "Abstract race/ethnicity mention",
+          "oa_68": "1/68 (1.5%)",
+          "non_oa_95": "2/95 (2.1%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 1.0
+        },
+        {
+          "characteristic": "Abstract multi-vendor mention",
+          "oa_68": "0/68 (0.0%)",
+          "non_oa_95": "3/95 (3.2%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 0.2661
+        },
+        {
+          "characteristic": "Abstract prospective terminology",
+          "oa_68": "12/68 (17.6%)",
+          "non_oa_95": "10/95 (10.5%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 0.2457
+        },
+        {
+          "characteristic": "Abstract explicit multicenter",
+          "oa_68": "3/68 (4.4%)",
+          "non_oa_95": "9/95 (9.5%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 0.3623
+        },
+        {
+          "characteristic": "Abstract independent external validation",
+          "oa_68": "19/68 (27.9%)",
+          "non_oa_95": "23/95 (24.2%)",
+          "test": "Two-sided Fisher exact",
+          "p_value": 0.5919
+        }
+      ]
+    },
+    "discrimination_descriptive_no_pooling": {
+      "pooling_performed": false,
+      "cross_task_radiology_aggregation_removed": true,
+      "verbatim_adjudicated_all_163_abstracts": true,
+      "full_pubmed_xml_verified_truncated_14": true,
+      "adjudication_table_file": "_WORK/03_results/pubmed_163_adjudication.csv",
+      "truncated_14_audit_file": "_WORK/03_results/pubmed_14_truncated_fullabstract_audit.json",
+      "corpus_stratification_163": {
+        "total_abstracts": 163,
+        "index_fda_device_abstracts": 151,
+        "index_radiology_abstracts": 118,
+        "index_pathology_abstracts": 33,
+        "non_index_comparator_abstracts": 12,
+        "non_index_breakdown": {
+          "Lunit_SCOPE_Pathology_NonFDA": 4,
+          "cmTriage_QFM_ExcludedCode": 3,
+          "Mia_NonIndex": 1,
+          "Ataraxis_CLIA_LDT": 4
+        },
+        "ataraxis_reclassified_pmids": [
+          "41975736",
+          "42431147",
+          "42779818",
+          "42996050"
+        ],
+        "lunit_scope_reclassified_pmids": [
+          "34462515",
+          "40425338",
+          "40997746",
+          "42406760"
+        ],
+        "mirai_vs_allix5_breakdown": {
+          "academic_mit_mirai": 27
+        },
+        "index_digital_pathology_21_devices_pubmed_auc_cindex_count": 0,
+        "index_digital_pathology_21_devices_pubmed_auc_cindex_rate": {
+          "k": 0,
+          "n": 21,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 15.5
+        }
+      },
+      "adjudication_counts": {
+        "total_abstracts": 163,
+        "included_primary": 32,
+        "included_primary_index_associated": 27,
+        "included_primary_non_index_comparator": 5,
+        "excluded_quantitative_ineligible": 16,
+        "excluded_no_numeric_metric": 115
+      },
+      "excluded_quantitative_16": {
+        "42471504": {
+          "category": "secondary_review",
+          "evidence_quote": "Mirai risk model (AUC 0.76-0.81)",
+          "reason": "Secondary structured literature review citing Mirai AUC range 0.76-0.81 (not primary empirical data)"
+        },
+        "41795013": {
+          "category": "range_only",
+          "evidence_quote": "overall AUCs ranged 0.65-0.72",
+          "reason": "Multi-algorithm UK NHS screening range only across 4 algorithms (overall 0.65-0.72, interval 0.67-0.77); no single-model point estimate"
+        },
+        "39662054": {
+          "category": "range_only_interpretability",
+          "evidence_quote": "AUC = 0.85-0.95",
+          "reason": "8-method interpretability breast-side attribution reliance range only (0.85-0.95 for 0-1y); neither clinical discrimination nor single point estimate"
+        },
+        "39914024": {
+          "category": "range_only_multihorizon",
+          "evidence_quote": "with screening positive exams: 0.77-0.91, without screening positive exams: 0.64-0.67",
+          "reason": "Multi-horizon 1-5 year AUC range only (no single-horizon point estimate reported in abstract)"
+        },
+        "40425338": {
+          "category": "combined_non_standalone",
+          "evidence_quote": "highest AUC value of 0.755",
+          "reason": "Combined 4-gene mRNA IMAGiC + Lunit SCOPE iTIL model only (AUC 0.755); standalone Lunit SCOPE IO AUC not reported"
+        },
+        "38326868": {
+          "category": "subgroup_only_and_range",
+          "evidence_quote": "risk assessment (AUC range 0.59-0.67) and detection (AUC 0.81-0.89)",
+          "reason": "Overall paired cohort reports 4-algorithm ranges only; sole single-model point estimate (Mirai 0.64 [0.57-0.70]) is restricted to <10 mm subgroup"
+        },
+        "41669457": {
+          "category": "subgroup_only",
+          "evidence_quote": "extremely dense breasts (category D), where the AI model achieved an AUC of 0.75 (95% CI: 0.61-0.89",
+          "reason": "No overall-cohort AUC reported (confirmed in full 3,171-char PubMed abstract); sole point estimate (ProFound AI Risk 0.75 [0.61-0.89]) is restricted to BI-RADS D subgroup"
+        },
+        "32319794": {
+          "category": "reader_aided_only",
+          "evidence_quote": "for cases reviewed with US plus DS, mean AUC was 0.87 (95% CI, 0.84-0.90)",
+          "reason": "Physician reader-aided AUC only (15 readers US+Koios DS 0.87 vs US-only 0.83); abstract reports no standalone Koios DS AUC"
+        },
+        "40031378": {
+          "category": "reader_aided_only",
+          "evidence_quote": "from 0.786 to 0.864",
+          "reason": "Reader-aided radiologist AUCs only (3 individual radiologists before/after Koios DS); no standalone AI AUC reported"
+        },
+        "35193025": {
+          "category": "non_detection_pcr_custom_signature",
+          "evidence_quote": "0.632 (TIL), 0.712 (MRIRF) and 0.752 (TIL + MRIRF)",
+          "reason": "Neoadjuvant pCR prediction in biopsy-proven TNBC using custom 5-feature MRI radiomic signature (AUC 0.712, no CI; QuantX used for segmentation/feature extraction); not detection/diagnosis or standalone commercial AI output"
+        },
+        "42779818": {
+          "category": "arm_stratified_only",
+          "evidence_quote": "C-index of 0.736 (95% CI, 0.697-0.770)",
+          "reason": "Treatment-arm stratified only in TAILORx (ET-only arm C-index 0.736 [0.697-0.770]; CET arm 0.720 [0.681-0.756]); no single overall-cohort C-index across n = 6,735"
+        },
+        "43084069": {
+          "category": "endpoint_stratified_only",
+          "evidence_quote": "invasive cancer (AUC 0.81; 95% CI: 0.80-0.82) and DCIS (AUC 0.81; 95% CI: 0.79-0.83",
+          "reason": "Endpoint-stratified only (reports invasive cancer AUC 0.81 [0.80-0.82] and DCIS AUC 0.81 [0.79-0.83] separately; no single combined overall breast-cancer AUC in full 2,539-char abstract)"
+        },
+        "33504648": {
+          "category": "site_stratified_only",
+          "evidence_quote": "C-indices of 0.76 (95% confidence interval, 0.74 to 0.80), 0.81 (0.79 to 0.82), and 0.79 (0.79 to 0.83)",
+          "reason": "Multi-site stratified only across 3 hospitals (MGH 0.76, Karolinska 0.81, CGMH 0.79); no single pooled overall-cohort C-index reported"
+        },
+        "34767469": {
+          "category": "site_stratified_only",
+          "evidence_quote": "concordance indices of 0.75 (95% CI, 0.72 to 0.78)",
+          "reason": "Multi-site stratified only across 7 hospitals (Uno C-indices 0.75, 0.75, 0.77, 0.77, 0.81, 0.79, 0.84); no single pooled overall-cohort C-index reported"
+        },
+        "39361281": {
+          "category": "derived_asymmetry_split_strata",
+          "evidence_quote": "0.63 (95% CI, 0.61-0.65) at the first study round, 0.72 (95% CI, 0.71-0.74) at the second study round, and 0.96 (95% CI, 0.95-0.96)",
+          "reason": "Derived inter-breast absolute score-difference metric across 3 separate screening rounds and split cancer strata (full 3,115-char abstract confirms interval cancers separately 0.64/0.65/0.77); no overall-cohort standalone exam-level score AUC"
+        },
+        "42033436": {
+          "category": "non_breast_cardiovascular_outcome",
+          "evidence_quote": "C-statistic for the clinical model improved from 0.67 to 0.71",
+          "reason": "Non-breast-cancer cardiovascular outcome (incidental cardiovascular events from BAC nomogram added to clinical model)"
+        }
+      },
+      "lunit_scope_reclassified_to_pathology_pmids": [
+        "34462515",
+        "40425338",
+        "40997746",
+        "42406760"
+      ],
+      "lunit_scope_in_pmc_oa68_pmids": [
+        "34462515",
+        "40997746",
+        "42406760"
+      ],
+      "ataraxis_in_pmc_oa68_pmids": [
+        "41975736"
+      ],
+      "n_primary_studies_total": 32,
+      "n_primary_index_associated": 27,
+      "n_primary_non_index_comparator": 5,
+      "published_ci_total_primary_explicit": {
+        "k": 22,
+        "n": 32,
+        "pct": 68.8,
+        "lcl": 51.4,
+        "ucl": 82.0
+      },
+      "published_ci_total_primary_incl_unlabeled_40194545": {
+        "k": 23,
+        "n": 32,
+        "pct": 71.9,
+        "lcl": 54.6,
+        "ucl": 84.4
+      },
+      "published_ci_index_27_explicit": {
+        "k": 21,
+        "n": 27,
+        "pct": 77.8,
+        "lcl": 59.2,
+        "ucl": 89.4
+      },
+      "missing_explicit_ci_breakdown_10_of_32": {
+        "total_missing_of_32": 10,
+        "index_rad_detect_dx_14": 4,
+        "index_rad_risk_auc_9": 1,
+        "index_rad_risk_cindex_4": 1,
+        "non_index_lunit_scope_path_auc_1": 1,
+        "non_index_ataraxis_clia_ldt_cindex_3": 3,
+        "non_index_cmtriage_qfm_auc_1": 0
+      },
+      "roc_auc_index_radiology_detect_dx_14": {
+        "n": 14,
+        "median": 0.858,
+        "q25": 0.753,
+        "q75": 0.909,
+        "min": 0.693,
+        "max": 0.97,
+        "published_ci": {
+          "k": 10,
+          "n": 14,
+          "pct": 71.4,
+          "lcl": 45.4,
+          "ucl": 88.3
+        },
+        "missing_explicit_ci_n": 4,
+        "unlabeled_bracketed_interval_n": 0
+      },
+      "roc_auc_nonindex_cmtriage_qfm_1": {
+        "n": 1,
+        "median": 0.95,
+        "q25": 0.95,
+        "q75": 0.95,
+        "min": 0.95,
+        "max": 0.95,
+        "published_ci": {
+          "k": 1,
+          "n": 1,
+          "pct": 100.0,
+          "lcl": 20.7,
+          "ucl": 100.0
+        },
+        "missing_explicit_ci_n": 0,
+        "unlabeled_bracketed_interval_n": 0,
+        "studies": [
+          {
+            "pmid": "38416951",
+            "brand": "cmTriage_CureMetrix",
+            "value": 0.95,
+            "has_published_ci": 1
+          }
+        ]
+      },
+      "roc_auc_radiology_detect_dx_15": {
+        "n": 15,
+        "median": 0.86,
+        "q25": 0.762,
+        "q75": 0.924,
+        "min": 0.693,
+        "max": 0.97,
+        "published_ci": {
+          "k": 11,
+          "n": 15,
+          "pct": 73.3,
+          "lcl": 48.0,
+          "ucl": 89.1
+        },
+        "missing_explicit_ci_n": 4,
+        "unlabeled_bracketed_interval_n": 0
+      },
+      "roc_auc_radiology_risk_9": {
+        "n": 9,
+        "median": 0.72,
+        "q25": 0.687,
+        "q75": 0.824,
+        "min": 0.66,
+        "max": 0.9,
+        "published_ci": {
+          "k": 8,
+          "n": 9,
+          "pct": 88.9,
+          "lcl": 56.5,
+          "ucl": 98.0
+        },
+        "missing_explicit_ci_n": 1,
+        "unlabeled_bracketed_interval_n": 1
+      },
+      "roc_auc_radiology_risk_commercial_profound_1": {
+        "n": 1,
+        "median": 0.824,
+        "q25": 0.824,
+        "q75": 0.824,
+        "min": 0.824,
+        "max": 0.824,
+        "published_ci": {
+          "k": 1,
+          "n": 1,
+          "pct": 100.0,
+          "lcl": 20.7,
+          "ucl": 100.0
+        },
+        "missing_explicit_ci_n": 0,
+        "unlabeled_bracketed_interval_n": 0
+      },
+      "roc_auc_radiology_risk_academic_mirai_8": {
+        "n": 8,
+        "median": 0.715,
+        "q25": 0.68,
+        "q75": 0.787,
+        "min": 0.66,
+        "max": 0.9,
+        "published_ci": {
+          "k": 7,
+          "n": 8,
+          "pct": 87.5,
+          "lcl": 52.9,
+          "ucl": 97.8
+        },
+        "missing_explicit_ci_n": 1,
+        "unlabeled_bracketed_interval_n": 1
+      },
+      "roc_auc_nonindex_lunit_scope_pathology_1": {
+        "n": 1,
+        "median": 0.783,
+        "q25": 0.783,
+        "q75": 0.783,
+        "min": 0.783,
+        "max": 0.783,
+        "published_ci": {
+          "k": 0,
+          "n": 1,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 79.3
+        },
+        "missing_explicit_ci_n": 1,
+        "unlabeled_bracketed_interval_n": 0,
+        "studies": [
+          {
+            "pmid": "42406760",
+            "brand": "Lunit_SCOPE_Pathology",
+            "value": 0.783,
+            "has_published_ci": 0
+          }
+        ]
+      },
+      "roc_auc_digital_pathology_1": {
+        "n": 1,
+        "median": 0.783,
+        "q25": 0.783,
+        "q75": 0.783,
+        "min": 0.783,
+        "max": 0.783,
+        "published_ci": {
+          "k": 0,
+          "n": 1,
+          "pct": 0.0,
+          "lcl": 0.0,
+          "ucl": 79.3
+        },
+        "missing_explicit_ci_n": 1,
+        "unlabeled_bracketed_interval_n": 0,
+        "studies": [
+          {
+            "pmid": "42406760",
+            "brand": "Lunit_SCOPE_Pathology",
+            "value": 0.783,
+            "has_published_ci": 0
+          }
+        ]
+      },
+      "prognostic_cindex_primary_7": {
+        "n": 7,
+        "median": 0.66,
+        "q25": 0.645,
+        "q75": 0.73,
+        "min": 0.63,
+        "max": 0.76,
+        "published_ci": {
+          "k": 3,
+          "n": 7,
+          "pct": 42.9,
+          "lcl": 15.8,
+          "ucl": 75.0
+        },
+        "missing_explicit_ci_n": 4,
+        "unlabeled_bracketed_interval_n": 0,
+        "radiology_risk_n": 4,
+        "radiology_risk_sub": {
+          "n": 4,
+          "median": 0.685,
+          "q25": 0.653,
+          "q75": 0.722,
+          "min": 0.63,
+          "max": 0.76,
+          "published_ci": {
+            "k": 3,
+            "n": 4,
+            "pct": 75.0,
+            "lcl": 30.1,
+            "ucl": 95.4
+          },
+          "missing_explicit_ci_n": 1,
+          "unlabeled_bracketed_interval_n": 0
+        },
+        "digital_pathology_n": 3,
+        "digital_pathology_sub": {
+          "n": 3,
+          "median": 0.66,
+          "q25": 0.645,
+          "q75": 0.705,
+          "min": 0.63,
+          "max": 0.75,
+          "published_ci": {
+            "k": 0,
+            "n": 3,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 56.1
+          },
+          "missing_explicit_ci_n": 3,
+          "unlabeled_bracketed_interval_n": 0
+        },
+        "digital_pathology_attribution": "All 3 primary prognostic C-index abstracts evaluate non-FDA CLIA LDT Ataraxis Breast RISK / CTX (Ataraxis AI); 0/21 FDA-authorized digital pathology index devices reported a standalone overall-cohort ROC AUC or C-index."
+      }
+    },
+    "multivariable_logit_leakage_free_2005plus": {
+      "pre2005_exclusion_flow": {
+        "all_163_to_158_excluded_n": 5,
+        "rad_122_to_117_excluded_n": 5,
+        "excluded_pre2005_pmids": [
+          "11091682",
+          "12760158",
+          "21765659",
+          "9411477",
+          "9816642"
+        ],
+        "note": "All 5 pre-2005 records (1997–2003) were legacy ImageChecker/SecondLook mammography CAD Radiology studies, yielding n = 158 overall and n = 117 Radiology for 2005–2026 models."
+      },
+      "dense_breast_radiology_only": {
+        "n_model": 117,
+        "events": 22,
+        "epv": 11.0,
+        "converged": true,
+        "is_modern_2020plus": {
+          "aOR": 5.67,
+          "lcl": 0.71,
+          "ucl": 45.04,
+          "p": 0.1007,
+          "firth_aOR": 3.95,
+          "firth_lcl": 0.91,
+          "firth_ucl": 37.1,
+          "firth_plrt_p": 0.06945,
+          "holm_p": 0.5651,
+          "firth_holm_p": 0.4761
+        },
+        "multicenter_strict": {
+          "aOR": 0.88,
+          "lcl": 0.17,
+          "ucl": 4.5,
+          "p": 0.8796,
+          "firth_aOR": 1.02,
+          "firth_lcl": 0.18,
+          "firth_ucl": 4.09,
+          "firth_plrt_p": 0.9813,
+          "holm_p": 1.0,
+          "firth_holm_p": 1.0
+        }
+      },
+      "prospective_leakage_free": {
+        "n_model": 158,
+        "events": 22,
+        "epv": 7.33,
+        "converged": true,
+        "is_rad": {
+          "aOR": 1.02,
+          "lcl": 0.3,
+          "ucl": 3.5,
+          "p": 0.9765,
+          "firth_aOR": 0.96,
+          "firth_lcl": 0.31,
+          "firth_ucl": 3.44,
+          "firth_plrt_p": 0.9402,
+          "holm_p": 1.0,
+          "firth_holm_p": 1.0
+        },
+        "is_modern_2020plus": {
+          "aOR": 4.09,
+          "lcl": 0.84,
+          "ucl": 19.85,
+          "p": 0.08073,
+          "firth_aOR": 3.35,
+          "firth_lcl": 0.92,
+          "firth_ucl": 18.33,
+          "firth_plrt_p": 0.06801,
+          "holm_p": 0.5651,
+          "firth_holm_p": 0.4761
+        },
+        "multicenter_strict": {
+          "aOR": 3.26,
+          "lcl": 0.86,
+          "ucl": 12.34,
+          "p": 0.08145,
+          "firth_aOR": 3.31,
+          "firth_lcl": 0.86,
+          "firth_ucl": 11.43,
+          "firth_plrt_p": 0.07881,
+          "holm_p": 0.5651,
+          "firth_holm_p": 0.4761
+        }
+      },
+      "independent_ext_leakage_free": {
+        "n_model": 158,
+        "events": 40,
+        "epv": 13.33,
+        "converged": true,
+        "is_rad": {
+          "aOR": 1.41,
+          "lcl": 0.51,
+          "ucl": 3.93,
+          "p": 0.5118,
+          "firth_aOR": 1.34,
+          "firth_lcl": 0.52,
+          "firth_ucl": 3.86,
+          "firth_plrt_p": 0.5528,
+          "holm_p": 1.0,
+          "firth_holm_p": 1.0
+        },
+        "is_modern_2020plus": {
+          "aOR": 5.46,
+          "lcl": 1.51,
+          "ucl": 19.74,
+          "p": 0.009664,
+          "firth_aOR": 4.7,
+          "firth_lcl": 1.58,
+          "firth_ucl": 18.64,
+          "firth_plrt_p": 0.004011,
+          "holm_p": 0.07731,
+          "firth_holm_p": 0.03209
+        },
+        "multicenter_strict": {
+          "aOR": 2.95,
+          "lcl": 0.84,
+          "ucl": 10.41,
+          "p": 0.0923,
+          "firth_aOR": 2.88,
+          "firth_lcl": 0.85,
+          "firth_ucl": 9.96,
+          "firth_plrt_p": 0.08934,
+          "holm_p": 0.5651,
+          "firth_holm_p": 0.4761
+        }
+      },
+      "fisher_domain_exact": {
+        "dense_breast": {
+          "radiology": {
+            "k": 22,
+            "n": 122,
+            "pct": 18.0,
+            "lcl": 12.2,
+            "ucl": 25.8
+          },
+          "pathology": {
+            "k": 0,
+            "n": 41,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 8.6
+          },
+          "fisher_p": 0.001272
+        },
+        "race_ethnicity": {
+          "radiology": {
+            "k": 3,
+            "n": 122,
+            "pct": 2.5,
+            "lcl": 0.8,
+            "ucl": 7.0
+          },
+          "pathology": {
+            "k": 0,
+            "n": 41,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 8.6
+          },
+          "fisher_p": 0.5729
+        },
+        "multivendor": {
+          "radiology": {
+            "k": 3,
+            "n": 122,
+            "pct": 2.5,
+            "lcl": 0.8,
+            "ucl": 7.0
+          },
+          "pathology": {
+            "k": 0,
+            "n": 41,
+            "pct": 0.0,
+            "lcl": 0.0,
+            "ucl": 8.6
+          },
+          "fisher_p": 0.5729
+        }
+      }
+    }
+  },
+  "postmarket_descriptive_surveillance": {
+    "hardware_irr_computed": false,
+    "hardware_deficit_pct_claimed": false,
+    "maude_raw_rows": 13,
+    "maude_narrative_breakdown": {
+      "Confirmed breast AI/CAD software malfunction": 4,
+      "Excluded: non-breast organ (dental caries AI)": 3,
+      "Excluded: non-breast / mechanical incident": 1,
+      "Indeterminate (scanner/indication unconfirmed)": 1,
+      "Excluded: occupational physical incident": 1,
+      "Unsupported breast AI attribution (reagent/staining)": 1,
+      "Excluded: non-breast organ (cervical cytology)": 1,
+      "Excluded: non-breast organ (lung CAD)": 1
+    },
+    "maude_confirmed_breast_ai_software": 4,
+    "maude_confirmed_patient_injuries": 0,
+    "maude_qdq_count": 0,
+    "recalls_raw_rows": 7,
+    "recalls_breast_domain": 4,
+    "recalls_in_72_index": 3,
+    "surveillance_intensity_per_100_authorized_device_years": {
+      "caveat": "Auxiliary descriptive reporting intensity per 100 authorized device-years since FDA clearance (or Jan 1, 2003); NOT a clinical examination denominator and NOT a clinical adverse-event incidence rate.",
+      "total_authorized_device_years": 614.5,
+      "radiology_device_years": 294.2,
+      "pathology_device_years": 319.6,
+      "qdq_device_years": 111.5,
+      "confirmed_maude_per_100_dy_overall": 0.65,
+      "confirmed_maude_per_100_dy_radiology": 0.68,
+      "confirmed_maude_per_100_dy_pathology": 0.63,
+      "confirmed_maude_per_100_dy_qdq": 0.0,
+      "breast_recalls_all4_per_100_dy_overall": 0.65,
+      "breast_recalls_in72_3_per_100_dy_overall": 0.49,
+      "breast_recalls_in72_3_per_100_dy_pathology": 0.94
+    },
+    "recalls_note": "All 4 breast-domain recall records carry record-level product code NQN: 3 link to included index devices—including 1 Ariol recall spanning K033200 (NQN), K031715 (NOT), and K043519 (NTH)—and 1 links to ascertainment-sensitivity device K031363 (QCA).",
+    "uk_mhra_screened": 79,
+    "uk_mhra_contextual_2015_fsn": 1,
+    "uk_mhra_note": "1 historical March 2015 iCAD breast interventional planning software FSN (contextual pre-deep-learning software; 1 generic Oct 2025 AI roundup excluded).",
+    "health_canada_screened": 23,
+    "health_canada_confirmed_breast_samd": 0
+  },
+  "sensitivity_16_specs": [
+    {
+      "spec": "S01: All-Predicate Augmented 60/60 — Cross-Specialty / Legacy Tech Drift",
+      "spec_type": "Primary estimate",
+      "domain": "Lineage & Cohort",
+      "k": 45,
+      "n": 60,
+      "pct": 75.0,
+      "lcl": 62.8,
+      "ucl": 84.2
+    },
+    {
+      "spec": "S02: Primary-Only Sens. (Excl. 2 Secondary Edges) — Cross-Spec./Legacy",
+      "spec_type": "Sensitivity contrast",
+      "domain": "Lineage & Cohort",
+      "k": 41,
+      "n": 60,
+      "pct": 68.3,
+      "lcl": 55.8,
+      "ucl": 78.7
+    },
+    {
+      "spec": "S03: Quarantine Typo Edge (K052963→K993082) — Cross-Spec./Legacy",
+      "spec_type": "Sensitivity contrast",
+      "domain": "Lineage & Cohort",
+      "k": 45,
+      "n": 60,
+      "pct": 75.0,
+      "lcl": 62.8,
+      "ucl": 84.2
+    },
+    {
+      "spec": "S04: 2018–2026 DL/Frontier Era (n=41) — Cross-Specialty / Legacy Tech",
+      "spec_type": "Subgroup primary",
+      "domain": "Lineage & Cohort",
+      "k": 40,
+      "n": 41,
+      "pct": 97.6,
+      "lcl": 87.4,
+      "ucl": 99.6
+    },
+    {
+      "spec": "S05: QDQ All Clearances (31 Mammo/DBT + 3 US) — OsteoDetect (DEN180005)",
+      "spec_type": "Primary estimate",
+      "domain": "Lineage & Cohort",
+      "k": 34,
+      "n": 34,
+      "pct": 100.0,
+      "lcl": 89.8,
+      "ucl": 100.0
+    },
+    {
+      "spec": "S06: All 60 510(k) — Any Ancestor Outside 8 Index Codes (incl. MYA/NOT)",
+      "spec_type": "Primary estimate",
+      "domain": "Lineage & Cohort",
+      "k": 59,
+      "n": 60,
+      "pct": 98.3,
+      "lcl": 91.1,
+      "ucl": 99.7
+    },
+    {
+      "spec": "S07: All-Predicate 60/60 — Prior-Recalled Upstream Submission",
+      "spec_type": "Primary estimate",
+      "domain": "Lineage & Cohort",
+      "k": 12,
+      "n": 60,
+      "pct": 20.0,
+      "lcl": 11.8,
+      "ucl": 31.8
+    },
+    {
+      "spec": "S08: Primary-Only Sens. (Excl. 2 Sec. Edges) — Prior-Recalled Upstream",
+      "spec_type": "Sensitivity contrast",
+      "domain": "Lineage & Cohort",
+      "k": 5,
+      "n": 60,
+      "pct": 8.3,
+      "lcl": 3.6,
+      "ucl": 18.1
+    },
+    {
+      "spec": "S09: Paired OA-68 Abstracts — Dense-Breast Mention",
+      "spec_type": "Abstract-only baseline",
+      "domain": "Validation & Trials",
+      "k": 9,
+      "n": 68,
+      "pct": 13.2,
+      "lcl": 7.1,
+      "ucl": 23.3
+    },
+    {
+      "spec": "S10: Paired OA-68 Methods/Results Alone — Dense-Breast Mention",
+      "spec_type": "Methods/Results-alone sensitivity",
+      "domain": "Validation & Trials",
+      "k": 25,
+      "n": 68,
+      "pct": 36.8,
+      "lcl": 26.3,
+      "ucl": 48.6
+    },
+    {
+      "spec": "S11: Paired OA-68 Methods/Results Alone — Race / Ethnicity Mention",
+      "spec_type": "Methods/Results-alone sensitivity",
+      "domain": "Validation & Trials",
+      "k": 10,
+      "n": 68,
+      "pct": 14.7,
+      "lcl": 8.2,
+      "ucl": 25.0
+    },
+    {
+      "spec": "S12: Paired OA-68 Methods/Results Alone — Multi-Vendor Terminology",
+      "spec_type": "Methods/Results-alone sensitivity",
+      "domain": "Validation & Trials",
+      "k": 7,
+      "n": 68,
+      "pct": 10.3,
+      "lcl": 5.1,
+      "ucl": 19.8
+    },
+    {
+      "spec": "S13: Paired OA-68 Methods/Results Alone — Prospective Terminology",
+      "spec_type": "Methods/Results-alone sensitivity",
+      "domain": "Validation & Trials",
+      "k": 14,
+      "n": 68,
+      "pct": 20.6,
+      "lcl": 12.7,
+      "ucl": 31.6
+    },
+    {
+      "spec": "S14: All-163 Abstracts — Explicit Multicenter Terminology (Leakage-Free)",
+      "spec_type": "Primary estimate",
+      "domain": "Validation & Trials",
+      "k": 12,
+      "n": 163,
+      "pct": 7.4,
+      "lcl": 4.3,
+      "ucl": 12.4
+    },
+    {
+      "spec": "S15: Completed CT.gov Trials (n=56) — Structured Results Posted",
+      "spec_type": "Primary estimate",
+      "domain": "Validation & Trials",
+      "k": 3,
+      "n": 56,
+      "pct": 5.4,
+      "lcl": 1.8,
+      "ucl": 14.6
+    },
+    {
+      "spec": "S16: Crude Proportion of Brands With Confirmed Trial Launch by Cutoff (30 Brands)",
+      "spec_type": "Sensitivity contrast",
+      "domain": "Validation & Trials",
+      "k": 3,
+      "n": 30,
+      "pct": 10.0,
+      "lcl": 3.5,
+      "ucl": 25.6
+    }
+  ],
+  "title": "Regulatory Pathways, 510(k) Predicate Drift, and Validation Gaps in FDA-Authorized Breast Oncology AI Software",
+  "title_words": 14,
+  "abstract_words": 137,
+  "main_text_words": 4119,
+  "main_text_with_headings_words": 4199,
+  "references_count": 52,
+  "authors": [
+    "Zhangyuan Gu*,#",
+    "Peizhen Wen*",
+    "Yongwei Lu",
+    "Hao Wei",
+    "Xingyan Gao",
+    "Cheng Wang"
+  ],
+  "corresponding_author": "Zhangyuan Gu (guzhangyuan1995@163.com; ORCID 0009-0007-0185-455X)",
+  "funding": "National Natural Science Foundation of China (Grant No. 82605349)",
+  "graph_and_ascertainment_addendum": {
+    "graph_reconciliation": {
+      "prefilter_8code_135_record_pool_external_ancestors": 257,
+      "prefilter_8code_135_record_pool_within_pool_ancestors": 59,
+      "prefilter_8code_135_record_pool_total_ancestors": 316,
+      "baseline_archive_46_linked": {
+        "n_index_seeds": 60,
+        "n_linked_index_nodes": 46,
+        "n_distinct_external_nodes": 105,
+        "n_total_distinct_nodes_incl_unlinked_seeds": 165,
+        "n_total_linked_nodes": 151,
+        "n_directed_edges": 197,
+        "n_clearance_ancestor_pairs": 341
+      },
+      "augmented_60_full_graph": {
+        "n_index_seeds": 60,
+        "n_linked_index_nodes": 60,
+        "n_distinct_external_nodes": 110,
+        "n_total_distinct_nodes_incl_unlinked_seeds": 170,
+        "n_total_linked_nodes": 170,
+        "n_directed_edges": 211,
+        "n_clearance_ancestor_pairs": 557
+      }
+    },
+    "ascertainment_76_63_sensitivity": {
+      "n_authorizations": 76,
+      "pathways_76": {
+        "510k_summary": {
+          "k": 55,
+          "n": 76,
+          "pct": 72.4,
+          "lcl": 61.4,
+          "ucl": 81.2
+        },
+        "510k_statement": {
+          "k": 8,
+          "n": 76,
+          "pct": 10.5,
+          "lcl": 5.4,
+          "ucl": 19.4
+        },
+        "510k_statement_of_63_510ks": {
+          "k": 8,
+          "n": 63,
+          "pct": 12.7,
+          "lcl": 6.6,
+          "ucl": 23.1
+        },
+        "pma_ssed": {
+          "k": 10,
+          "n": 76,
+          "pct": 13.2,
+          "lcl": 7.3,
+          "ucl": 22.6
+        },
+        "denovo": {
+          "k": 3,
+          "n": 76,
+          "pct": 3.9,
+          "lcl": 1.4,
+          "ucl": 11.0
+        }
+      },
+      "lineage_63_all_pred_k111543_verified": {
+        "n_510k": 63,
+        "composite_cross_specialty_or_legacy": {
+          "k": 46,
+          "n": 63,
+          "pct": 73.0,
+          "lcl": 61.0,
+          "ucl": 82.4
+        },
+        "qbs_osteodetect": {
+          "k": 35,
+          "n": 63,
+          "pct": 55.6,
+          "lcl": 43.3,
+          "ucl": 67.2
+        },
+        "sfh_prostate": {
+          "k": 2,
+          "n": 63,
+          "pct": 3.2,
+          "lcl": 0.9,
+          "ucl": 10.9
+        },
+        "legacy_nonindex_tech": {
+          "k": 13,
+          "n": 63,
+          "pct": 20.6,
+          "lcl": 12.5,
+          "ucl": 32.2
+        },
+        "overlap_qbs_and_legacy": [
+          "K210670",
+          "K260086",
+          "K260303",
+          "K263749"
+        ],
+        "legacy_breast_ihc_only": {
+          "k": 16,
+          "n": 63,
+          "pct": 25.4,
+          "lcl": 16.3,
+          "ucl": 37.3
+        },
+        "legacy_breast_ihc_any": {
+          "k": 21,
+          "n": 63,
+          "pct": 33.3,
+          "lcl": 22.9,
+          "ucl": 45.6
+        },
+        "strictly_within_code": {
+          "k": 1,
+          "n": 63,
+          "pct": 1.6,
+          "lcl": 0.3,
+          "ucl": 8.5
+        }
+      },
+      "lineage_63_excl_2_secondary_k111543_verified": {
+        "n_510k": 63,
+        "composite_cross_specialty_or_legacy": {
+          "k": 42,
+          "n": 63,
+          "pct": 66.7,
+          "lcl": 54.4,
+          "ucl": 77.1
+        },
+        "qbs_osteodetect": {
+          "k": 35,
+          "n": 63,
+          "pct": 55.6,
+          "lcl": 43.3,
+          "ucl": 67.2
+        },
+        "sfh_prostate": {
+          "k": 2,
+          "n": 63,
+          "pct": 3.2,
+          "lcl": 0.9,
+          "ucl": 10.9
+        },
+        "legacy_nonindex_tech": {
+          "k": 5,
+          "n": 63,
+          "pct": 7.9,
+          "lcl": 3.4,
+          "ucl": 17.3
+        },
+        "overlap_qbs_and_legacy": [],
+        "legacy_breast_ihc_only": {
+          "k": 16,
+          "n": 63,
+          "pct": 25.4,
+          "lcl": 16.3,
+          "ucl": 37.3
+        },
+        "legacy_breast_ihc_any": {
+          "k": 21,
+          "n": 63,
+          "pct": 33.3,
+          "lcl": 22.9,
+          "ucl": 45.6
+        },
+        "strictly_within_code": {
+          "k": 5,
+          "n": 63,
+          "pct": 7.9,
+          "lcl": 3.4,
+          "ucl": 17.3
+        }
+      },
+      "lineage_63_raw_archive_uncorrected_k080654_typo": {
+        "n_510k": 63,
+        "composite_cross_specialty_or_legacy": {
+          "k": 47,
+          "n": 63,
+          "pct": 74.6,
+          "lcl": 62.7,
+          "ucl": 83.7
+        },
+        "qbs_osteodetect": {
+          "k": 35,
+          "n": 63,
+          "pct": 55.6,
+          "lcl": 43.3,
+          "ucl": 67.2
+        },
+        "sfh_prostate": {
+          "k": 2,
+          "n": 63,
+          "pct": 3.2,
+          "lcl": 0.9,
+          "ucl": 10.9
+        },
+        "legacy_nonindex_tech": {
+          "k": 14,
+          "n": 63,
+          "pct": 22.2,
+          "lcl": 13.7,
+          "ucl": 33.9
+        },
+        "overlap_qbs_and_legacy": [
+          "K210670",
+          "K260086",
+          "K260303",
+          "K263749"
+        ],
+        "legacy_breast_ihc_only": {
+          "k": 15,
+          "n": 63,
+          "pct": 23.8,
+          "lcl": 15.0,
+          "ucl": 35.6
+        },
+        "legacy_breast_ihc_any": {
+          "k": 21,
+          "n": 63,
+          "pct": 33.3,
+          "lcl": 22.9,
+          "ucl": 45.6
+        },
+        "strictly_within_code": {
+          "k": 1,
+          "n": 63,
+          "pct": 1.6,
+          "lcl": 0.3,
+          "ucl": 8.5
+        }
+      },
+      "k111543_verification_note": "FDA review PDF K111543.pdf (p. 1) lists Aperio ScanScope XT K080564 (NOT), whereas the local archive contained digit-transposition typo K080654 (GCJ laparoscopic trocar)."
+    },
+    "brand_qualifying_trials_ledger": [
+      {
+        "brand_family": "Transpara (ScreenPoint)",
+        "domain": "Radiology AI",
+        "t0_first_auth_date": "2018-11-21",
+        "nct_id": "NCT05048095",
+        "study_status": "COMPLETED",
+        "start_date_raw": "2021-10-15",
+        "start_date_type": "ACTUAL",
+        "design_summary": "Prospective observational cohort (Sweden, N=15,500)",
+        "included_primary_km": "Yes (1st event: 2.90 yr)",
+        "included_confirmed_sens": "Yes (1st event: 2.90 yr)"
+      },
+      {
+        "brand_family": "Transpara (ScreenPoint)",
+        "domain": "Radiology AI",
+        "t0_first_auth_date": "2018-11-21",
+        "nct_id": "NCT04949776",
+        "study_status": "COMPLETED",
+        "start_date_raw": "2022-03-15",
+        "start_date_type": "ACTUAL",
+        "design_summary": "Prospective interventional study (Spain, N=31,301)",
+        "included_primary_km": "Yes (2nd brand trial; 3.31 yr)",
+        "included_confirmed_sens": "Yes (2nd brand trial; 3.31 yr)"
+      },
+      {
+        "brand_family": "MammoScreen (Therapixel)",
+        "domain": "Radiology AI",
+        "t0_first_auth_date": "2020-03-25",
+        "nct_id": "NCT05800132",
+        "study_status": "COMPLETED",
+        "start_date_raw": "2023-06-01",
+        "start_date_type": "ACTUAL",
+        "design_summary": "Prospective non-randomized interventional (France, N=3,500)",
+        "included_primary_km": "Yes (1st event: 3.18 yr)",
+        "included_confirmed_sens": "Yes (1st event: 3.18 yr)"
+      },
+      {
+        "brand_family": "ProFound AI / PowerLook (iCAD)",
+        "domain": "Radiology AI",
+        "t0_first_auth_date": "2017-03-24",
+        "nct_id": "NCT07075679",
+        "study_status": "RECRUITING",
+        "start_date_raw": "2025-10-06",
+        "start_date_type": "ACTUAL",
+        "design_summary": "Prospective randomized interventional (Czechia, N=8,000 est.)",
+        "included_primary_km": "Yes (1st event: 8.54 yr)",
+        "included_confirmed_sens": "Yes (1st event: 8.54 yr)"
+      },
+      {
+        "brand_family": "Lunit INSIGHT MMG/DBT",
+        "domain": "Radiology AI",
+        "t0_first_auth_date": "2021-11-17",
+        "nct_id": "NCT06232070",
+        "study_status": "UNKNOWN",
+        "start_date_raw": "2024-02 (imputed 2024-02-01)",
+        "start_date_type": "ESTIMATED",
+        "design_summary": "Prospective observational cohort (UK, N=5,500 est.)",
+        "included_primary_km": "Yes (1st event: 2.21 yr)",
+        "included_confirmed_sens": "Excluded (UNKNOWN status & ESTIMATED start; censored at 5.07 yr)"
+      }
+    ],
+    "oa68_untruncated_tail_check": {
+      "n_truncated_in_oa68": 7,
+      "truncated_oa68_pmids": [
+        "22424533",
+        "39361281",
+        "39744891",
+        "41642301",
+        "41669457",
+        "41845525",
+        "42739514"
+      ],
+      "n_keyword_changes_dense_race_multivendor": 0,
+      "n_keyword_changes_prospective_tail": 1,
+      "tail_diffs": [
+        {
+          "pmid": "42739514",
+          "dimension": "prospective",
+          "tail_snippet": "o the study sample and should not be extrapolated to routine surveillance populations. Larger prospective cohorts are needed to validate discrimination, calibration, and clinical utility."
+        }
+      ],
+      "note": "In OA-68, appending untruncated >2,500-char PubMed tails caused 0 changes for dense breast, race/ethnicity, and multi-vendor terminology, and 1 prospective-keyword hit in PMID 42739514 ('Larger prospective cohorts are needed...'), a future-work recommendation rather than prospective study conduct; similarly, non-OA PMID 37541274's tail stated 'Race and ethnicity data were not collected'."
+    },
+    "wu_contemporaneous_overlap": {
+      "wu_decision_date_min": "2015-03-27",
+      "wu_decision_date_max": "2020-11-06",
+      "index_devices_through_wu_max_date": {
+        "k": 8,
+        "n": 36,
+        "pct": 22.2,
+        "lcl": 11.7,
+        "ucl": 38.1
+      },
+      "index_devices_within_wu_2015_2020_window": {
+        "k": 8,
+        "n": 10,
+        "pct": 80.0,
+        "lcl": 49.0,
+        "ucl": 94.3
+      },
+      "wu_breast_entries_in_8codes": {
+        "k": 8,
+        "n": 15,
+        "pct": 53.3,
+        "lcl": 30.1,
+        "ucl": 75.2
+      }
+    }
+  }
+}

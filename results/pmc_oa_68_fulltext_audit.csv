@@ -1,0 +1,69 @@
+pmid,year,journal,domain,primary_brand,dense_breast,race_ethnicity,multivendor,prospective,multicenter,independent_ext,auc_reported,auc_value,pmcid,ok,body_chars,mr_chars,ft_body_dense,ft_body_race,ft_body_mv,ft_body_prosp,ft_mr_dense,ft_mr_race,ft_mr_mv,ft_mr_prosp,corpus_tier
+41375079,2025,Cancers (Basel),Radiology AI,Transpara,0,0,0,0,1,0,1,0.73,PMC12691202,True,21972,13063,1,1,0,1,1,1,0,0,index_fda_device
+38853221,2024,Breast Cancer Res Treat,Radiology AI,Transpara,0,0,0,0,0,1,0,,PMC11230971,True,34224,36679,1,0,1,1,1,0,1,1,index_fda_device
+41795013,2026,NPJ Digit Med,Radiology AI,Transpara,0,0,0,1,1,1,0,,PMC13096106,True,50863,45196,1,1,1,1,1,0,1,0,index_fda_device
+41642301,2026,Eur Radiol,Radiology AI,Transpara,0,0,0,1,0,1,0,,PMC13212635,True,36330,18619,1,0,0,1,0,0,0,1,index_fda_device
+41528472,2026,Eur Radiol,Radiology AI,Transpara,0,0,0,0,0,0,0,,PMC13212409,True,26822,20194,0,0,1,1,0,0,1,0,index_fda_device
+42788883,2026,Radiol Imaging Cancer,Radiology AI,Transpara,0,0,0,0,0,0,1,0.92,PMC13620329,True,41035,30144,1,0,1,1,1,0,0,0,index_fda_device
+40313361,2025,J Med Imaging (Bellingham),Radiology AI,Transpara,0,0,0,1,0,1,0,,PMC12042222,True,40869,11257,0,0,1,1,0,0,0,1,index_fda_device
+43042179,2026,Radiol Adv,Radiology AI,Transpara,0,0,0,0,0,1,0,,PMC13773554,True,32716,30676,1,1,1,0,1,1,0,0,index_fda_device
+41669457,2026,Quant Imaging Med Surg,Radiology AI,ProFound_AI,1,0,0,0,0,0,1,0.75,PMC12883439,True,37838,29988,1,1,1,1,1,1,1,0,index_fda_device
+39017722,2024,Radiologie (Heidelb),Radiology AI,ProFound_AI,0,0,0,1,0,1,0,,PMC11422457,True,25211,5034,1,0,0,1,0,0,0,0,index_fda_device
+41597401,2026,Medicina (Kaunas),Radiology AI,ProFound_AI,0,0,0,0,0,0,1,0.744,PMC12843474,True,71991,38904,1,1,0,1,1,0,0,1,index_fda_device
+42739514,2026,J Clin Med,Radiology AI,ProFound_AI,0,0,0,0,0,0,1,0.824,PMC13565922,True,29219,23549,1,1,0,1,1,1,0,0,index_fda_device
+39361281,2024,JAMA Netw Open,Radiology AI,Lunit_INSIGHT,0,0,0,0,0,0,0,,PMC11450515,True,35722,21182,1,1,0,1,0,0,0,0,index_fda_device
+38525169,2022,BJR Open,Radiology AI,Lunit_INSIGHT,1,0,0,0,0,0,0,,PMC10958665,True,38289,12385,1,0,0,1,1,0,0,1,index_fda_device
+34462515,2021,Sci Rep,Digital Pathology AI,Lunit_SCOPE_Pathology,0,0,0,0,0,0,0,,PMC8405682,True,29376,23175,0,0,0,1,0,0,0,0,non_index_comparator
+40997746,2025,ESMO Open,Digital Pathology AI,Lunit_SCOPE_Pathology,0,0,0,1,0,0,0,,PMC12495080,True,25187,21184,0,0,0,1,0,0,0,1,non_index_comparator
+38649889,2024,Breast Cancer Res,Radiology AI,Lunit_INSIGHT,1,1,0,0,0,1,0,,PMC11036604,True,54520,39917,1,1,1,1,1,1,1,0,index_fda_device
+38806433,2024,BMJ Open,Radiology AI,Lunit_INSIGHT,0,0,0,1,1,1,0,,PMC11138303,True,32072,14774,1,1,1,1,1,1,0,1,index_fda_device
+38528692,2024,Korean J Radiol,Radiology AI,Lunit_INSIGHT,0,0,0,0,0,0,0,,PMC10973732,True,15490,9750,1,0,1,0,1,0,0,0,index_fda_device
+42690734,2026,Breast J,Radiology AI,Lunit_INSIGHT,1,0,0,0,1,1,0,,PMC13540992,True,28771,16326,1,0,0,0,1,0,0,0,index_fda_device
+40333871,2025,PLoS One,Radiology AI,Lunit_INSIGHT,1,0,0,0,0,0,0,,PMC12057908,True,61148,18040,1,1,0,1,1,1,0,1,index_fda_device
+42406760,2026,PLoS One,Digital Pathology AI,Lunit_SCOPE_Pathology,0,0,0,0,0,1,1,0.783,PMC13336205,True,16772,10723,0,0,0,0,0,0,0,0,non_index_comparator
+39999963,2025,Korean J Radiol,Radiology AI,Lunit_INSIGHT,1,0,0,0,0,0,1,0.86,PMC11865904,True,36707,22832,1,0,1,1,1,0,0,0,index_fda_device
+38875554,2023,JMIR AI,Radiology AI,Lunit_INSIGHT,0,0,0,0,0,0,0,,PMC11041399,True,19205,16609,0,0,1,0,0,0,1,0,index_fda_device
+42360378,2026,Langenbecks Arch Surg,Radiology AI,Lunit_INSIGHT,0,0,0,0,0,0,0,,PMC13572336,True,33280,25302,1,0,0,1,1,0,0,0,index_fda_device
+34980622,2022,BMJ Open,Radiology AI,Saige_Dx_DeepHealth,0,0,0,0,1,1,0,,PMC8724814,True,30059,19784,1,0,0,1,1,0,0,0,index_fda_device
+37303390,2023,Cureus,Radiology AI,cmTriage_CureMetrix,1,0,0,0,0,0,0,,PMC10249706,True,18688,6361,1,1,1,1,1,0,0,0,non_index_comparator
+39967448,2025,Ultrasonography,Radiology AI,Koios_DS,0,0,0,0,0,0,0,,PMC11938796,True,26557,11164,0,0,0,1,0,0,0,0,index_fda_device
+36832299,2023,Diagnostics (Basel),Radiology AI,Koios_DS,0,0,0,0,0,0,0,,PMC9955683,True,19932,10422,0,0,0,0,0,0,0,0,index_fda_device
+38204896,2023,Radiol Bras,Radiology AI,Koios_DS,0,0,0,0,0,0,0,,PMC10775818,True,18755,7081,1,0,0,0,0,0,0,0,index_fda_device
+43028364,2026,Diagnostics (Basel),Radiology AI,Koios_DS,0,0,0,1,1,0,0,,PMC13761791,True,28213,18780,0,0,0,1,0,0,0,1,index_fda_device
+42122057,2026,Diagnostics (Basel),Radiology AI,Koios_DS,0,0,0,1,0,0,1,0.97,PMC13163247,True,26111,14136,1,1,1,1,1,1,0,1,index_fda_device
+39744891,2025,Eur J Breast Health,Radiology AI,Koios_DS,0,0,0,0,0,0,1,0.693,PMC11706116,True,29795,15887,1,0,0,1,0,0,0,0,index_fda_device
+39219700,2024,Front Artif Intell,Radiology AI,Mia_Kheiron,0,0,0,0,0,0,0,,PMC11363708,True,51180,51175,0,0,0,0,0,0,0,0,non_index_comparator
+39387984,2024,Insights Imaging,Radiology AI,Mirai_Risk_Allix5,0,0,0,1,0,0,1,0.63,PMC11466924,True,22027,19559,1,1,1,1,1,0,0,0,index_fda_device
+42903040,2026,J Korean Soc Radiol,Radiology AI,Mirai_Risk_Allix5,1,0,0,0,0,0,0,,PMC13680129,True,31868,285,1,1,1,1,0,0,0,0,index_fda_device
+38928628,2024,Diagnostics (Basel),Radiology AI,Mirai_Risk_Allix5,0,0,0,0,0,1,1,0.76,PMC11202482,True,20374,12182,1,0,1,1,0,0,0,0,index_fda_device
+42151338,2026,NPJ Digit Med,Radiology AI,Mirai_Risk_Allix5,0,0,0,1,0,0,0,,PMC13448717,True,32243,29330,1,1,0,1,1,0,0,1,index_fda_device
+41746988,2026,PLOS Digit Health,Radiology AI,Mirai_Risk_Allix5,0,0,0,0,0,0,0,,PMC12944777,True,49982,33550,0,1,0,1,0,0,0,0,index_fda_device
+39235813,2024,JAMA Netw Open,Radiology AI,Mirai_Risk_Allix5,0,0,0,0,0,1,0,,PMC11377997,True,24526,23379,1,0,0,1,1,0,0,0,index_fda_device
+38326868,2024,Breast Cancer Res,Radiology AI,Mirai_Risk_Allix5,0,0,0,0,0,1,1,0.64,PMC10848404,True,21068,13035,0,1,0,1,0,0,0,0,index_fda_device
+41975736,2026,Diagnostics (Basel),Digital Pathology AI,Ataraxis Breast RISK / CTX (Ataraxis AI; non-FDA CLIA LDT),0,0,0,0,0,0,1,0.62,PMC13073172,True,20191,16677,0,0,0,0,0,0,0,0,non_index_comparator
+41030653,2025,Data Brief,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC12478050,True,21236,12840,0,0,0,1,0,0,0,0,index_fda_device
+41140847,2025,Data Brief,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC12547154,True,22440,13695,0,0,0,0,0,0,0,0,index_fda_device
+41845525,2026,Breast Cancer Res,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,1,0,,PMC13113482,True,40492,30062,0,0,0,0,0,0,0,0,index_fda_device
+30785924,2019,PLoS One,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC6382355,True,37558,16027,0,0,0,0,0,0,0,0,index_fda_device
+36268099,2022,J Pathol Inform,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC9577051,True,42950,38647,0,0,1,1,0,0,1,1,index_fda_device
+28421181,2017,Front Cell Dev Biol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,1,0,,PMC5376582,True,24321,16112,0,1,0,0,0,1,0,0,index_fda_device
+25421113,2014,Diagn Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC4252006,True,41955,18244,0,0,0,0,0,0,0,0,index_fda_device
+22424533,2012,Diagn Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC3319425,True,43308,25320,0,0,0,1,0,0,0,0,index_fda_device
+21943197,2011,Diagn Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC3191356,True,33633,28645,0,0,0,0,0,0,0,0,index_fda_device
+21221174,2010,J Pathol Inform,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC3017682,True,23730,10432,0,0,0,0,0,0,0,0,index_fda_device
+29545924,2018,Oncotarget,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC5837769,True,34671,17345,0,1,0,0,0,1,0,0,index_fda_device
+26110098,2015,J Pathol Inform,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC4470009,True,15536,6959,0,0,0,0,0,0,0,0,index_fda_device
+21489202,2011,Diagn Pathol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC3073225,True,15793,8386,0,0,0,1,0,0,0,0,index_fda_device
+21092276,2010,BMC Cancer,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,1,0,,PMC2999619,True,43325,25130,0,0,0,1,0,0,0,0,index_fda_device
+41328915,2026,Turk Patoloji Derg,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC12925396,True,21992,15819,0,0,0,0,0,0,0,0,index_fda_device
+30651729,2018,J Oncol,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC6311859,True,36339,22039,0,0,0,0,0,0,0,0,index_fda_device
+21188112,2010,Cancer Manag Res,Digital Pathology AI,Ventana_Virtuoso_Aperio_HER2,0,0,0,0,0,0,0,,PMC3004590,True,13096,5544,0,0,0,1,0,0,0,1,index_fda_device
+36980319,2023,Diagnostics (Basel),Radiology AI,ImageChecker_iCAD_CAD,0,0,0,0,0,0,0,,PMC10047777,True,39425,24370,1,0,0,0,1,0,0,0,index_fda_device
+31093413,2019,Case Rep Surg,Radiology AI,ImageChecker_iCAD_CAD,0,0,0,0,0,0,0,,PMC6481136,True,6690,6690,0,0,0,0,0,0,0,0,index_fda_device
+41148109,2025,Technol Cancer Res Treat,Radiology AI,ImageChecker_iCAD_CAD,1,0,0,1,1,1,0,,PMC12576089,True,25402,12146,1,0,0,1,1,0,0,1,index_fda_device
+36905491,2024,J Med Ultrason (2001),Radiology AI,ImageChecker_iCAD_CAD,0,0,0,0,0,0,0,,PMC11499426,True,22548,425,0,0,0,1,0,0,0,0,index_fda_device
+35602239,2022,Breast Cancer (Auckl),Radiology AI,ImageChecker_iCAD_CAD,0,0,0,0,0,0,0,,PMC9118420,True,22602,7932,1,0,0,0,0,0,0,0,index_fda_device
+38512618,2024,Radiol Med,Radiology AI,ImageChecker_iCAD_CAD,0,0,0,0,0,0,0,,PMC11021306,True,28234,21566,0,1,0,0,0,0,0,0,index_fda_device
+21966631,2011,J Clin Imaging Sci,Radiology AI,ImageChecker_iCAD_CAD,0,0,0,0,0,0,0,,PMC3177465,True,16865,7027,0,0,0,0,0,0,0,0,index_fda_device
+24219312,2013,BMC Med Imaging,Radiology AI,ImageChecker_iCAD_CAD,0,0,0,1,0,1,0,,PMC3831756,True,49817,26597,1,0,0,1,0,0,0,0,index_fda_device
+37362505,2023,Cureus,Radiology AI,ImageChecker_iCAD_CAD,0,0,0,0,0,0,0,,PMC10290542,True,11288,11288,1,0,0,0,1,0,0,0,index_fda_device

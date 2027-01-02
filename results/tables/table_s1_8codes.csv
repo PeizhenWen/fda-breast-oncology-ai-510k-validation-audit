@@ -1,0 +1,9 @@
+product_code,domain,modality_desc,device_class,n_510k_summary,n_510k_statement,n_denovo,n_pma_orig,n_pma_supp_parent_linked,n_index_total,years_range,cleared_dy,maude_confirmed_software,maude_raw,recalls_breast_domain,recalls_raw
+QDQ,Radiology AI,Breast Mammography / DBT / Ultrasound CADe/CADx AI,2,34,0,0,0,0,34,2018–2026,111.5,0,0,0,0
+POK,Radiology AI,Breast Ultrasound / MRI Diagnostic AI,2,4,0,1,0,0,5,2017–2026,24.4,1,1,0,0
+MYN,Radiology AI,Legacy & Modern Breast CAD (PMA),2,0,0,0,9,57,9,1998–2017,156.8,1,5,0,3
+SEZ,Radiology AI,Future Breast Cancer Risk Prediction AI,2,1,0,1,0,0,2,2025–2026,1.6,0,0,0,0
+SHW,Digital Pathology AI,Breast Prognosis AI (Histopathology & MRI/Clinicopath.),2,1,1,0,0,0,2,2026–2026,0.8,0,0,0,0
+SHH,Optical OCT AI,Breast OCT AI/ML Detection (PMA),3,0,0,0,1,1,1,2026–2026,0.8,0,0,0,0
+NQN,Digital Pathology AI,Breast IHC (HER2/ER/PR/Ki-67) Image AI,2,7,6,0,0,0,13,2004–2014,221.3,2,5,4,4
+NTH,Digital Pathology AI,Automated HER2/neu FISH Scanning AI,2,5,1,0,0,0,6,2005–2014,97.4,0,2,0,0

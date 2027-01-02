@@ -1,0 +1,120 @@
+{
+  "fetched_at_utc": "2026-12-25T10:38:09Z",
+  "source_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&retmode=xml&id=39904652,37541274,41642301,40816977,41669457,42739514,39361281,42033436,39744891,43084069,41147910,41845525,16785779,22424533",
+  "raw_xml_sha256": "6266b0e78744e7c9573c3db37695b6a17566462d6c08f9593d2a412beb38156c",
+  "n_truncated_at_2500_audited": 14,
+  "records": {
+    "39904652": {
+      "pmid": "39904652",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 3069,
+      "tail_text": "all was significantly higher in the intervention group compared with the control group, with a ratio of 1·19 (95% CI 1·04-1·37; p=0·012). There were 61 248 screen readings in the intervention group and 109 692 in the control group, resulting in a 44·2% reduction in the screen-reading workload. The findings suggest that AI contributes to the early detection of clinically relevant breast cancer and reduces screen-reading workload without increasing false positives. Swedish Cancer Society, Confederation of Regional Cancer Centres, and Swedish governmental funding for clinical research.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "37541274": {
+      "pmid": "37541274",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 4444,
+      "tail_text": "; follow-up is ongoing to assess the primary endpoint of the trial, interval cancer rate. Between April 12, 2021, and July 28, 2022, 80 033 women were randomly assigned to AI-supported screening (n=40 003) or double reading without AI (n=40 030). 13 women were excluded from the analysis. The median age was 54·0 years (IQR 46·7-63·9). Race and ethnicity data were not collected. AI-supported screening among 39 996 participants resulted in 244 screen-detected cancers, 861 recalls, and a total of 46 345 screen readings. Standard screening among 40 024 participants resulted in 203 screen-detected cancers, 817 recalls, and a total of 83 231 screen readings. Cancer detection rates were 6·1 (95% CI 5·4-6·9) per 1000 screened participants in the intervention group, above the lowest acceptable limit for safety, and 5·1 (4·4-5·8) per 1000 in the control group-a ratio of 1·2 (95% CI 1·0-1·5; p=0·052). Recall rates were 2·2% (95% CI 2·0-2·3) in the intervention group and 2·0% (1·9-2·2) in the control group. The false positive rate was 1·5% (95% CI 1·4-1·7) in both groups. The PPV of recall was 28·3% (95% CI 25·3-31·5) in the intervention group and 24·8% (21·9-28·0) in the control group. In the intervention group, 184 (75%) of 244 cancers detected were invasive and 60 (25%) were in situ; in the control group, 165 (81%) of 203 cancers were invasive and 38 (19%) were in situ. The screen-reading workload was reduced by 44·3% using AI. AI-supported mammography screening resulted in a similar cancer detection rate compared with standard double reading, with a substantially lower screen-reading workload, indicating that the use of AI in mammography screening is safe. The trial was thus not halted and the primary endpoint of interval cancer rate will be assessed in 100 000 enrolled participants after 2-years of follow up. Swedish Cancer Society, Confederation of Regional Cancer Centres, and the Swedish governmental funding for clinical research (ALF).",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "41642301": {
+      "pmid": "41642301",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2562,
+      "tail_text": "essential, as AI may miss aggressive subtypes like triple-negative breast cancers.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "40816977": {
+      "pmid": "40816977",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2652,
+      "tail_text": "m larger and more often invasive by the time they are eventually detected, confirming the clinical relevance of these cases, recognisable by AI at an earlier stage. MARBLE.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "41669457": {
+      "pmid": "41669457",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 3171,
+      "tail_text": " AI-estimated risk was observed with higher tumor grade, with the strongest separation seen in grade 2 cancers (P=0.089). Although overall differences between cancer and non-cancer groups were not statistically significant, the mammography-based AI risk model demonstrated meaningful and statistically significant discrimination in women with extremely dense breasts, outperforming both Tyrer-Cuzick and Gail models. The AI model also showed better separation in ILC and in higher-grade tumors. These findings support the role of image-based AI tools in refining risk assessment in women for whom mammography is least effective and in guiding more targeted use of supplemental MBI screening.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "42739514": {
+      "pmid": "42739514",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2667,
+      "tail_text": "o the study sample and should not be extrapolated to routine surveillance populations. Larger prospective cohorts are needed to validate discrimination, calibration, and clinical utility.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "39361281": {
+      "pmid": "39361281",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 3115,
+      "tail_text": ".64 (95% CI, 0.61-0.67) at the first study round, 0.65 (95% CI, 0.62-0.68) at the second study round, and 0.77 (95% CI, 0.74-0.79) at the third study round for interval cancers. In this retrospective cohort study of women undergoing screening mammography, mean absolute AI scores were higher for breasts developing vs not developing cancer 4 to 6 years before their eventual detection. These findings suggest that commercial AI algorithms developed for breast cancer detection may identify women at high risk of a future breast cancer, offering a pathway for personalized screening approaches that can lead to earlier cancer diagnosis.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Completes interval-cancer split-round bilateral-asymmetry AUCs (0.64/0.65/0.77); confirms split-strata derived-metric exclusion"
+    },
+    "42033436": {
+      "pmid": "42033436",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2641,
+      "tail_text": "s low- and intermediate-risk individuals. Integration of BAC into cardiovascular risk assessment frameworks may facilitate early identification of at-risk women.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "39744891": {
+      "pmid": "39744891",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2626,
+      "tail_text": "ignant lesions and deliver significant benefits for routine clinical practice in underserved areas where experienced readers may not be available.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "43084069": {
+      "pmid": "43084069",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2539,
+      "tail_text": "orting risk-stratified screening and prevention strategies.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "41147910": {
+      "pmid": "41147910",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2700,
+      "tail_text": "on Mirai could identify women for more frequent screening or additional imaging, detecting ICs earlier. © RSNA, 2025 Supplemental material is available for this article. See also the editorial by Philpotts in this issue.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "41845525": {
+      "pmid": "41845525",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2521,
+      "tail_text": "iagnoses of HER2 ultra-low breast cancer.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "16785779": {
+      "pmid": "16785779",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2937,
+      "tail_text": "n of the HER-2/neu gene correlates better with overexpression of the HER-2/neu protein by IHC when the score is either less than 1.5 or greater than 2.6 by ACIS. Therefore, FISH may be useful to better evaluate HER-2/neu status in breast cancer in cases where the ACIS score by immunohistochemistry is 1.6 to 2.5, and since the correlation is so good, FISH may not be needed for HER-2 evaluation in cases with ACIS scores less than 1.5 and greater than 2.6.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    },
+    "22424533": {
+      "pmid": "22424533",
+      "frozen_chars": 2500,
+      "full_pubmed_chars": 2563,
+      "tail_text": " can be found here: http://www.diagnosticpathology.diagnomx.eu/vs/1512077125668949.",
+      "tail_changes_eligibility": false,
+      "tail_note": "Zero ROC AUC / AUROC / C-index / C-statistic in untruncated PubMed tail"
+    }
+  }
+}

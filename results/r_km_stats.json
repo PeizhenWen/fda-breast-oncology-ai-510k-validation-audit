@@ -1,0 +1,335 @@
+{
+  "r_version": "4.5.3",
+  "n_brands": 30,
+  "n_events": 4,
+  "pct_ever": 13.3,
+  "inc_1yr": {
+    "time_yr": 1,
+    "n_risk": 23,
+    "inc": 0,
+    "inc_pct": 0,
+    "lcl": 0,
+    "ucl": 0,
+    "lcl_pct": 0,
+    "ucl_pct": 0
+  },
+  "inc_3yr": {
+    "time_yr": 3,
+    "n_risk": 20,
+    "inc": 0.0909,
+    "inc_pct": 9.1,
+    "lcl": 0,
+    "ucl": 0.2034,
+    "lcl_pct": 0,
+    "ucl_pct": 20.3
+  },
+  "inc_5yr": {
+    "time_yr": 5,
+    "n_risk": 18,
+    "inc": 0.1364,
+    "inc_pct": 13.6,
+    "lcl": 0,
+    "ucl": 0.2685,
+    "lcl_pct": 0,
+    "ucl_pct": 26.8
+  },
+  "inc_10yr": {
+    "time_yr": 10,
+    "n_risk": 14,
+    "inc": 0.1903,
+    "inc_pct": 19,
+    "lcl": 0.0024,
+    "ucl": 0.3429,
+    "lcl_pct": 0.2,
+    "ucl_pct": 34.3
+  },
+  "curve": [
+    {
+      "time": 0,
+      "surv": 1,
+      "inc": 0,
+      "lcl": 0,
+      "ucl": 0,
+      "n_risk": 30
+    },
+    {
+      "time": 2.2067,
+      "surv": 0.9545,
+      "inc": 0.0455,
+      "lcl": 0,
+      "ucl": 0.1286,
+      "n_risk": 22
+    },
+    {
+      "time": 2.8994,
+      "surv": 0.9091,
+      "inc": 0.0909,
+      "lcl": 0,
+      "ucl": 0.2034,
+      "n_risk": 21
+    },
+    {
+      "time": 3.1841,
+      "surv": 0.8636,
+      "inc": 0.1364,
+      "lcl": 0,
+      "ucl": 0.2685,
+      "n_risk": 20
+    },
+    {
+      "time": 8.5366,
+      "surv": 0.8097,
+      "inc": 0.1903,
+      "lcl": 0.0024,
+      "ucl": 0.3429,
+      "n_risk": 16
+    }
+  ],
+  "conservative_confirmed_sensitivity": {
+    "n_brands": 30,
+    "n_events": 3,
+    "pct_ever": 10,
+    "inc_1yr": {
+      "time_yr": 1,
+      "n_risk": 23,
+      "inc": 0,
+      "inc_pct": 0,
+      "lcl": 0,
+      "ucl": 0,
+      "lcl_pct": 0,
+      "ucl_pct": 0
+    },
+    "inc_3yr": {
+      "time_yr": 3,
+      "n_risk": 21,
+      "inc": 0.0455,
+      "inc_pct": 4.5,
+      "lcl": 0,
+      "ucl": 0.1286,
+      "lcl_pct": 0,
+      "ucl_pct": 12.9
+    },
+    "inc_5yr": {
+      "time_yr": 5,
+      "n_risk": 19,
+      "inc": 0.0909,
+      "inc_pct": 9.1,
+      "lcl": 0,
+      "ucl": 0.2034,
+      "lcl_pct": 0,
+      "ucl_pct": 20.3
+    },
+    "inc_10yr": {
+      "time_yr": 10,
+      "n_risk": 14,
+      "inc": 0.1477,
+      "inc_pct": 14.8,
+      "lcl": 0,
+      "ucl": 0.2902,
+      "lcl_pct": 0,
+      "ucl_pct": 29
+    },
+    "curve": [
+      {
+        "time": 0,
+        "surv": 1,
+        "inc": 0,
+        "lcl": 0,
+        "ucl": 0,
+        "n_risk": 30
+      },
+      {
+        "time": 2.8994,
+        "surv": 0.9545,
+        "inc": 0.0455,
+        "lcl": 0,
+        "ucl": 0.1286,
+        "n_risk": 22
+      },
+      {
+        "time": 3.1841,
+        "surv": 0.9091,
+        "inc": 0.0909,
+        "lcl": 0,
+        "ucl": 0.2034,
+        "n_risk": 21
+      },
+      {
+        "time": 8.5366,
+        "surv": 0.8523,
+        "inc": 0.1477,
+        "lcl": 0,
+        "ucl": 0.2902,
+        "n_risk": 16
+      }
+    ]
+  },
+  "applicant_29_sensitivity": {
+    "primary": {
+      "n_brands": 29,
+      "n_events": 4,
+      "pct_ever": 13.8,
+      "inc_1yr": {
+        "time_yr": 1,
+        "n_risk": 23,
+        "inc": 0,
+        "inc_pct": 0,
+        "lcl": 0,
+        "ucl": 0,
+        "lcl_pct": 0,
+        "ucl_pct": 0
+      },
+      "inc_3yr": {
+        "time_yr": 3,
+        "n_risk": 20,
+        "inc": 0.0909,
+        "inc_pct": 9.1,
+        "lcl": 0,
+        "ucl": 0.2034,
+        "lcl_pct": 0,
+        "ucl_pct": 20.3
+      },
+      "inc_5yr": {
+        "time_yr": 5,
+        "n_risk": 18,
+        "inc": 0.1364,
+        "inc_pct": 13.6,
+        "lcl": 0,
+        "ucl": 0.2685,
+        "lcl_pct": 0,
+        "ucl_pct": 26.8
+      },
+      "inc_10yr": {
+        "time_yr": 10,
+        "n_risk": 16,
+        "inc": 0.1364,
+        "inc_pct": 13.6,
+        "lcl": 0,
+        "ucl": 0.2685,
+        "lcl_pct": 0,
+        "ucl_pct": 26.8
+      },
+      "curve": [
+        {
+          "time": 0,
+          "surv": 1,
+          "inc": 0,
+          "lcl": 0,
+          "ucl": 0,
+          "n_risk": 29
+        },
+        {
+          "time": 2.2067,
+          "surv": 0.9545,
+          "inc": 0.0455,
+          "lcl": 0,
+          "ucl": 0.1286,
+          "n_risk": 22
+        },
+        {
+          "time": 2.8994,
+          "surv": 0.9091,
+          "inc": 0.0909,
+          "lcl": 0,
+          "ucl": 0.2034,
+          "n_risk": 21
+        },
+        {
+          "time": 3.1841,
+          "surv": 0.8636,
+          "inc": 0.1364,
+          "lcl": 0,
+          "ucl": 0.2685,
+          "n_risk": 20
+        },
+        {
+          "time": 23.7235,
+          "surv": 0.4318,
+          "inc": 0.5682,
+          "lcl": 0,
+          "ucl": 0.8931,
+          "n_risk": 2
+        }
+      ]
+    },
+    "conservative_confirmed_sensitivity": {
+      "n_brands": 29,
+      "n_events": 3,
+      "pct_ever": 10.3,
+      "inc_1yr": {
+        "time_yr": 1,
+        "n_risk": 23,
+        "inc": 0,
+        "inc_pct": 0,
+        "lcl": 0,
+        "ucl": 0,
+        "lcl_pct": 0,
+        "ucl_pct": 0
+      },
+      "inc_3yr": {
+        "time_yr": 3,
+        "n_risk": 21,
+        "inc": 0.0455,
+        "inc_pct": 4.5,
+        "lcl": 0,
+        "ucl": 0.1286,
+        "lcl_pct": 0,
+        "ucl_pct": 12.9
+      },
+      "inc_5yr": {
+        "time_yr": 5,
+        "n_risk": 19,
+        "inc": 0.0909,
+        "inc_pct": 9.1,
+        "lcl": 0,
+        "ucl": 0.2034,
+        "lcl_pct": 0,
+        "ucl_pct": 20.3
+      },
+      "inc_10yr": {
+        "time_yr": 10,
+        "n_risk": 16,
+        "inc": 0.0909,
+        "inc_pct": 9.1,
+        "lcl": 0,
+        "ucl": 0.2034,
+        "lcl_pct": 0,
+        "ucl_pct": 20.3
+      },
+      "curve": [
+        {
+          "time": 0,
+          "surv": 1,
+          "inc": 0,
+          "lcl": 0,
+          "ucl": 0,
+          "n_risk": 29
+        },
+        {
+          "time": 2.8994,
+          "surv": 0.9545,
+          "inc": 0.0455,
+          "lcl": 0,
+          "ucl": 0.1286,
+          "n_risk": 22
+        },
+        {
+          "time": 3.1841,
+          "surv": 0.9091,
+          "inc": 0.0909,
+          "lcl": 0,
+          "ucl": 0.2034,
+          "n_risk": 21
+        },
+        {
+          "time": 23.7235,
+          "surv": 0.4545,
+          "inc": 0.5455,
+          "lcl": 0,
+          "ucl": 0.887,
+          "n_risk": 2
+        }
+      ]
+    }
+  }
+}

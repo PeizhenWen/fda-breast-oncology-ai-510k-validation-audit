@@ -1,0 +1,17 @@
+spec,spec_type,domain,k,n,pct,lcl,ucl
+S01: All-Predicate Augmented 60/60 — Cross-Specialty / Legacy Tech Drift,Primary estimate,Lineage & Cohort,45,60,75.0,62.8,84.2
+S02: Primary-Only Sens. (Excl. 2 Secondary Edges) — Cross-Spec./Legacy,Sensitivity contrast,Lineage & Cohort,41,60,68.3,55.8,78.7
+S03: Quarantine Typo Edge (K052963→K993082) — Cross-Spec./Legacy,Sensitivity contrast,Lineage & Cohort,45,60,75.0,62.8,84.2
+S04: 2018–2026 DL/Frontier Era (n=41) — Cross-Specialty / Legacy Tech,Subgroup primary,Lineage & Cohort,40,41,97.6,87.4,99.6
+S05: QDQ All Clearances (31 Mammo/DBT + 3 US) — OsteoDetect (DEN180005),Primary estimate,Lineage & Cohort,34,34,100.0,89.8,100.0
+S06: All 60 510(k) — Any Ancestor Outside 8 Index Codes (incl. MYA/NOT),Primary estimate,Lineage & Cohort,59,60,98.3,91.1,99.7
+S07: All-Predicate 60/60 — Prior-Recalled Upstream Submission,Primary estimate,Lineage & Cohort,12,60,20.0,11.8,31.8
+S08: Primary-Only Sens. (Excl. 2 Sec. Edges) — Prior-Recalled Upstream,Sensitivity contrast,Lineage & Cohort,5,60,8.3,3.6,18.1
+S09: Paired OA-68 Abstracts — Dense-Breast Mention,Abstract-only baseline,Validation & Trials,9,68,13.2,7.1,23.3
+S10: Paired OA-68 Methods/Results Alone — Dense-Breast Mention,Methods/Results-alone sensitivity,Validation & Trials,25,68,36.8,26.3,48.6
+S11: Paired OA-68 Methods/Results Alone — Race / Ethnicity Mention,Methods/Results-alone sensitivity,Validation & Trials,10,68,14.7,8.2,25.0
+S12: Paired OA-68 Methods/Results Alone — Multi-Vendor Terminology,Methods/Results-alone sensitivity,Validation & Trials,7,68,10.3,5.1,19.8
+S13: Paired OA-68 Methods/Results Alone — Prospective Terminology,Methods/Results-alone sensitivity,Validation & Trials,14,68,20.6,12.7,31.6
+S14: All-163 Abstracts — Explicit Multicenter Terminology (Leakage-Free),Primary estimate,Validation & Trials,12,163,7.4,4.3,12.4
+S15: Completed CT.gov Trials (n=56) — Structured Results Posted,Primary estimate,Validation & Trials,3,56,5.4,1.8,14.6
+S16: Crude Proportion of Brands With Confirmed Trial Launch by Cutoff (30 Brands),Sensitivity contrast,Validation & Trials,3,30,10.0,3.5,25.6
